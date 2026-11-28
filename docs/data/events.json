@@ -1,8 +1,69 @@
 {
- "generated": "2026-11-28T12:24:52.283257+00:00",
+ "generated": "2026-11-28T20:28:11.111569+00:00",
  "sample": false,
- "count": 416,
+ "count": 417,
  "events": [
+  {
+   "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+   "summary": "",
+   "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+   "time": "2026-11-28T16:53:20+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Myanmar",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 5,
+   "sources": [
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+     "tier": "B"
+    },
+    {
+     "name": "lankanewspapers.com (via GDELT)",
+     "url": "https://www.lankanewspapers.com/2026/11/28/at-least-30-killed-as-myanmar-military-launches-multiple-air-strikes-on-civilians",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-11-28T20:28:11.111569+00:00",
+   "confidence": "B2",
+   "corroboration": 2,
+   "id": "f0cd8057068f",
+   "flag": "🇲🇲",
+   "region": "East & SE Asia",
+   "baseline": 4.79,
+   "watch": []
+  },
+  {
+   "title": "M6.7 earthquake, 62 km NNW of Yelizovo, Russia",
+   "summary": "Depth 191 km. Alert: green.",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p",
+   "time": "2026-11-28T13:15:07.475000+00:00",
+   "tier": "A",
+   "category": "hazard",
+   "country": "Russia",
+   "city": null,
+   "lat": 53.7048,
+   "lon": 157.9928,
+   "severity": 5,
+   "sources": [
+    {
+     "name": "USGS earthquakes M4.5+",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-11-28T20:28:11.111569+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "7a2adad4091b",
+   "flag": "🇷🇺",
+   "region": "Eastern Europe",
+   "baseline": 4.39,
+   "watch": []
+  },
   {
    "title": "Kenyan starvation cult leader convicted of radicalisation",
    "summary": "",
@@ -342,6 +403,34 @@
    "flag": "🇨🇩",
    "region": "Sub-Saharan Africa",
    "baseline": 4.69,
+   "watch": []
+  },
+  {
+   "title": "Counter-terrorism police watching far-right group who pose as security guards",
+   "summary": "",
+   "url": "https://www.theguardian.com/uk-news/2026/nov/28/counter-terrorism-police-watching-far-right-group-who-pose-as-security-guards-british-security-uk",
+   "time": "2026-11-28T17:13:13+00:00",
+   "tier": "B",
+   "category": "terrorism",
+   "country": "United Kingdom",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 4,
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/uk-news/2026/nov/28/counter-terrorism-police-watching-far-right-group-who-pose-as-security-guards-british-security-uk",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-11-28T20:28:11.111569+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "4df1c2d79ed9",
+   "flag": "🇬🇧",
+   "region": "Western Europe",
+   "baseline": 1.29,
    "watch": []
   },
   {
@@ -938,90 +1027,6 @@
    "watch": []
   },
   {
-   "title": "Palestine Weekly: A night of arson sees Israel ‘Jewish terrorism’ reckoning",
-   "summary": "",
-   "url": "https://www.aljazeera.com/news/2026/11/24/palestine-weekly-a-night-of-arson-sees-israel-jewish-terrorism-reckoning?traffic_source=rss",
-   "time": "2026-11-24T15:56:07+00:00",
-   "tier": "B",
-   "category": "terrorism",
-   "country": "Palestine",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 4,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/24/palestine-weekly-a-night-of-arson-sees-israel-jewish-terrorism-reckoning?traffic_source=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-11-24T16:13:01.219613+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "bb016583ee44",
-   "flag": "🇵🇸",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.42,
-   "watch": []
-  },
-  {
-   "title": "11 injured in Houthi ‘terrorist’ attack on tower in Riyadh",
-   "summary": "",
-   "url": "https://www.aljazeera.com/news/2026/11/24/saudi-led-coalition-condemns-terrorist-attack-on-tower-in-riyadh?traffic_source=rss",
-   "time": "2026-11-24T14:27:38+00:00",
-   "tier": "B",
-   "category": "terrorism",
-   "country": "Saudi Arabia",
-   "city": "Riyadh",
-   "lat": null,
-   "lon": null,
-   "severity": 4,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/24/saudi-led-coalition-condemns-terrorist-attack-on-tower-in-riyadh?traffic_source=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-11-24T16:13:01.219613+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "5e939d3f2e06",
-   "flag": "🇸🇦",
-   "region": "Middle East & N. Africa",
-   "baseline": 2.62,
-   "watch": []
-  },
-  {
-   "title": "Madagascar seeks arrest warrants for former president Rajoelina and ex-premier",
-   "summary": "",
-   "url": "http://www.africanews.com/2026/11/24/madagascar-seeks-arrest-warrants-for-former-president-rajoelina-and-ex-premier/",
-   "time": "2026-11-24T13:00:05+00:00",
-   "tier": "C",
-   "category": "terrorism",
-   "country": "Iran",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 4,
-   "sources": [
-    {
-     "name": "Africanews",
-     "url": "http://www.africanews.com/2026/11/24/madagascar-seeks-arrest-warrants-for-former-president-rajoelina-and-ex-premier/",
-     "tier": "C"
-    }
-   ],
-   "first_seen": "2026-11-24T16:13:01.219613+00:00",
-   "confidence": "C4",
-   "corroboration": 1,
-   "id": "c13eb4cb8f0f",
-   "flag": "🇮🇷",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.58,
-   "watch": []
-  },
-  {
    "title": "M6.4 earthquake, Mauritius - Reunion region",
    "summary": "Depth 10 km. Alert: green.",
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud6h",
@@ -1108,6 +1113,329 @@
    "flag": "🇪🇹",
    "region": "Sub-Saharan Africa",
    "baseline": 4.2,
+   "watch": []
+  },
+  {
+   "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
+   "summary": "",
+   "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+   "time": "2026-11-28T20:04:23+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Israel",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-11-28T20:28:11.111569+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "4275b7cb5a44",
+   "flag": "🇮🇱",
+   "region": "Middle East & N. Africa",
+   "baseline": 2.89,
+   "watch": []
+  },
+  {
+   "title": "Myanmar military airstrike on village school kills at least 30 people , opposition says",
+   "summary": "",
+   "url": "https://tribune.com.pk/story/2642832/myanmar-military-airstrike-on-village-school-kills-at-least-30-people-opposition-says",
+   "time": "2026-11-28T19:30:00+00:00",
+   "tier": "C",
+   "category": "conflict",
+   "country": "Myanmar",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "tribune.com.pk (via GDELT)",
+     "url": "https://tribune.com.pk/story/2642832/myanmar-military-airstrike-on-village-school-kills-at-least-30-people-opposition-says",
+     "tier": "C"
+    },
+    {
+     "name": "pragativadi.com (via GDELT)",
+     "url": "https://pragativadi.com/myanmar-military-airstrike-kills-over-thirty-people/",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-11-28T20:28:11.111569+00:00",
+   "confidence": "C2",
+   "corroboration": 2,
+   "id": "50af69c5e1cc",
+   "flag": "🇲🇲",
+   "region": "East & SE Asia",
+   "baseline": 4.79,
+   "watch": []
+  },
+  {
+   "title": "Clashes erupt in Albania capital as protesters call for Prime Minister Edi Rama to resign",
+   "summary": "",
+   "url": "https://abcnews.com/International/wireStory/clashes-erupt-albanias-capital-protesters-call-prime-minister-138495276",
+   "time": "2026-11-28T19:30:00+00:00",
+   "tier": "C",
+   "category": "conflict",
+   "country": "Albania",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "abcnews.com (via GDELT)",
+     "url": "https://abcnews.com/International/wireStory/clashes-erupt-albanias-capital-protesters-call-prime-minister-138495276",
+     "tier": "C"
+    },
+    {
+     "name": "mymotherlode.com (via GDELT)",
+     "url": "https://mymotherlode.com/news/national/11346383/clashes-erupt-in-albanias-capital-as-protesters-call-for-prime-minister-edi-rama-to-resign.html",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-11-28T20:28:11.111569+00:00",
+   "confidence": "C2",
+   "corroboration": 2,
+   "id": "03523357050e",
+   "flag": "🇦🇱",
+   "region": "Eastern Europe",
+   "baseline": 2.14,
+   "watch": []
+  },
+  {
+   "title": "Violent clashes erupt during anti - government protests in Albania",
+   "summary": "",
+   "url": "https://www.thejournal.ie/albania-anti-7241750-Nov2026/",
+   "time": "2026-11-28T19:15:00+00:00",
+   "tier": "C",
+   "category": "conflict",
+   "country": "Albania",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "thejournal.ie (via GDELT)",
+     "url": "https://www.thejournal.ie/albania-anti-7241750-Nov2026/",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-11-28T20:28:11.111569+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "0f289dcc6d9c",
+   "flag": "🇦🇱",
+   "region": "Eastern Europe",
+   "baseline": 2.14,
+   "watch": []
+  },
+  {
+   "title": "Student - led protests in Albania turn violent as thousands call for prime minister to resign",
+   "summary": "",
+   "url": "https://www.cbc.ca/news/world/albania-student-protest-violence-9.7440320",
+   "time": "2026-11-28T19:15:00+00:00",
+   "tier": "C",
+   "category": "political",
+   "country": "Albania",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "cbc.ca (via GDELT)",
+     "url": "https://www.cbc.ca/news/world/albania-student-protest-violence-9.7440320",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-11-28T20:28:11.111569+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "ea2e14b2a584",
+   "flag": "🇦🇱",
+   "region": "Eastern Europe",
+   "baseline": 2.14,
+   "watch": []
+  },
+  {
+   "title": "UN chief condemns drone attack in Kuwait killing two Italians",
+   "summary": "",
+   "url": "http://www.batonrougepost.com/news/279471271/un-chief-condemns-drone-attack-in-kuwait-killing-two-italians",
+   "time": "2026-11-28T19:00:00+00:00",
+   "tier": "C",
+   "category": "conflict",
+   "country": "Kuwait",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "batonrougepost.com (via GDELT)",
+     "url": "http://www.batonrougepost.com/news/279471271/un-chief-condemns-drone-attack-in-kuwait-killing-two-italians",
+     "tier": "C"
+    },
+    {
+     "name": "iraqsun.com (via GDELT)",
+     "url": "http://www.iraqsun.com/news/279471271/un-chief-condemns-drone-attack-in-kuwait-killing-two-italians",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-11-28T20:28:11.111569+00:00",
+   "confidence": "C2",
+   "corroboration": 2,
+   "id": "65e3c870214f",
+   "flag": "🇰🇼",
+   "region": "Middle East & N. Africa",
+   "baseline": 2.54,
+   "watch": []
+  },
+  {
+   "title": "Ukraine restricts reporting on impact of Russian strikes",
+   "summary": "",
+   "url": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes",
+   "time": "2026-11-28T18:18:41+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Russia",
+   "city": "Moscow",
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-11-28T20:28:11.111569+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "26ee1f5d8a62",
+   "flag": "🇷🇺",
+   "region": "Eastern Europe",
+   "baseline": 4.39,
+   "watch": []
+  },
+  {
+   "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+   "summary": "",
+   "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+   "time": "2026-11-28T18:06:10+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Russia",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-11-28T20:28:11.111569+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "19aac9627ef9",
+   "flag": "🇷🇺",
+   "region": "Eastern Europe",
+   "baseline": 4.39,
+   "watch": []
+  },
+  {
+   "title": "M5.5 earthquake, 189 km N of Hicks Bay, New Zealand",
+   "summary": "Depth 10 km. Alert: green.",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue4w",
+   "time": "2026-11-28T17:10:04.081000+00:00",
+   "tier": "A",
+   "category": "hazard",
+   "country": "New Zealand",
+   "city": null,
+   "lat": -35.8894,
+   "lon": 178.3801,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "USGS earthquakes M4.5+",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue4w",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-11-28T20:28:11.111569+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "84a34a292d4e",
+   "flag": "🇳🇿",
+   "region": "Oceania",
+   "baseline": 1.05,
+   "watch": []
+  },
+  {
+   "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
+   "summary": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
+   "time": "2026-11-28T15:59:08+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Myanmar",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-11-28T20:28:11.111569+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "e78c3172fd77",
+   "flag": "🇲🇲",
+   "region": "East & SE Asia",
+   "baseline": 4.79,
+   "watch": []
+  },
+  {
+   "title": "Saudi coalition shoots down Houthi cruise missile fired toward Riyadh",
+   "summary": "",
+   "url": "http://www.africanews.com/2026/11/28/saudi-coalition-shoots-down-houthi-cruise-missile-fired-toward-riyadh/",
+   "time": "2026-11-28T14:32:16+00:00",
+   "tier": "C",
+   "category": "conflict",
+   "country": "Yemen",
+   "city": "Sanaa",
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "Africanews",
+     "url": "http://www.africanews.com/2026/11/28/saudi-coalition-shoots-down-houthi-cruise-missile-fired-toward-riyadh/",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-11-28T20:28:11.111569+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "97d7e3a15c07",
+   "flag": "🇾🇪",
+   "region": "Middle East & N. Africa",
+   "baseline": 4.84,
    "watch": []
   },
   {
@@ -1701,6 +2029,34 @@
    "flag": "🇲🇻",
    "region": "South Asia",
    "baseline": 2.32,
+   "watch": []
+  },
+  {
+   "title": "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, Kordofan displacement, Albanese denied Costa Rica entry",
+   "summary": "",
+   "url": "https://news.un.org/feed/view/en/story/2026/11/1168893",
+   "time": "2026-11-27T12:00:00+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Kuwait",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/feed/view/en/story/2026/11/1168893",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-11-28T20:28:11.111569+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "77bb60091653",
+   "flag": "🇰🇼",
+   "region": "Middle East & N. Africa",
+   "baseline": 2.54,
    "watch": []
   },
   {
@@ -3307,118 +3663,6 @@
    "watch": []
   },
   {
-   "title": "UK military ‘moving aircraft to hangars in case of drone attacks’",
-   "summary": "",
-   "url": "https://www.aljazeera.com/news/2026/11/25/uk-military-moving-aircraft-to-hangars-in-case-of-drone-attacks?traffic_source=rss",
-   "time": "2026-11-25T19:15:01+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "United Kingdom",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/25/uk-military-moving-aircraft-to-hangars-in-case-of-drone-attacks?traffic_source=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-11-25T19:36:24.248360+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "56290bc2f6d0",
-   "flag": "🇬🇧",
-   "region": "Western Europe",
-   "baseline": 1.29,
-   "watch": []
-  },
-  {
-   "title": "Ukraine war latest: Poland plans no-fly zone near Ukraine border, asks NATO to intercept Russian missiles over Ukraine",
-   "summary": "",
-   "url": "https://kyivindependent.com/ukraine-war-latest-poland-plans-no-fly-zone-near-ukraine-border-asks-nato-to-intercept-russian-missiles-over-ukraine/",
-   "time": "2026-11-25T18:53:38+00:00",
-   "tier": "C",
-   "category": "conflict",
-   "country": "Ukraine",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/ukraine-war-latest-poland-plans-no-fly-zone-near-ukraine-border-asks-nato-to-intercept-russian-missiles-over-ukraine/",
-     "tier": "C"
-    }
-   ],
-   "first_seen": "2026-11-26T11:24:13.489503+00:00",
-   "confidence": "C4",
-   "corroboration": 1,
-   "id": "fbaf3b5a2a46",
-   "flag": "🇺🇦",
-   "region": "Eastern Europe",
-   "baseline": 3.63,
-   "watch": []
-  },
-  {
-   "title": "Nigeria’s Tinubu pledges to bring peace to rebellion-hit border region",
-   "summary": "",
-   "url": "https://www.aljazeera.com/news/2026/11/25/nigerias-tinubu-pledges-to-bring-peace-to-insurgency-hit-northeast-region?traffic_source=rss",
-   "time": "2026-11-25T18:14:44+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "Nigeria",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/25/nigerias-tinubu-pledges-to-bring-peace-to-insurgency-hit-northeast-region?traffic_source=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-11-25T19:36:24.248360+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "d3508df5e730",
-   "flag": "🇳🇬",
-   "region": "Sub-Saharan Africa",
-   "baseline": 4.3,
-   "watch": []
-  },
-  {
-   "title": "Ecuador and US review joint military operations, official says",
-   "summary": "",
-   "url": "https://www.aljazeera.com/news/2026/11/25/ecuador-and-us-review-joint-military-operations-official-says?traffic_source=rss",
-   "time": "2026-11-25T17:50:41+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "Ecuador",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/25/ecuador-and-us-review-joint-military-operations-official-says?traffic_source=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-11-25T19:36:24.248360+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "3d41536f124f",
-   "flag": "🇪🇨",
-   "region": "Latin America & Caribbean",
-   "baseline": 3.18,
-   "watch": []
-  },
-  {
    "title": "Switzerland forced to close office in North Korea over sanctions feud",
    "summary": "",
    "url": "https://www.aljazeera.com/news/2026/11/25/switzerland-regrets-closure-of-north-korea-office-over-sanctions-feud?traffic_source=rss",
@@ -3475,34 +3719,6 @@
    "watch": []
   },
   {
-   "title": "Poland plans no-fly zone near Ukraine border, asks NATO to intercept Russian missiles over Ukraine",
-   "summary": "",
-   "url": "https://kyivindependent.com/poland-plans-no-fly-zone-near-ukraine-border-asks-nato-to-intercept-russian-missiles-over-ukraine/",
-   "time": "2026-11-25T16:13:28+00:00",
-   "tier": "C",
-   "category": "conflict",
-   "country": "Ukraine",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/poland-plans-no-fly-zone-near-ukraine-border-asks-nato-to-intercept-russian-missiles-over-ukraine/",
-     "tier": "C"
-    }
-   ],
-   "first_seen": "2026-11-25T19:36:24.248360+00:00",
-   "confidence": "C4",
-   "corroboration": 1,
-   "id": "6a7af2ab9fbb",
-   "flag": "🇺🇦",
-   "region": "Eastern Europe",
-   "baseline": 3.63,
-   "watch": []
-  },
-  {
    "title": "South Africa court repeals ‘farmgate’ impeachment threat against Ramaphosa",
    "summary": "",
    "url": "https://www.aljazeera.com/news/2026/11/25/south-africa-court-repeals-farmgate-impeachment-threat-against-ramaphosa?traffic_source=rss",
@@ -3533,146 +3749,6 @@
    "flag": "🇿🇦",
    "region": "Sub-Saharan Africa",
    "baseline": 3.02,
-   "watch": []
-  },
-  {
-   "title": "How Ukraine fought from inside Russian positions in Operation Vivaldi",
-   "summary": "",
-   "url": "https://kyivindependent.com/how-ukraine-fought-from-inside-russian-positions-in-operation-vivaldi/",
-   "time": "2026-11-25T15:04:31+00:00",
-   "tier": "C",
-   "category": "conflict",
-   "country": "Ukraine",
-   "city": "Kyiv",
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/how-ukraine-fought-from-inside-russian-positions-in-operation-vivaldi/",
-     "tier": "C"
-    }
-   ],
-   "first_seen": "2026-11-25T19:36:24.248360+00:00",
-   "confidence": "C4",
-   "corroboration": 1,
-   "id": "31b94d2469bb",
-   "flag": "🇺🇦",
-   "region": "Eastern Europe",
-   "baseline": 3.63,
-   "watch": []
-  },
-  {
-   "title": "Houthi rebels close in on Aden, Yemeni forces dig in behind fortified line",
-   "summary": "",
-   "url": "https://www.france24.com/en/video/20261125-houthi-rebels-close-in-on-aden-yemeni-forces-dig-in-behind-fortified-line",
-   "time": "2026-11-25T14:52:06+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "Yemen",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261125-houthi-rebels-close-in-on-aden-yemeni-forces-dig-in-behind-fortified-line",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-11-25T19:36:24.248360+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "87b2a50673ac",
-   "flag": "🇾🇪",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.84,
-   "watch": []
-  },
-  {
-   "title": "Five Russian military jets hit in airfield strike, says Ukraine",
-   "summary": "",
-   "url": "https://www.bbc.co.uk/news/articles/ck9q8xp5r5pgo?at_medium=RSS&at_campaign=rss",
-   "time": "2026-11-25T14:46:41+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "Ukraine",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/ck9q8xp5r5pgo?at_medium=RSS&at_campaign=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-11-25T19:36:24.248360+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "a5e37772f657",
-   "flag": "🇺🇦",
-   "region": "Eastern Europe",
-   "baseline": 3.63,
-   "watch": []
-  },
-  {
-   "title": "From Crimea to Kaliningrad — Do Ukraine's latest strikes signal a broader campaign?",
-   "summary": "",
-   "url": "https://kyivindependent.com/from-crimea-to-kaliningrad-do-ukraines-latest-strikes-signal-a-broader-campaign-2/",
-   "time": "2026-11-25T14:11:43+00:00",
-   "tier": "C",
-   "category": "conflict",
-   "country": "Ukraine",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/from-crimea-to-kaliningrad-do-ukraines-latest-strikes-signal-a-broader-campaign-2/",
-     "tier": "C"
-    }
-   ],
-   "first_seen": "2026-11-25T19:36:24.248360+00:00",
-   "confidence": "C4",
-   "corroboration": 1,
-   "id": "578bde7eced0",
-   "flag": "🇺🇦",
-   "region": "Eastern Europe",
-   "baseline": 3.63,
-   "watch": []
-  },
-  {
-   "title": "Why Indian nationals are still ending up in Russia's war on Ukraine",
-   "summary": "",
-   "url": "https://www.dw.com/en/why-indian-nationals-are-still-ending-up-in-russia-s-war-on-ukraine/a-80048537?maca=en-rss-en-world-4025-rdf",
-   "time": "2026-11-25T13:17:00+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "Russia",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Deutsche Welle",
-     "url": "https://www.dw.com/en/why-indian-nationals-are-still-ending-up-in-russia-s-war-on-ukraine/a-80048537?maca=en-rss-en-world-4025-rdf",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-11-25T19:36:24.248360+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "80ea8e04e1a1",
-   "flag": "🇷🇺",
-   "region": "Eastern Europe",
-   "baseline": 4.39,
    "watch": []
   },
   {
@@ -4536,62 +4612,6 @@
    "watch": []
   },
   {
-   "title": "Russian military-linked cargo ship catches fire after reported drone strike in Gulf of Finland",
-   "summary": "",
-   "url": "https://kyivindependent.com/russian-military-linked-cargo-ship-catches-fire-after-reported-drone-strike-in-gulf-of-finland/",
-   "time": "2026-11-21T17:39:48+00:00",
-   "tier": "C",
-   "category": "political",
-   "country": "Finland",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russian-military-linked-cargo-ship-catches-fire-after-reported-drone-strike-in-gulf-of-finland/",
-     "tier": "C"
-    }
-   ],
-   "first_seen": "2026-11-21T19:39:54.598093+00:00",
-   "confidence": "C4",
-   "corroboration": 1,
-   "id": "16b8153835ba",
-   "flag": "🇫🇮",
-   "region": "Western Europe",
-   "baseline": 1.0,
-   "watch": []
-  },
-  {
-   "title": "Russian military-linked cargo ship could sink after drone strike in Gulf of Finland, Finnish official warns",
-   "summary": "",
-   "url": "https://kyivindependent.com/russian-military-linked-cargo-ship-catches-fire-after-reported-drone-strike-in-gulf-of-finland/",
-   "time": "2026-11-21T17:39:48+00:00",
-   "tier": "C",
-   "category": "political",
-   "country": "Ukraine",
-   "city": "Kyiv",
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russian-military-linked-cargo-ship-catches-fire-after-reported-drone-strike-in-gulf-of-finland/",
-     "tier": "C"
-    }
-   ],
-   "first_seen": "2026-11-21T23:55:58.065080+00:00",
-   "confidence": "C4",
-   "corroboration": 1,
-   "id": "62dd5bf8ffe5",
-   "flag": "🇺🇦",
-   "region": "Eastern Europe",
-   "baseline": 3.63,
-   "watch": []
-  },
-  {
    "title": "Kenya",
    "summary": "FCDO now advises against all but essential travel to Moyale Town and up to 5km around it, including to the border with Ethiopia. Updated information about the Kenya-Ethiopia border ('Warnings and insurance' and 'Regional risks' pages).",
    "url": "https://www.gov.uk/foreign-travel-advice/kenya",
@@ -4617,6 +4637,408 @@
    "flag": "🇰🇪",
    "region": "Sub-Saharan Africa",
    "baseline": 2.97,
+   "watch": []
+  },
+  {
+   "title": "M5.1 earthquake, 53 km SSW of Watson Lake, Canada",
+   "summary": "Depth 10 km. Alert: none.",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue6n",
+   "time": "2026-11-28T20:13:33.040000+00:00",
+   "tier": "A",
+   "category": "hazard",
+   "country": "Canada",
+   "city": null,
+   "lat": 59.632,
+   "lon": -129.1415,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "USGS earthquakes M4.5+",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue6n",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-11-28T20:28:11.111569+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "122da75950a0",
+   "flag": "🇨🇦",
+   "region": "North America",
+   "baseline": 1.05,
+   "watch": []
+  },
+  {
+   "title": "Green forest fire notification in Cameroon",
+   "summary": "On 22/11/2026, a forest fire started in Cameroon, until 28/11/2026.",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034136",
+   "time": "2026-11-28T20:12:16+00:00",
+   "tier": "A",
+   "category": "hazard",
+   "country": "Cameroon",
+   "city": null,
+   "lat": 12.115572531739632,
+   "lon": 2.45871585705289,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "GDACS disaster alerts",
+     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034136",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-11-28T20:28:11.111569+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "c6af53e9e1f0",
+   "flag": "🇨🇲",
+   "region": "Sub-Saharan Africa",
+   "baseline": 3.91,
+   "watch": []
+  },
+  {
+   "title": "Green forest fire notification in Togo, Benin, Burkina Faso",
+   "summary": "On 26/11/2026, a forest fire started in Togo, Benin, Burkina Faso, until 28/11/2026.",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034133",
+   "time": "2026-11-28T20:01:24+00:00",
+   "tier": "A",
+   "category": "hazard",
+   "country": "Togo",
+   "city": null,
+   "lat": 10.949234098988562,
+   "lon": 1.222808635617871,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "GDACS disaster alerts",
+     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034133",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-11-28T20:28:11.111569+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "8ebb414533b4",
+   "flag": "🇹🇬",
+   "region": "Sub-Saharan Africa",
+   "baseline": 3.26,
+   "watch": []
+  },
+  {
+   "title": "Indian police disperse protest outside Meta offices with water cannon",
+   "summary": "",
+   "url": "https://dunyanews.tv/en/World/985386-indian-police-disperse-protest-outside-meta-offices-with-water-cannon",
+   "time": "2026-11-28T19:30:00+00:00",
+   "tier": "C",
+   "category": "unrest",
+   "country": "India",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "dunyanews.tv (via GDELT)",
+     "url": "https://dunyanews.tv/en/World/985386-indian-police-disperse-protest-outside-meta-offices-with-water-cannon",
+     "tier": "C"
+    },
+    {
+     "name": "tribune.com.pk (via GDELT)",
+     "url": "https://tribune.com.pk/story/2642837/indian-police-disperse-protest-outside-meta-offices-with-water-cannon",
+     "tier": "C"
+    },
+    {
+     "name": "pakistantoday.com.pk (via GDELT)",
+     "url": "https://www.pakistantoday.com.pk/2026/11/28/indian-police-disperse-protest-outside-meta-offices-with-water-cannon",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-11-28T20:28:11.111569+00:00",
+   "confidence": "C1",
+   "corroboration": 3,
+   "id": "3bc158292d9e",
+   "flag": "🇮🇳",
+   "region": "South Asia",
+   "baseline": 2.54,
+   "watch": []
+  },
+  {
+   "title": "M4.5 earthquake, Bonin Islands, Japan region",
+   "summary": "Depth 10 km. Alert: none.",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue69",
+   "time": "2026-11-28T19:25:35.317000+00:00",
+   "tier": "A",
+   "category": "hazard",
+   "country": "Japan",
+   "city": null,
+   "lat": 26.2373,
+   "lon": 143.6868,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "USGS earthquakes M4.5+",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue69",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-11-28T20:28:11.111569+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "9476fbd9297e",
+   "flag": "🇯🇵",
+   "region": "East & SE Asia",
+   "baseline": 1.07,
+   "watch": []
+  },
+  {
+   "title": "British pensions department hit by cyberattack , welfare payments unaffected",
+   "summary": "",
+   "url": "https://www.livemint.com/news/world/british-pensions-department-hit-by-cyberattack-welfare-payments-unaffected-11795888936708.html",
+   "time": "2026-11-28T19:15:00+00:00",
+   "tier": "C",
+   "category": "cyber",
+   "country": "United Kingdom",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "livemint.com (via GDELT)",
+     "url": "https://www.livemint.com/news/world/british-pensions-department-hit-by-cyberattack-welfare-payments-unaffected-11795888936708.html",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-11-28T20:28:11.111569+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "11ecded28123",
+   "flag": "🇬🇧",
+   "region": "Western Europe",
+   "baseline": 1.29,
+   "watch": []
+  },
+  {
+   "title": "Student - led protest against government turns violent in Albania",
+   "summary": "",
+   "url": "https://bdnews24.com/world/7tstgh8jos",
+   "time": "2026-11-28T18:30:00+00:00",
+   "tier": "C",
+   "category": "unrest",
+   "country": "Albania",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "bdnews24.com (via GDELT)",
+     "url": "https://bdnews24.com/world/7tstgh8jos",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-11-28T20:28:11.111569+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "5148cdb59604",
+   "flag": "🇦🇱",
+   "region": "Eastern Europe",
+   "baseline": 2.14,
+   "watch": []
+  },
+  {
+   "title": "Magnitude 5 earthquake hits Los Angeles area",
+   "summary": "",
+   "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
+   "time": "2026-11-28T18:29:42+00:00",
+   "tier": "B",
+   "category": "hazard",
+   "country": "United States",
+   "city": "Los Angeles",
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-11-28T20:28:11.111569+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "0f0266667f8a",
+   "flag": "🇺🇸",
+   "region": "North America",
+   "baseline": 1.97,
+   "watch": []
+  },
+  {
+   "title": "Manifestantes atacan edificios del gobierno en nuevas protestas en Albania",
+   "summary": "",
+   "url": "https://diariocorreo.pe/mundo/manifestantes-atacan-edificios-del-gobierno-en-nuevas-protestas-en-albania-noticia/",
+   "time": "2026-11-28T18:15:00+00:00",
+   "tier": "C",
+   "category": "unrest",
+   "country": "Albania",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "diariocorreo.pe (via GDELT)",
+     "url": "https://diariocorreo.pe/mundo/manifestantes-atacan-edificios-del-gobierno-en-nuevas-protestas-en-albania-noticia/",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-11-28T20:28:11.111569+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "f533b21f5e9d",
+   "flag": "🇦🇱",
+   "region": "Eastern Europe",
+   "baseline": 2.14,
+   "watch": []
+  },
+  {
+   "title": "Protesters against gender-based violence denounce 149 femicides in France",
+   "summary": "",
+   "url": "https://www.france24.com/en/protesters-blame-french-government-for-structural-issues-fueling-gender-based-violence",
+   "time": "2026-11-28T15:35:54+00:00",
+   "tier": "B",
+   "category": "unrest",
+   "country": "France",
+   "city": "Paris",
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/protesters-blame-french-government-for-structural-issues-fueling-gender-based-violence",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-11-28T20:28:11.111569+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "fbf715d9bbe4",
+   "flag": "🇫🇷",
+   "region": "Western Europe",
+   "baseline": 1.39,
+   "watch": []
+  },
+  {
+   "title": "Storms clear for first ever postponed Macy’s Thanksgiving Day parade",
+   "summary": "",
+   "url": "https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york",
+   "time": "2026-11-28T15:20:13+00:00",
+   "tier": "B",
+   "category": "hazard",
+   "country": "United States",
+   "city": "New York",
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-11-28T20:28:11.111569+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "5871efc3c1bd",
+   "flag": "🇺🇸",
+   "region": "North America",
+   "baseline": 1.97,
+   "watch": []
+  },
+  {
+   "title": "Violence erupts at anti-government protests in Albania",
+   "summary": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/violence-erupts-at-anti-government-protests-in-albania?traffic_source=rss",
+   "time": "2026-11-28T14:57:51+00:00",
+   "tier": "B",
+   "category": "unrest",
+   "country": "Albania",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/violence-erupts-at-anti-government-protests-in-albania?traffic_source=rss",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-11-28T20:28:11.111569+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "5f6d7ef0bcae",
+   "flag": "🇦🇱",
+   "region": "Eastern Europe",
+   "baseline": 2.14,
+   "watch": []
+  },
+  {
+   "title": "Albania police, protesters clash as thousands rally against the government",
+   "summary": "",
+   "url": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government?traffic_source=rss",
+   "time": "2026-11-28T14:50:01+00:00",
+   "tier": "B",
+   "category": "unrest",
+   "country": "Albania",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government?traffic_source=rss",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-11-28T20:28:11.111569+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "1e7485426199",
+   "flag": "🇦🇱",
+   "region": "Eastern Europe",
+   "baseline": 2.14,
+   "watch": []
+  },
+  {
+   "title": "Green earthquake (Magnitude 6.7M, Depth:191km) in Russia 28/11/2026 13:15 UTC, 250 thousand in 100km.",
+   "summary": "On 11/28/2026 1:15:07 PM, an earthquake occurred in Russia potentially affecting 250 thousand in 100km. The earthquake had Magnitude 6.7M, Depth:191km.",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1579763",
+   "time": "2026-11-28T13:26:16+00:00",
+   "tier": "A",
+   "category": "hazard",
+   "country": "Russia",
+   "city": null,
+   "lat": 53.7048,
+   "lon": 157.9928,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "GDACS disaster alerts",
+     "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1579763",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-11-28T20:28:11.111569+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "9e48cf41f762",
+   "flag": "🇷🇺",
+   "region": "Eastern Europe",
+   "baseline": 4.39,
    "watch": []
   },
   {
@@ -4720,11 +5142,21 @@
      "name": "France 24",
      "url": "https://www.france24.com/en/france/20261128-france-holds-nationwide-protests-against-violence-towards-women",
      "tier": "B"
+    },
+    {
+     "name": "aol.co.uk (via GDELT)",
+     "url": "https://www.aol.co.uk/articles/france-protests-violence-against-women-173206000.html",
+     "tier": "C"
+    },
+    {
+     "name": "parisguardian.com (via GDELT)",
+     "url": "http://www.parisguardian.com/news/279471390/france-protests-violence-against-women-and-rising-cost-of-living",
+     "tier": "C"
     }
    ],
    "first_seen": "2026-11-28T12:24:52.283257+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
+   "confidence": "B1",
+   "corroboration": 3,
    "id": "eb7cb67e4109",
    "flag": "🇫🇷",
    "region": "Western Europe",
@@ -4788,6 +5220,34 @@
    "watch": []
   },
   {
+   "title": "Green flood alert in Slovenia",
+   "summary": "On 25/11/2026, a flood started in Slovenia, lasting until 27/11/2026 (last update). The flood caused 0 deaths and 5 displaced .",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104304",
+   "time": "2026-11-28T09:35:41+00:00",
+   "tier": "A",
+   "category": "hazard",
+   "country": "Slovenia",
+   "city": null,
+   "lat": 45.5257647,
+   "lon": 13.5729306,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "GDACS disaster alerts",
+     "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104304",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-11-28T20:28:11.111569+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "3ed96a889501",
+   "flag": "🇸🇮",
+   "region": "Eastern Europe",
+   "baseline": 1.05,
+   "watch": []
+  },
+  {
    "title": "M4.6 earthquake, 132 km E of Neiafu, Tonga",
    "summary": "Depth 10 km. Alert: none.",
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue32",
@@ -4813,6 +5273,34 @@
    "flag": "🇹🇴",
    "region": "Oceania",
    "baseline": 1.93,
+   "watch": []
+  },
+  {
+   "title": "Uganda launches first African trial of mRNA Bundibugyo Ebola vaccine",
+   "summary": "",
+   "url": "http://www.africanews.com/2026/11/28/uganda-launches-first-african-trial-of-mrna-bundibugyo-ebola-vaccine/",
+   "time": "2026-11-28T09:14:15+00:00",
+   "tier": "C",
+   "category": "health",
+   "country": "Uganda",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "Africanews",
+     "url": "http://www.africanews.com/2026/11/28/uganda-launches-first-african-trial-of-mrna-bundibugyo-ebola-vaccine/",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-11-28T20:28:11.111569+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "34218cb4bd28",
+   "flag": "🇺🇬",
+   "region": "Sub-Saharan Africa",
+   "baseline": 3.45,
    "watch": []
   },
   {
@@ -5549,6 +6037,62 @@
    "watch": []
   },
   {
+   "title": "Green forest fire notification in Togo, Burkina Faso, Benin",
+   "summary": "On 20/11/2026, a forest fire started in Togo, Burkina Faso, Benin, until 27/11/2026.",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034112",
+   "time": "2026-11-27T12:14:28+00:00",
+   "tier": "A",
+   "category": "hazard",
+   "country": "Togo",
+   "city": null,
+   "lat": 11.005171307236383,
+   "lon": 0.6341992196375675,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "GDACS disaster alerts",
+     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034112",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-11-28T20:28:11.111569+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "05f5fb6f3c57",
+   "flag": "🇹🇬",
+   "region": "Sub-Saharan Africa",
+   "baseline": 3.26,
+   "watch": []
+  },
+  {
+   "title": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status",
+   "summary": "",
+   "url": "https://news.un.org/feed/view/en/story/2026/11/1168894",
+   "time": "2026-11-27T12:00:00+00:00",
+   "tier": "B",
+   "category": "health",
+   "country": "Mexico",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/feed/view/en/story/2026/11/1168894",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-11-28T20:28:11.111569+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "7d4bc9dc4af4",
+   "flag": "🇲🇽",
+   "region": "North America",
+   "baseline": 3.32,
+   "watch": []
+  },
+  {
    "title": "DR Congo: RDC — Présence opérationnelle des partenaires de la riposte à Ebola au 15 novembre 2026",
    "summary": "Country: Democratic Republic of the Congo Sources: Health Cluster, World Health Organization Please refer to the attached Map. Le Cluster Santé de la République démocratique du Congo a recensé 111 organisations en appui à la riposte à la maladie à virus Ebola, sous la coordination du ministère de la Santé. Actualisée au 15 novembre 2026, cette cartographie s’appuie sur les données de l’outil 3W («",
    "url": "https://reliefweb.int/map/democratic-republic-congo/rdc-presence-operationnelle-des-partenaires-de-la-riposte-ebola-au-15-novembre-2026",
@@ -5881,6 +6425,34 @@
    "confidence": "A1",
    "corroboration": 1,
    "id": "bf33ee94c8b9",
+   "flag": "🇧🇴",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.09,
+   "watch": []
+  },
+  {
+   "title": "Green flood alert in Bolivia",
+   "summary": "On 25/11/2026, a flood started in Bolivia, lasting until 27/11/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104303",
+   "time": "2026-11-27T08:17:15+00:00",
+   "tier": "A",
+   "category": "hazard",
+   "country": "Bolivia",
+   "city": null,
+   "lat": -17.4012458,
+   "lon": -66.1675681,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "GDACS disaster alerts",
+     "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104303",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-11-28T20:28:11.111569+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "bf3a7c3f6f0e",
    "flag": "🇧🇴",
    "region": "Latin America & Caribbean",
    "baseline": 3.09,
@@ -6564,34 +7136,6 @@
    "watch": []
   },
   {
-   "title": "Belgium: Farmers and tractors descend on Brussels to defend EU subsidies",
-   "summary": "",
-   "url": "http://www.africanews.com/2026/11/26/belgium-farmers-and-tractors-descend-on-brussels-to-defend-eu-subsidies/",
-   "time": "2026-11-26T20:10:52+00:00",
-   "tier": "C",
-   "category": "unrest",
-   "country": "Belgium",
-   "city": "Brussels",
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "Africanews",
-     "url": "http://www.africanews.com/2026/11/26/belgium-farmers-and-tractors-descend-on-brussels-to-defend-eu-subsidies/",
-     "tier": "C"
-    }
-   ],
-   "first_seen": "2026-11-27T03:05:25.266151+00:00",
-   "confidence": "C4",
-   "corroboration": 1,
-   "id": "b3a38a325e6b",
-   "flag": "🇧🇪",
-   "region": "Western Europe",
-   "baseline": 1.27,
-   "watch": []
-  },
-  {
    "title": "Green forest fire notification in Central African Republic",
    "summary": "On 21/11/2026, a forest fire started in Central African Republic, until 27/11/2026.",
    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034100",
@@ -6701,34 +7245,6 @@
    "flag": "🇵🇸",
    "region": "Middle East & N. Africa",
    "baseline": 4.42,
-   "watch": []
-  },
-  {
-   "title": "French far-right leader Jordan Bardella faces fresh allegations of anti-Semitism",
-   "summary": "",
-   "url": "https://www.france24.com/en/video/20261126-french-far-right-leader-jordan-bardella-faces-fresh-allegations-of-anti-semitism",
-   "time": "2026-11-26T18:51:47+00:00",
-   "tier": "B",
-   "category": "unrest",
-   "country": "Jordan",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261126-french-far-right-leader-jordan-bardella-faces-fresh-allegations-of-anti-semitism",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-11-27T03:05:25.266151+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "738fed189473",
-   "flag": "🇯🇴",
-   "region": "Middle East & N. Africa",
-   "baseline": 2.62,
    "watch": []
   },
   {
@@ -6872,34 +7388,6 @@
    "watch": []
   },
   {
-   "title": "Protests in Iraqi Kurdistan at plans for government in Baghdad to take over oil, border crossings",
-   "summary": "",
-   "url": "https://www.dw.com/en/protests-in-iraqi-kurdistan-at-plans-for-government-in-baghdad-to-take-over-oil-border-crossings/a-80065994?maca=en-rss-en-world-4025-rdf",
-   "time": "2026-11-26T16:13:00+00:00",
-   "tier": "B",
-   "category": "transport",
-   "country": "Iraq",
-   "city": "Baghdad",
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "Deutsche Welle",
-     "url": "https://www.dw.com/en/protests-in-iraqi-kurdistan-at-plans-for-government-in-baghdad-to-take-over-oil-border-crossings/a-80065994?maca=en-rss-en-world-4025-rdf",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-11-26T20:24:33.081562+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "45f74525ffc0",
-   "flag": "🇮🇶",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.28,
-   "watch": []
-  },
-  {
    "title": "Green forest fire notification in South Sudan, Sudan",
    "summary": "On 25/11/2026, a forest fire started in South Sudan, Sudan, until 26/11/2026.",
    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034095",
@@ -6956,62 +7444,6 @@
    "watch": []
   },
   {
-   "title": "Politician hosts 400,000 guests at daughter’s wedding in India’s poorest state",
-   "summary": "",
-   "url": "https://www.theguardian.com/world/2026/nov/26/india-anant-singh-hosts-400000-guests-wedding-guests-daughter",
-   "time": "2026-11-26T15:41:42+00:00",
-   "tier": "B",
-   "category": "crime",
-   "country": "United States",
-   "city": "Atlanta",
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "The Guardian World",
-     "url": "https://www.theguardian.com/world/2026/nov/26/india-anant-singh-hosts-400000-guests-wedding-guests-daughter",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-11-26T20:24:33.081562+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "a909f596e324",
-   "flag": "🇺🇸",
-   "region": "North America",
-   "baseline": 1.97,
-   "watch": []
-  },
-  {
-   "title": "Across Africa: The Scars of South Africa's Soweto Uprising",
-   "summary": "",
-   "url": "https://www.france24.com/en/across-africa-the-scars-of-south-africa-s-soweto-uprising-1",
-   "time": "2026-11-26T15:28:19+00:00",
-   "tier": "B",
-   "category": "unrest",
-   "country": "Benin",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/across-africa-the-scars-of-south-africa-s-soweto-uprising-1",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-11-26T20:24:33.081562+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "73400b88bd63",
-   "flag": "🇧🇯",
-   "region": "Sub-Saharan Africa",
-   "baseline": 3.24,
-   "watch": []
-  },
-  {
    "title": "World: From forecasts to action: strengthening Africa's response to El Niño",
    "summary": "Countries: World, Malawi Source: Norwegian Refugee Council As the latest El Niño threatens extreme weather across Africa, NORCAP climate experts are turning weather and climate data into early community defences. By Gifty Baah Published 26. Nov 2026 In Malawi, a farmer listening to a seasonal forecast hears that rainfall is likely to be below normal. But one important question remains unanswered: ",
    "url": "https://reliefweb.int/report/world/forecasts-action-strengthening-africas-response-el-nino",
@@ -7037,90 +7469,6 @@
    "flag": "🇲🇬",
    "region": "Sub-Saharan Africa",
    "baseline": 3.46,
-   "watch": []
-  },
-  {
-   "title": "Eastern Chad - Sudanese Situation - Flash Updates #60 (01 November 2026)",
-   "summary": "Countries: Chad, Sudan Source: UN High Commissioner for Refugees Please refer to the attached file. UPDATE ON SITUATION IN SUDAN Context From 25 October to 1 November 2026, the security situation in eastern Chad remained relatively calm, despite a slight increase in reported incidents compared to the previous week, with limited impact on humanitarian operations. Crime and civil unrest remained the",
-   "url": "https://reliefweb.int/report/chad/eastern-chad-sudanese-situation-flash-updates-60-01-november-2026",
-   "time": "2026-11-26T15:03:10+00:00",
-   "tier": "A",
-   "category": "unrest",
-   "country": "Chad",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "ReliefWeb updates",
-     "url": "https://reliefweb.int/report/chad/eastern-chad-sudanese-situation-flash-updates-60-01-november-2026",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-11-27T03:05:25.266151+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "669d492c7fbf",
-   "flag": "🇹🇩",
-   "region": "Sub-Saharan Africa",
-   "baseline": 4.62,
-   "watch": []
-  },
-  {
-   "title": "Mozambique Conflict Monitor: Almost 10 years into the insurgency, ISM threatens to expand",
-   "summary": "Country: Mozambique Source: Armed Conflict Location & Event Data Please refer to the attached file. ISM’s sustained and increasing presence in Mozambique will significantly impact security sector reform, strategic investments, and the movement of people and goods. Author Peter Bofin Regional Expert, Southeast Africa Executive summary As the insurgency in Mozambique enters its 10th year and the end",
-   "url": "https://reliefweb.int/report/mozambique/mozambique-conflict-monitor-almost-10-years-insurgency-ism-threatens-expand",
-   "time": "2026-11-26T15:03:06+00:00",
-   "tier": "A",
-   "category": "transport",
-   "country": "Mozambique",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "ReliefWeb updates",
-     "url": "https://reliefweb.int/report/mozambique/mozambique-conflict-monitor-almost-10-years-insurgency-ism-threatens-expand",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-11-27T03:05:25.266151+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "156ac5dbfbb9",
-   "flag": "🇲🇿",
-   "region": "Sub-Saharan Africa",
-   "baseline": 3.83,
-   "watch": []
-  },
-  {
-   "title": "Beau Lamarre-Condon used his service weapon to murder two men. Did NSW police recruiters miss any red flags?",
-   "summary": "",
-   "url": "https://www.theguardian.com/australia-news/2026/nov/27/beau-lamarre-condon-service-weapon-murder-police-recruiters-ntwnfb",
-   "time": "2026-11-26T14:26:00+00:00",
-   "tier": "B",
-   "category": "crime",
-   "country": "United Kingdom",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "The Guardian World",
-     "url": "https://www.theguardian.com/australia-news/2026/nov/27/beau-lamarre-condon-service-weapon-murder-police-recruiters-ntwnfb",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-11-26T20:24:33.081562+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "132f51c24a2d",
-   "flag": "🇬🇧",
-   "region": "Western Europe",
-   "baseline": 1.29,
    "watch": []
   },
   {
@@ -7180,62 +7528,6 @@
    "watch": []
   },
   {
-   "title": "Housing crisis on the ballot: Anger boils over ahead of Spanish election",
-   "summary": "",
-   "url": "https://www.france24.com/en/tv-shows/focus/20261126-housing-crisis-on-the-ballot-anger-boils-over-ahead-of-spanish-election",
-   "time": "2026-11-26T13:33:21+00:00",
-   "tier": "B",
-   "category": "unrest",
-   "country": "Spain",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/tv-shows/focus/20261126-housing-crisis-on-the-ballot-anger-boils-over-ahead-of-spanish-election",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-11-26T20:24:33.081562+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "bc6a87f42623",
-   "flag": "🇪🇸",
-   "region": "Western Europe",
-   "baseline": 1.39,
-   "watch": []
-  },
-  {
-   "title": "The Persecution Continues: Minority Communities Under Sustained Attack in Bangladesh (January - October 2026)",
-   "summary": "Country: Bangladesh Source: Human Rights Congress for Bangladesh Minorities Please refer to the attached file. Between 1 January and 31 October 2026, the Human Rights Congress for Bangladesh Minorities (HRCBM) documented 1,445 incidents affecting religious, ethnic, and Indigenous minority communities across all 64 districts and eight administrative divisions of Bangladesh . The Persecution Continu",
-   "url": "https://reliefweb.int/report/bangladesh/persecution-continues-minority-communities-under-sustained-attack-bangladesh-january-october-2026",
-   "time": "2026-11-26T13:33:19+00:00",
-   "tier": "A",
-   "category": "crime",
-   "country": "Bangladesh",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "ReliefWeb updates",
-     "url": "https://reliefweb.int/report/bangladesh/persecution-continues-minority-communities-under-sustained-attack-bangladesh-january-october-2026",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-11-26T20:24:33.081562+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "6b57c5fe3111",
-   "flag": "🇧🇩",
-   "region": "South Asia",
-   "baseline": 3.12,
-   "watch": []
-  },
-  {
    "title": "World: Mixed Migration Review 2026 - Migration in the age of polycrisis",
    "summary": "Countries: World, Bangladesh, Burkina Faso, Burundi, Chad, Colombia, Costa Rica, Ecuador, Egypt, Ethiopia, Iran (Islamic Republic of), Kenya, Lebanon, Libya, Mali, Morocco, Niger, occupied Palestinian territory, Panama, Peru, Somalia, South Sudan, Syrian Arab Republic, Tunisia, Venezuela (Bolivarian Republic of), Yemen Source: Mixed Migration Centre Please refer to the attached file. In late Febru",
    "url": "https://reliefweb.int/report/world/mixed-migration-review-2026-migration-age-polycrisis",
@@ -7289,34 +7581,6 @@
    "flag": "🇿🇼",
    "region": "Sub-Saharan Africa",
    "baseline": 3.52,
-   "watch": []
-  },
-  {
-   "title": "World: UNHCR Global Appeal 2027",
-   "summary": "Countries: World, Burkina Faso, Central African Republic, Chad, Democratic Republic of the Congo, Ethiopia, Lebanon, Mali, Myanmar, Niger, Nigeria, South Sudan, Sudan, Syrian Arab Republic, Ukraine Source: UN High Commissioner for Refugees Please refer to the attached file. High Commissioner’s Foreword In my first year as High Commissioner for Refugees, I have visited 15 countries. I have witnesse",
-   "url": "https://reliefweb.int/report/world/unhcr-global-appeal-2027",
-   "time": "2026-11-26T12:44:08+00:00",
-   "tier": "A",
-   "category": "unrest",
-   "country": "Sudan",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "ReliefWeb updates",
-     "url": "https://reliefweb.int/report/world/unhcr-global-appeal-2027",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-11-26T20:24:33.081562+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "0677a490afe8",
-   "flag": "🇸🇩",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.76,
    "watch": []
   },
   {
@@ -7936,34 +8200,6 @@
    "watch": []
   },
   {
-   "title": "‘Russia wants more than Ukraine,’ Germany’s Merz warns – as it happened",
-   "summary": "",
-   "url": "https://www.theguardian.com/world/live/2026/nov/25/ukraine-russia-energy-strikes-mark-rutte-donald-trump-friedrich-merz-germany-latest-news-updates",
-   "time": "2026-11-25T16:20:53+00:00",
-   "tier": "B",
-   "category": "cyber",
-   "country": "Russia",
-   "city": "Moscow",
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "The Guardian World",
-     "url": "https://www.theguardian.com/world/live/2026/nov/25/ukraine-russia-energy-strikes-mark-rutte-donald-trump-friedrich-merz-germany-latest-news-updates",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-11-25T19:36:24.248360+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "37ef6eea04ca",
-   "flag": "🇷🇺",
-   "region": "Eastern Europe",
-   "baseline": 4.39,
-   "watch": []
-  },
-  {
    "title": "Green forest fire notification in India",
    "summary": "On 12/11/2026, a forest fire started in India, until 25/11/2026.",
    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034077",
@@ -8017,34 +8253,6 @@
    "flag": "🇷🇸",
    "region": "Eastern Europe",
    "baseline": 2.13,
-   "watch": []
-  },
-  {
-   "title": "Kremlin declines comment on reports 700,000 Russian soldiers killed in Ukraine war",
-   "summary": "",
-   "url": "https://www.france24.com/en/europe/20261125-kremlin-declines-comment-reports-700-000-russian-soldiers-killed-ukraine-war",
-   "time": "2026-11-25T15:14:07+00:00",
-   "tier": "B",
-   "category": "cyber",
-   "country": "Ukraine",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261125-kremlin-declines-comment-reports-700-000-russian-soldiers-killed-ukraine-war",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-11-25T19:36:24.248360+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "0054e3674b7c",
-   "flag": "🇺🇦",
-   "region": "Eastern Europe",
-   "baseline": 3.63,
    "watch": []
   },
   {
@@ -9445,123 +9653,6 @@
    "flag": "🇳🇵",
    "region": "South Asia",
    "baseline": 2.76,
-   "watch": []
-  },
-  {
-   "title": "Green forest fire notification in Nigeria, Cameroon",
-   "summary": "On 12/11/2026, a forest fire started in Nigeria, Cameroon, until 22/11/2026.",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034018",
-   "time": "2026-11-23T20:12:27+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Nigeria",
-   "city": null,
-   "lat": 11.781031726986953,
-   "lon": 14.720667258283344,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "GDACS disaster alerts",
-     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034018",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-11-23T21:25:55.624148+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "e59a98a065e6",
-   "flag": "🇳🇬",
-   "region": "Sub-Saharan Africa",
-   "baseline": 4.3,
-   "watch": []
-  },
-  {
-   "title": "Green forest fire notification in Benin",
-   "summary": "On 16/11/2026, a forest fire started in Benin, until 23/11/2026.",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034045",
-   "time": "2026-11-23T20:05:32+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Benin",
-   "city": null,
-   "lat": 11.012001512384979,
-   "lon": 1.6520442289332458,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "GDACS disaster alerts",
-     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034045",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-11-23T21:25:55.624148+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "58a52fbd7818",
-   "flag": "🇧🇯",
-   "region": "Sub-Saharan Africa",
-   "baseline": 3.24,
-   "watch": []
-  },
-  {
-   "title": "Green flood alert in Thailand",
-   "summary": "On 22/11/2026, a flood started in Thailand, lasting until 24/11/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104297",
-   "time": "2026-11-23T13:55:00+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Thailand",
-   "city": null,
-   "lat": 7.543525,
-   "lon": 99.9971582,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "GDACS disaster alerts",
-     "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104297",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-11-23T21:25:55.624148+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "ae28b4d39e68",
-   "flag": "🇹🇭",
-   "region": "East & SE Asia",
-   "baseline": 2.27,
-   "watch": []
-  },
-  {
-   "title": "India pledges $1.6bn to Nepal in reset of ties",
-   "summary": "",
-   "url": "https://www.bbc.co.uk/news/articles/cwx2ervemj4ko?at_medium=RSS&at_campaign=rss",
-   "time": "2026-11-23T13:39:30+00:00",
-   "tier": "B",
-   "category": "hazard",
-   "country": "India",
-   "city": "Delhi",
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cwx2ervemj4ko?at_medium=RSS&at_campaign=rss",
-     "tier": "B"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/23/india-pledges-1-6bn-in-flood-relief-for-nepal?traffic_source=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-11-23T21:25:55.624148+00:00",
-   "confidence": "B2",
-   "corroboration": 2,
-   "id": "1f76cb07cdee",
-   "flag": "🇮🇳",
-   "region": "South Asia",
-   "baseline": 2.54,
    "watch": []
   },
   {
@@ -11662,34 +11753,6 @@
    "flag": "🇨🇴",
    "region": "Latin America & Caribbean",
    "baseline": 3.26,
-   "watch": []
-  },
-  {
-   "title": "Italy",
-   "summary": "Updated information about national strike (‘Warnings and insurance’ page).",
-   "url": "https://www.gov.uk/foreign-travel-advice/italy",
-   "time": "2026-10-29T14:15:12+00:00",
-   "tier": "A",
-   "category": "advisory",
-   "country": "Italy",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "UK FCDO travel advice updates",
-     "url": "https://www.gov.uk/foreign-travel-advice/italy",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-11-01T21:14:54.337904+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "4fa657d13562",
-   "flag": "🇮🇹",
-   "region": "Western Europe",
-   "baseline": 1.48,
    "watch": []
   },
   {
