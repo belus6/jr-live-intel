@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-29T01:32:15.626656+00:00",
+ "generated": "2026-11-29T09:28:36.967847+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 1,
   "2": 38,
-  "3": 19,
-  "4": 4,
+  "3": 20,
+  "4": 3,
   "5": 2
  },
  "watch_hits": [],
@@ -31,6 +31,16 @@
     "severity": 3,
     "confidence": "C2",
     "time": "2026-11-28T19:30:00+00:00"
+   },
+   {
+    "id": "e90a63676fa4",
+    "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains",
+    "country": "Taiwan",
+    "city": "Taipei",
+    "category": "political",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-11-29T04:14:06+00:00"
    },
    {
     "id": "f0a191cac926",
@@ -63,34 +73,24 @@
     "time": "2026-11-28T10:49:21+00:00"
    },
    {
-    "id": "19609a254f8d",
-    "title": "M4.5 earthquake, 10 km ENE of Ambon, Indonesia",
-    "country": "Indonesia",
+    "id": "3b4d41c32e38",
+    "title": "M4.6 earthquake, 59 km NE of Lae, Papua New Guinea",
+    "country": "Papua New Guinea",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-11-28T20:20:34.457000+00:00"
+    "time": "2026-11-29T08:38:17.301000+00:00"
    },
    {
-    "id": "9476fbd9297e",
-    "title": "M4.5 earthquake, Bonin Islands, Japan region",
+    "id": "e47620d2d065",
+    "title": "M5.0 earthquake, 36 km WNW of Naha, Japan",
     "country": "Japan",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-11-28T19:25:35.317000+00:00"
-   },
-   {
-    "id": "cb19a949c3ef",
-    "title": "M4.5 earthquake, 154 km WSW of Banda Aceh, Indonesia",
-    "country": "Indonesia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-11-28T08:30:38.530000+00:00"
+    "time": "2026-11-29T04:17:11.625000+00:00"
    }
   ],
   "Eastern Europe": [
@@ -123,6 +123,16 @@
     "severity": 3,
     "confidence": "C2",
     "time": "2026-11-28T19:30:00+00:00"
+   },
+   {
+    "id": "32ec6475d973",
+    "title": "General Staff: Russia has lost 1,653,465 troops in Ukraine since Feb. 24, 2022",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-11-29T07:28:14+00:00"
    },
    {
     "id": "0f289dcc6d9c",
@@ -163,16 +173,6 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-11-28T18:06:10+00:00"
-   },
-   {
-    "id": "f3691cdcc616",
-    "title": "General Staff: Russia has lost 1,650,986 troops in Ukraine since Feb. 24, 2022",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-11-28T07:04:19+00:00"
    }
   ],
   "Middle East & N. Africa": [
@@ -197,8 +197,28 @@
     "time": "2026-11-28T19:00:00+00:00"
    },
    {
+    "id": "788098a034ca",
+    "title": "Saudi-led coalition strikes Houthi targets in Yemen",
+    "country": "Yemen",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-11-29T09:05:49+00:00"
+   },
+   {
     "id": "cb6e9448a12e",
     "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
+    "country": "Yemen",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-11-29T00:00:47+00:00"
+   },
+   {
+    "id": "5c90aed6cc32",
+    "title": "LIVE: Iran says US drone struck boat; fighting rages in Yemen",
     "country": "Yemen",
     "city": null,
     "category": "conflict",
@@ -227,34 +247,14 @@
     "time": "2026-11-28T14:32:16+00:00"
    },
    {
-    "id": "fd96e182f4e1",
-    "title": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
-    "country": "Iran",
+    "id": "18f7bc7cb7a9",
+    "title": "Green forest fire notification in Ethiopia, South Sudan",
+    "country": "Sudan",
     "city": null,
-    "category": "transport",
+    "category": "hazard",
     "severity": 2,
-    "confidence": "B3",
-    "time": "2026-11-28T23:57:47+00:00"
-   },
-   {
-    "id": "68d9e4fdc199",
-    "title": "Syrian Kurds protest against Baghdad leader's moves to assert central control",
-    "country": "Iraq",
-    "city": "Baghdad",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-11-28T10:45:18+00:00"
-   },
-   {
-    "id": "6667c041989b",
-    "title": "Why is Trump backing Iraq’s anti-smuggling campaign?",
-    "country": "Iraq",
-    "city": "Baghdad",
-    "category": "transport",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-11-28T10:32:42+00:00"
+    "confidence": "A1",
+    "time": "2026-11-29T04:03:36+00:00"
    }
   ],
   "Western Europe": [
@@ -277,6 +277,16 @@
     "severity": 2,
     "confidence": "B1",
     "time": "2026-11-28T10:59:52+00:00"
+   },
+   {
+    "id": "a785dc22192a",
+    "title": "Men in Vienna rally against violence towards women",
+    "country": "Austria",
+    "city": "Vienna",
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-11-29T01:08:17+00:00"
    },
    {
     "id": "11ecded28123",
@@ -319,37 +329,17 @@
     "time": "2026-11-28T11:17:11+00:00"
    },
    {
-    "id": "86d8dd2ef06a",
-    "title": "Australia’s east coast deluged by storms as roads flood and damaging winds forecast for NSW and Victoria",
-    "country": "United Kingdom",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-11-28T02:39:28+00:00"
-   },
-   {
-    "id": "b4eafc9f9e16",
-    "title": "Bulgarians demand action by French after Marseille match violence",
+    "id": "236407d57ce7",
+    "title": "French Polynesia - Level 1: Exercise Normal Precautions",
     "country": "France",
-    "city": "Marseille",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-11-28T02:30:27+00:00"
+    "city": null,
+    "category": "advisory",
+    "severity": 1,
+    "confidence": "A1",
+    "time": "2026-12-02T00:00:00+00:00"
    }
   ],
   "Latin America & Caribbean": [
-   {
-    "id": "3d759b384875",
-    "title": "El Nino-linked deluges flood cities in Peru, Ecuador",
-    "country": "Peru",
-    "city": null,
-    "category": "hazard",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-11-28T04:57:32+00:00"
-   },
    {
     "id": "ee9dea1981e3",
     "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
@@ -371,24 +361,14 @@
     "time": "2026-11-28T21:47:53+00:00"
    },
    {
-    "id": "e009c0de1180",
-    "title": "M4.6 earthquake, 26 km NNW of Cuya, Chile",
-    "country": "Chile",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-11-28T02:55:35.595000+00:00"
-   },
-   {
-    "id": "3c490fc28a16",
-    "title": "M5.2 earthquake, 93 km W of San Antonio de los Cobres, Argentina",
+    "id": "ffc4b0d18282",
+    "title": "Green flood alert in Argentina",
     "country": "Argentina",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-11-28T02:25:05.520000+00:00"
+    "time": "2026-11-29T09:07:43+00:00"
    }
   ],
   "Oceania": [
@@ -403,6 +383,16 @@
     "time": "2026-11-28T17:10:04.081000+00:00"
    },
    {
+    "id": "94faa7a5693f",
+    "title": "Australia’s Labor suffers landslide defeat in Victoria state election",
+    "country": "Australia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-11-29T01:53:50+00:00"
+   },
+   {
     "id": "9fd8af1e2862",
     "title": "M4.8 earthquake, 204 km E of Sola, Vanuatu",
     "country": "Vanuatu",
@@ -411,26 +401,6 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-11-28T23:31:36.279000+00:00"
-   },
-   {
-    "id": "1d077a4bcac8",
-    "title": "M4.6 earthquake, 132 km E of Neiafu, Tonga",
-    "country": "Tonga",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-11-28T09:16:40.051000+00:00"
-   },
-   {
-    "id": "915c3cfe3daa",
-    "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-    "country": "Australia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-11-28T07:31:14+00:00"
    }
   ],
   "South Asia": [
@@ -447,14 +417,14 @@
   ],
   "Sub-Saharan Africa": [
    {
-    "id": "b1406fa04e74",
-    "title": "Uganda starts mRNA Ebola vaccine trial in first for Africa",
-    "country": "Uganda",
+    "id": "803778de57f0",
+    "title": "Green forest fire notification in Chad",
+    "country": "Chad",
     "city": null,
-    "category": "health",
+    "category": "hazard",
     "severity": 2,
-    "confidence": "B2",
-    "time": "2026-11-28T07:22:17+00:00"
+    "confidence": "A1",
+    "time": "2026-11-29T08:02:02+00:00"
    },
    {
     "id": "c6af53e9e1f0",
@@ -485,16 +455,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-11-28T11:00:40+00:00"
-   },
-   {
-    "id": "34218cb4bd28",
-    "title": "Uganda launches first African trial of mRNA Bundibugyo Ebola vaccine",
-    "country": "Uganda",
-    "city": null,
-    "category": "health",
-    "severity": 2,
-    "confidence": "C4",
-    "time": "2026-11-28T09:14:15+00:00"
    }
   ],
   "North America": [
