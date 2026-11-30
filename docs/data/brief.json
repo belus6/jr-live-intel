@@ -1,15 +1,17 @@
 {
- "generated": "2026-11-30T00:20:47.469388+00:00",
+ "generated": "2026-11-30T08:51:28.393522+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 1,
-  "2": 34,
-  "3": 18,
-  "4": 8,
-  "5": 1
+  "2": 43,
+  "3": 25,
+  "4": 9,
+  "5": 2
  },
- "watch_hits": [],
+ "watch_hits": [
+  "e3b6a6a8911d"
+ ],
  "regions": {
   "East & SE Asia": [
    {
@@ -33,14 +35,54 @@
     "time": "2026-11-29T17:30:00+00:00"
    },
    {
-    "id": "e90a63676fa4",
-    "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains",
-    "country": "Taiwan",
-    "city": "Taipei",
-    "category": "political",
-    "severity": 3,
+    "id": "a3c642ca1202",
+    "title": "Indonesia’s Prabowo claims former police chief wanted to ‘kill’ him",
+    "country": "Indonesia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
     "confidence": "B3",
-    "time": "2026-11-29T04:14:06+00:00"
+    "time": "2026-11-30T07:19:10+00:00"
+   },
+   {
+    "id": "79a07eef5949",
+    "title": "Green flood alert in Vietnam",
+    "country": "Vietnam",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-11-30T06:58:02+00:00"
+   },
+   {
+    "id": "12165b7e9809",
+    "title": "Indonesians demand justice after teen dies in alleged bullying attack",
+    "country": "Indonesia",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-11-30T03:56:57+00:00"
+   },
+   {
+    "id": "04adf7848130",
+    "title": "Ex-Philippines president Duterte faces blockbuster ICC trial for crimes against humanity",
+    "country": "Philippines",
+    "city": null,
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-11-30T03:09:22+00:00"
+   },
+   {
+    "id": "0bb76002c818",
+    "title": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
+    "country": "Myanmar",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-11-30T00:47:55+00:00"
    },
    {
     "id": "28e272bde66d",
@@ -51,46 +93,88 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-11-29T15:19:02.767000+00:00"
+   }
+  ],
+  "Sub-Saharan Africa": [
+   {
+    "id": "f518d43b444f",
+    "title": "Public health emergency of international concern (PHEIC) Epidemic of Ebola Bundibugyo virus disease in the Democratic Republic of the Congo: temporary recommendations, November 2026",
+    "country": "DRC",
+    "city": null,
+    "category": "health",
+    "severity": 5,
+    "confidence": "A1",
+    "time": "2026-11-30T00:45:29+00:00"
    },
    {
-    "id": "3b4d41c32e38",
-    "title": "M4.6 earthquake, 59 km NE of Lae, Papua New Guinea",
-    "country": "Papua New Guinea",
+    "id": "21a1023d4388",
+    "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+    "country": "Somalia",
+    "city": null,
+    "category": "terrorism",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-11-30T05:00:30+00:00"
+   },
+   {
+    "id": "7813147887ba",
+    "title": "Remarks by the Special Representative of the Secretary-General and Head of the United Nations Mission in South Sudan, Anita Kiki Gbeho - AU-IGAD-UN Joint Task Force, Addis Ababa (27 November 2026)",
+    "country": "South Sudan",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-11-30T02:37:45+00:00"
+   },
+   {
+    "id": "fadaf5c3b005",
+    "title": "Green forest fire notification in Mozambique",
+    "country": "Mozambique",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-11-29T08:38:17.301000+00:00"
+    "time": "2026-11-30T08:09:02+00:00"
    },
    {
-    "id": "eb48566cafda",
-    "title": "M4.9 earthquake, 182 km NW of Tobelo, Indonesia",
-    "country": "Indonesia",
+    "id": "1a58a9e48869",
+    "title": "UN peacekeepers patrol in eastern DRC amid increasing violence and Ebola",
+    "country": "DRC",
     "city": null,
+    "category": "health",
+    "severity": 2,
+    "confidence": "C4",
+    "time": "2026-11-30T08:00:59+00:00"
+   },
+   {
+    "id": "65ac4dcc1823",
+    "title": "Mozambique: Humanitarian Snapshot, as of October 2026",
+    "country": "Mozambique",
+    "city": "Maputo",
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-11-29T04:54:24.382000+00:00"
+    "time": "2026-11-30T07:11:00+00:00"
    },
    {
-    "id": "e47620d2d065",
-    "title": "M5.0 earthquake, 36 km WNW of Naha, Japan",
-    "country": "Japan",
+    "id": "e5e1a0741381",
+    "title": "Ebola death toll tops 6,000 in DR Congo’s worst outbreak on record",
+    "country": "DRC",
     "city": null,
-    "category": "hazard",
+    "category": "health",
     "severity": 2,
-    "confidence": "A1",
-    "time": "2026-11-29T04:17:11.625000+00:00"
+    "confidence": "B3",
+    "time": "2026-11-30T03:51:47+00:00"
    },
    {
-    "id": "68aa8bbdfc13",
-    "title": "M4.5 earthquake, 164 km NW of Tobelo, Indonesia",
-    "country": "Indonesia",
+    "id": "9d59b519c14f",
+    "title": "UNICEF Democratic Republic of the Congo Ebola Situation Report No. 5 - 31 October 2026",
+    "country": "DRC",
     "city": null,
-    "category": "hazard",
+    "category": "health",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-11-29T01:04:20.606000+00:00"
+    "time": "2026-11-30T02:00:42+00:00"
    }
   ],
   "South Asia": [
@@ -155,6 +239,16 @@
     "time": "2026-11-29T15:30:00+00:00"
    },
    {
+    "id": "606277ffc866",
+    "title": "M5.1 earthquake, 78 km NNW of Thang, India",
+    "country": "India",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-11-30T02:48:30.339000+00:00"
+   },
+   {
     "id": "0a5ef3c91e5e",
     "title": "Bangladesh : Awami League activist killed during nationwide protest",
     "country": "Bangladesh",
@@ -163,16 +257,6 @@
     "severity": 2,
     "confidence": "C4",
     "time": "2026-11-29T17:30:00+00:00"
-   },
-   {
-    "id": "b3061a10d2ac",
-    "title": "AICWA Threatens Protest Against Netflix Over Pakistani Series Jo Bachay Hain Sang Samait Lo",
-    "country": "Pakistan",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "C4",
-    "time": "2026-11-29T16:30:00+00:00"
    }
   ],
   "North America": [
@@ -197,14 +281,24 @@
     "time": "2026-11-29T12:00:09+00:00"
    },
    {
-    "id": "161e9b23ece3",
-    "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+    "id": "8a5522795e09",
+    "title": "Green earthquake (Magnitude 7.4M, Depth:10km) in United States 30/11/2026 03:07 UTC, Few people affected in MMI IV.",
     "country": "United States",
-    "city": "Los Angeles",
+    "city": null,
     "category": "hazard",
     "severity": 2,
-    "confidence": "B2",
-    "time": "2026-11-29T02:00:28+00:00"
+    "confidence": "A1",
+    "time": "2026-11-30T03:18:30+00:00"
+   },
+   {
+    "id": "fb0e73bb465f",
+    "title": "World: Historic low in measles deaths, but immunization gaps threaten progress",
+    "country": "United States",
+    "city": null,
+    "category": "health",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-11-30T02:46:40+00:00"
    },
    {
     "id": "e507736dc9d9",
@@ -215,16 +309,6 @@
     "severity": 2,
     "confidence": "C4",
     "time": "2026-11-29T16:30:00+00:00"
-   },
-   {
-    "id": "f04dc934e01e",
-    "title": "Pilot ordered to abort landing as earthquake shakes LAX",
-    "country": "United States",
-    "city": "Los Angeles",
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-11-29T00:25:48+00:00"
    }
   ],
   "Middle East & N. Africa": [
@@ -259,6 +343,36 @@
     "time": "2026-11-29T12:38:34+00:00"
    },
    {
+    "id": "f3d85c4a4ce3",
+    "title": "Yemen president to continue military operations ‘until Houthis defeated’",
+    "country": "Yemen",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-11-30T05:41:56+00:00"
+   },
+   {
+    "id": "391d6bdd1f57",
+    "title": "oPt: MSF condemns Israeli drone strike that killed two staff working in Gaza City clinic",
+    "country": "Palestine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-11-30T02:42:01+00:00"
+   },
+   {
+    "id": "e3b6a6a8911d",
+    "title": "Syrian Arab Republic - Emergency Mobility Tracking and Cross Border Monitoring Situation Update - Round 25 (17 November 2026)",
+    "country": "Lebanon",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-11-30T01:20:36+00:00"
+   },
+   {
     "id": "0184bdcbf8e8",
     "title": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
     "country": "Israel",
@@ -277,36 +391,6 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-11-29T15:58:52+00:00"
-   },
-   {
-    "id": "015b5f22063d",
-    "title": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
-    "country": "Israel",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-11-29T14:58:55+00:00"
-   },
-   {
-    "id": "eeefc9c0efe8",
-    "title": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports",
-    "country": "Saudi Arabia",
-    "city": "Riyadh",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-11-29T10:27:14+00:00"
-   },
-   {
-    "id": "788098a034ca",
-    "title": "Saudi-led coalition strikes Houthi targets in Yemen",
-    "country": "Yemen",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-11-29T09:05:49+00:00"
    }
   ],
   "Eastern Europe": [
@@ -319,6 +403,26 @@
     "severity": 4,
     "confidence": "C4",
     "time": "2026-11-29T16:05:13+00:00"
+   },
+   {
+    "id": "bd4953072a6b",
+    "title": "General Staff: Russia has lost 1,656,343 troops in Ukraine since Feb. 24, 2022",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-11-30T07:18:59+00:00"
+   },
+   {
+    "id": "081de2743faa",
+    "title": "Russian drone strike injures child in western Ukraine's Lviv Oblast",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-11-30T03:39:11+00:00"
    },
    {
     "id": "2e88f963fddd",
@@ -361,37 +465,111 @@
     "time": "2026-11-29T10:57:04+00:00"
    },
    {
-    "id": "220dd32f7a16",
-    "title": "Ukraine ready for ceasefire along current front line, Zelensky says",
+    "id": "ddaa4af5acc8",
+    "title": "'I screamed, everyone screamed' — Kyiv Oblast town still in shock week after devastating Russian drone strike",
     "country": "Ukraine",
     "city": "Kyiv",
     "category": "conflict",
     "severity": 3,
     "confidence": "C4",
-    "time": "2026-11-29T10:25:29+00:00"
-   },
+    "time": "2026-11-29T10:57:04+00:00"
+   }
+  ],
+  "Western Europe": [
    {
-    "id": "d479af333525",
-    "title": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes",
-    "country": "Estonia",
-    "city": null,
-    "category": "conflict",
+    "id": "50bc227fa3be",
+    "title": "Spain election exposes deep divisions over Sanchez’s legacy",
+    "country": "Spain",
+    "city": "Madrid",
+    "category": "political",
     "severity": 3,
     "confidence": "B3",
-    "time": "2026-11-29T10:00:06+00:00"
+    "time": "2026-11-30T05:47:11+00:00"
    },
    {
-    "id": "32ec6475d973",
-    "title": "General Staff: Russia has lost 1,653,465 troops in Ukraine since Feb. 24, 2022",
-    "country": "Ukraine",
+    "id": "d19f526f549a",
+    "title": "Rightwing figures hail Spain election as Le Pen celebrates ‘patriotic wave’ sweeping Europe",
+    "country": "Spain",
     "city": null,
-    "category": "conflict",
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-11-30T03:17:40+00:00"
+   },
+   {
+    "id": "8b01949cb31c",
+    "title": "Who is Alberto Nuñez Feijoo, the 'predictable' conservative set to be Spain's next PM?",
+    "country": "Spain",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-11-30T00:19:17+00:00"
+   },
+   {
+    "id": "6d782ef1135b",
+    "title": "Man charged with murder of 16-year-old girl in Newham, east London",
+    "country": "United Kingdom",
+    "city": "London",
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-11-29T16:50:17+00:00"
+   },
+   {
+    "id": "236407d57ce7",
+    "title": "French Polynesia - Level 1: Exercise Normal Precautions",
+    "country": "France",
+    "city": null,
+    "category": "advisory",
+    "severity": 1,
+    "confidence": "A1",
+    "time": "2026-12-02T00:00:00+00:00"
+   }
+  ],
+  "Oceania": [
+   {
+    "id": "24770605239e",
+    "title": "One Nation, a Greens-Labor bloc and a socialist: what the Victorian election results could mean for the upper house",
+    "country": "Australia",
+    "city": null,
+    "category": "political",
     "severity": 3,
-    "confidence": "C4",
-    "time": "2026-11-29T07:28:14+00:00"
+    "confidence": "B3",
+    "time": "2026-11-30T05:41:31+00:00"
+   },
+   {
+    "id": "2e8e75720249",
+    "title": "M4.6 earthquake, 64 km NNW of Arthurs Point, New Zealand",
+    "country": "New Zealand",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-11-30T07:49:00.239000+00:00"
+   },
+   {
+    "id": "acf9265d5d90",
+    "title": "M5.2 earthquake, 173 km NW of Sola, Vanuatu",
+    "country": "Vanuatu",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-11-29T20:29:07.811000+00:00"
    }
   ],
   "Latin America & Caribbean": [
+   {
+    "id": "f5359ff26573",
+    "title": "Robot dogs join the fight against Haitian gangs",
+    "country": "Haiti",
+    "city": null,
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-11-30T03:42:48+00:00"
+   },
    {
     "id": "cfe66520d2fc",
     "title": "Bukele threatens Haitian gang members if they do not surrender",
@@ -421,152 +599,6 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-11-29T09:07:43+00:00"
-   }
-  ],
-  "Oceania": [
-   {
-    "id": "acf9265d5d90",
-    "title": "M5.2 earthquake, 173 km NW of Sola, Vanuatu",
-    "country": "Vanuatu",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-11-29T20:29:07.811000+00:00"
-   },
-   {
-    "id": "a7aa33f5ba91",
-    "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
-    "country": "Australia",
-    "city": "Sydney",
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-11-29T05:44:25+00:00"
-   },
-   {
-    "id": "da5332111c87",
-    "title": "M5.1 earthquake, 78 km SSW of Lakatoro, Vanuatu",
-    "country": "Vanuatu",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-11-29T04:14:10.013000+00:00"
-   },
-   {
-    "id": "6705dbaeecf1",
-    "title": "M5.1 earthquake, 182 km N of Hicks Bay, New Zealand",
-    "country": "New Zealand",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-11-29T02:27:59.301000+00:00"
-   },
-   {
-    "id": "94faa7a5693f",
-    "title": "Australia’s Labor suffers landslide defeat in Victoria state election",
-    "country": "Australia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-11-29T01:53:50+00:00"
-   }
-  ],
-  "Sub-Saharan Africa": [
-   {
-    "id": "21001586416d",
-    "title": "Rebranded M23 group unleashes new wave of violence in DR Congo",
-    "country": "DRC",
-    "city": null,
-    "category": "health",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-11-29T19:34:45+00:00"
-   },
-   {
-    "id": "c3692cca01ef",
-    "title": "“Baby Hema” survives Ebola after being born in treatment center",
-    "country": "DRC",
-    "city": null,
-    "category": "health",
-    "severity": 2,
-    "confidence": "C4",
-    "time": "2026-11-29T16:45:27+00:00"
-   },
-   {
-    "id": "9fa30e817ded",
-    "title": "Green forest fire notification in Madagascar",
-    "country": "Madagascar",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-11-29T16:40:04+00:00"
-   },
-   {
-    "id": "e3c18301b5ad",
-    "title": "Ebola deaths surpass 6,000 in DR Congo’s worst outbreak",
-    "country": "DRC",
-    "city": null,
-    "category": "health",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-11-29T15:13:09+00:00"
-   },
-   {
-    "id": "aa5765c60608",
-    "title": "Green forest fire notification in Central African Republic, Chad",
-    "country": "CAR",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-11-29T12:04:44+00:00"
-   },
-   {
-    "id": "803778de57f0",
-    "title": "Green forest fire notification in Chad",
-    "country": "Chad",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-11-29T08:02:02+00:00"
-   }
-  ],
-  "Western Europe": [
-   {
-    "id": "6d782ef1135b",
-    "title": "Man charged with murder of 16-year-old girl in Newham, east London",
-    "country": "United Kingdom",
-    "city": "London",
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-11-29T16:50:17+00:00"
-   },
-   {
-    "id": "a785dc22192a",
-    "title": "Men in Vienna rally against violence towards women",
-    "country": "Austria",
-    "city": "Vienna",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-11-29T01:08:17+00:00"
-   },
-   {
-    "id": "236407d57ce7",
-    "title": "French Polynesia - Level 1: Exercise Normal Precautions",
-    "country": "France",
-    "city": null,
-    "category": "advisory",
-    "severity": 1,
-    "confidence": "A1",
-    "time": "2026-12-02T00:00:00+00:00"
    }
   ]
  }
