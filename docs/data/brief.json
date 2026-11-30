@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-29T18:11:45.460201+00:00",
+ "generated": "2026-11-30T00:20:47.469388+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 1,
-  "2": 40,
-  "3": 28,
-  "4": 6,
+  "2": 34,
+  "3": 18,
+  "4": 8,
   "5": 1
  },
  "watch_hits": [],
@@ -21,16 +21,6 @@
     "severity": 5,
     "confidence": "C1",
     "time": "2026-11-29T16:45:00+00:00"
-   },
-   {
-    "id": "50af69c5e1cc",
-    "title": "Myanmar military airstrike on village school kills at least 30 people , opposition says",
-    "country": "Myanmar",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C2",
-    "time": "2026-11-28T19:30:00+00:00"
    },
    {
     "id": "b64c30d6ab54",
@@ -53,14 +43,14 @@
     "time": "2026-11-29T04:14:06+00:00"
    },
    {
-    "id": "f0a191cac926",
-    "title": "Myanmar military airstrikes on wedding and market kill at least 30",
-    "country": "Myanmar",
+    "id": "28e272bde66d",
+    "title": "M4.5 earthquake, 70 km WSW of Modisi, Indonesia",
+    "country": "Indonesia",
     "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-11-28T21:40:35+00:00"
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-11-29T15:19:02.767000+00:00"
    },
    {
     "id": "3b4d41c32e38",
@@ -91,6 +81,16 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-11-29T04:17:11.625000+00:00"
+   },
+   {
+    "id": "68aa8bbdfc13",
+    "title": "M4.5 earthquake, 164 km NW of Tobelo, Indonesia",
+    "country": "Indonesia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-11-29T01:04:20.606000+00:00"
    }
   ],
   "South Asia": [
@@ -103,6 +103,16 @@
     "severity": 4,
     "confidence": "C1",
     "time": "2026-11-29T15:15:00+00:00"
+   },
+   {
+    "id": "8d54eb293685",
+    "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
+    "country": "Pakistan",
+    "city": null,
+    "category": "terrorism",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-11-29T20:17:47+00:00"
    },
    {
     "id": "4eda3ce406ae",
@@ -145,16 +155,6 @@
     "time": "2026-11-29T15:30:00+00:00"
    },
    {
-    "id": "3bc158292d9e",
-    "title": "Indian police disperse protest outside Meta offices with water cannon",
-    "country": "India",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "C1",
-    "time": "2026-11-28T19:30:00+00:00"
-   },
-   {
     "id": "0a5ef3c91e5e",
     "title": "Bangladesh : Awami League activist killed during nationwide protest",
     "country": "Bangladesh",
@@ -175,7 +175,69 @@
     "time": "2026-11-29T16:30:00+00:00"
    }
   ],
+  "North America": [
+   {
+    "id": "c739d13a324e",
+    "title": "He nearly died fighting for ISIS. Now he's starting a new life back home in America",
+    "country": "United States",
+    "city": "Minneapolis",
+    "category": "terrorism",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-11-29T22:20:43+00:00"
+   },
+   {
+    "id": "386a0b0c5375",
+    "title": "Top Maga figures lead new rightwing group seeking recruits for ‘cold civil war’",
+    "country": "United States",
+    "city": null,
+    "category": "political",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-11-29T12:00:09+00:00"
+   },
+   {
+    "id": "161e9b23ece3",
+    "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+    "country": "United States",
+    "city": "Los Angeles",
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B2",
+    "time": "2026-11-29T02:00:28+00:00"
+   },
+   {
+    "id": "e507736dc9d9",
+    "title": "PTM united states announces protest outside World Bank headquarters against mineral resource exploitation in Pashtun homeland",
+    "country": "United States",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "C4",
+    "time": "2026-11-29T16:30:00+00:00"
+   },
+   {
+    "id": "f04dc934e01e",
+    "title": "Pilot ordered to abort landing as earthquake shakes LAX",
+    "country": "United States",
+    "city": "Los Angeles",
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-11-29T00:25:48+00:00"
+   }
+  ],
   "Middle East & N. Africa": [
+   {
+    "id": "ed8faee3399c",
+    "title": "War of words: Israel’s ‘Jewish terrorism’ debate",
+    "country": "Israel",
+    "city": null,
+    "category": "terrorism",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-11-29T19:30:23+00:00"
+   },
    {
     "id": "8d0533caa37b",
     "title": "Israeli far-right minister hails ‘historic’ first death penalty sought against Palestinian",
@@ -197,14 +259,14 @@
     "time": "2026-11-29T12:38:34+00:00"
    },
    {
-    "id": "65e3c870214f",
-    "title": "UN chief condemns drone attack in Kuwait killing two Italians",
-    "country": "Kuwait",
+    "id": "0184bdcbf8e8",
+    "title": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
+    "country": "Israel",
     "city": null,
     "category": "conflict",
     "severity": 3,
-    "confidence": "C2",
-    "time": "2026-11-28T19:00:00+00:00"
+    "confidence": "B3",
+    "time": "2026-11-29T21:15:54+00:00"
    },
    {
     "id": "5ffef3412d37",
@@ -245,16 +307,6 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-11-29T09:05:49+00:00"
-   },
-   {
-    "id": "cb6e9448a12e",
-    "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
-    "country": "Yemen",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-11-29T00:00:47+00:00"
    }
   ],
   "Eastern Europe": [
@@ -269,24 +321,14 @@
     "time": "2026-11-29T16:05:13+00:00"
    },
    {
-    "id": "28debd7d787b",
-    "title": "Bondi hero Ahmed al-Ahmed awarded highest civilian bravery honour",
-    "country": "Bulgaria",
-    "city": "Sofia",
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-11-28T23:36:34+00:00"
-   },
-   {
-    "id": "03523357050e",
-    "title": "Clashes erupt in Albania capital as protesters call for Prime Minister Edi Rama to resign",
-    "country": "Albania",
+    "id": "2e88f963fddd",
+    "title": "Russia attacked Ukraine with over 3,500 drones, bombs, missiles in past week, Zelensky says",
+    "country": "Russia",
     "city": null,
     "category": "conflict",
     "severity": 3,
-    "confidence": "C2",
-    "time": "2026-11-28T19:30:00+00:00"
+    "confidence": "C4",
+    "time": "2026-11-29T21:03:24+00:00"
    },
    {
     "id": "0a62a02ff111",
@@ -337,100 +379,38 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-11-29T10:00:06+00:00"
-   }
-  ],
-  "North America": [
+   },
    {
-    "id": "386a0b0c5375",
-    "title": "Top Maga figures lead new rightwing group seeking recruits for ‘cold civil war’",
-    "country": "United States",
+    "id": "32ec6475d973",
+    "title": "General Staff: Russia has lost 1,653,465 troops in Ukraine since Feb. 24, 2022",
+    "country": "Ukraine",
     "city": null,
-    "category": "political",
+    "category": "conflict",
     "severity": 3,
-    "confidence": "B3",
-    "time": "2026-11-29T12:00:09+00:00"
-   },
-   {
-    "id": "161e9b23ece3",
-    "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
-    "country": "United States",
-    "city": "Los Angeles",
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B2",
-    "time": "2026-11-29T02:00:28+00:00"
-   },
-   {
-    "id": "e507736dc9d9",
-    "title": "PTM united states announces protest outside World Bank headquarters against mineral resource exploitation in Pashtun homeland",
-    "country": "United States",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
     "confidence": "C4",
-    "time": "2026-11-29T16:30:00+00:00"
-   },
-   {
-    "id": "f04dc934e01e",
-    "title": "Pilot ordered to abort landing as earthquake shakes LAX",
-    "country": "United States",
-    "city": "Los Angeles",
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-11-29T00:25:48+00:00"
-   },
-   {
-    "id": "b7c45c505045",
-    "title": "Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks",
-    "country": "United States",
-    "city": "Los Angeles",
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-11-29T00:12:00+00:00"
-   },
-   {
-    "id": "122da75950a0",
-    "title": "M5.1 earthquake, 53 km SSW of Watson Lake, Canada",
-    "country": "Canada",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-11-28T20:13:33.040000+00:00"
-   },
-   {
-    "id": "0f0266667f8a",
-    "title": "Magnitude 5 earthquake hits Los Angeles area",
-    "country": "United States",
-    "city": "Los Angeles",
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-11-28T18:29:42+00:00"
+    "time": "2026-11-29T07:28:14+00:00"
    }
   ],
   "Latin America & Caribbean": [
    {
-    "id": "ee9dea1981e3",
-    "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
-    "country": "Peru",
+    "id": "cfe66520d2fc",
+    "title": "Bukele threatens Haitian gang members if they do not surrender",
+    "country": "Haiti",
     "city": null,
-    "category": "hazard",
-    "severity": 3,
+    "category": "crime",
+    "severity": 2,
     "confidence": "B3",
-    "time": "2026-11-28T22:52:21+00:00"
+    "time": "2026-11-29T22:18:21+00:00"
    },
    {
-    "id": "ecfbed539ea5",
-    "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
-    "country": "Peru",
+    "id": "57a303c936ba",
+    "title": "M4.6 earthquake, 5 km SSW of Bayano, Panama",
+    "country": "Panama",
     "city": null,
     "category": "hazard",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-11-28T21:47:53+00:00"
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-11-29T19:32:42.642000+00:00"
    },
    {
     "id": "ffc4b0d18282",
@@ -443,49 +423,69 @@
     "time": "2026-11-29T09:07:43+00:00"
    }
   ],
-  "Western Europe": [
+  "Oceania": [
    {
-    "id": "6d782ef1135b",
-    "title": "Man charged with murder of 16-year-old girl in Newham, east London",
-    "country": "United Kingdom",
-    "city": "London",
+    "id": "acf9265d5d90",
+    "title": "M5.2 earthquake, 173 km NW of Sola, Vanuatu",
+    "country": "Vanuatu",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-11-29T20:29:07.811000+00:00"
+   },
+   {
+    "id": "a7aa33f5ba91",
+    "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
+    "country": "Australia",
+    "city": "Sydney",
     "category": "crime",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-11-29T16:50:17+00:00"
+    "time": "2026-11-29T05:44:25+00:00"
    },
    {
-    "id": "a785dc22192a",
-    "title": "Men in Vienna rally against violence towards women",
-    "country": "Austria",
-    "city": "Vienna",
-    "category": "unrest",
+    "id": "da5332111c87",
+    "title": "M5.1 earthquake, 78 km SSW of Lakatoro, Vanuatu",
+    "country": "Vanuatu",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-11-29T04:14:10.013000+00:00"
+   },
+   {
+    "id": "6705dbaeecf1",
+    "title": "M5.1 earthquake, 182 km N of Hicks Bay, New Zealand",
+    "country": "New Zealand",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-11-29T02:27:59.301000+00:00"
+   },
+   {
+    "id": "94faa7a5693f",
+    "title": "Australia’s Labor suffers landslide defeat in Victoria state election",
+    "country": "Australia",
+    "city": null,
+    "category": "hazard",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-11-29T01:08:17+00:00"
-   },
-   {
-    "id": "11ecded28123",
-    "title": "British pensions department hit by cyberattack , welfare payments unaffected",
-    "country": "United Kingdom",
-    "city": null,
-    "category": "cyber",
-    "severity": 2,
-    "confidence": "C4",
-    "time": "2026-11-28T19:15:00+00:00"
-   },
-   {
-    "id": "236407d57ce7",
-    "title": "French Polynesia - Level 1: Exercise Normal Precautions",
-    "country": "France",
-    "city": null,
-    "category": "advisory",
-    "severity": 1,
-    "confidence": "A1",
-    "time": "2026-12-02T00:00:00+00:00"
+    "time": "2026-11-29T01:53:50+00:00"
    }
   ],
   "Sub-Saharan Africa": [
+   {
+    "id": "21001586416d",
+    "title": "Rebranded M23 group unleashes new wave of violence in DR Congo",
+    "country": "DRC",
+    "city": null,
+    "category": "health",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-11-29T19:34:45+00:00"
+   },
    {
     "id": "c3692cca01ef",
     "title": "“Baby Hema” survives Ebola after being born in treatment center",
@@ -535,68 +535,38 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-11-29T08:02:02+00:00"
-   },
-   {
-    "id": "c6af53e9e1f0",
-    "title": "Green forest fire notification in Cameroon",
-    "country": "Cameroon",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-11-28T20:12:16+00:00"
-   },
-   {
-    "id": "8ebb414533b4",
-    "title": "Green forest fire notification in Togo, Benin, Burkina Faso",
-    "country": "Togo",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-11-28T20:01:24+00:00"
    }
   ],
-  "Oceania": [
+  "Western Europe": [
    {
-    "id": "a7aa33f5ba91",
-    "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
-    "country": "Australia",
-    "city": "Sydney",
+    "id": "6d782ef1135b",
+    "title": "Man charged with murder of 16-year-old girl in Newham, east London",
+    "country": "United Kingdom",
+    "city": "London",
     "category": "crime",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-11-29T05:44:25+00:00"
+    "time": "2026-11-29T16:50:17+00:00"
    },
    {
-    "id": "6705dbaeecf1",
-    "title": "M5.1 earthquake, 182 km N of Hicks Bay, New Zealand",
-    "country": "New Zealand",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-11-29T02:27:59.301000+00:00"
-   },
-   {
-    "id": "94faa7a5693f",
-    "title": "Australia’s Labor suffers landslide defeat in Victoria state election",
-    "country": "Australia",
-    "city": null,
-    "category": "hazard",
+    "id": "a785dc22192a",
+    "title": "Men in Vienna rally against violence towards women",
+    "country": "Austria",
+    "city": "Vienna",
+    "category": "unrest",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-11-29T01:53:50+00:00"
+    "time": "2026-11-29T01:08:17+00:00"
    },
    {
-    "id": "9fd8af1e2862",
-    "title": "M4.8 earthquake, 204 km E of Sola, Vanuatu",
-    "country": "Vanuatu",
+    "id": "236407d57ce7",
+    "title": "French Polynesia - Level 1: Exercise Normal Precautions",
+    "country": "France",
     "city": null,
-    "category": "hazard",
-    "severity": 2,
+    "category": "advisory",
+    "severity": 1,
     "confidence": "A1",
-    "time": "2026-11-28T23:31:36.279000+00:00"
+    "time": "2026-12-02T00:00:00+00:00"
    }
   ]
  }
