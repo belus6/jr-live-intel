@@ -1,537 +1,544 @@
 {
- "generated": "2026-12-02T08:32:21.787369+00:00",
+ "generated": "2026-12-03T10:41:17.206857+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
-  "1": 1,
-  "2": 54,
+  "1": 0,
+  "2": 44,
   "3": 18,
-  "4": 4,
-  "5": 0
+  "4": 1,
+  "5": 1
  },
  "watch_hits": [
-  "ce04731b55c1",
-  "f14021a5c4ae",
-  "e1c6b65cc3f6",
-  "4d00d3c0dd9c"
+  "429a79336f1e"
  ],
  "regions": {
   "East & SE Asia": [
    {
-    "id": "905c9062e0ba",
-    "title": "Myanmar: Hpa-an District Situation Update: Challenges related to the sham election, displacement, checkpoints, rising prices, health care, and education in Ta Kreh Township (January to June 2026)",
+    "id": "6dd9819711a9",
+    "title": "At least 17 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
+    "country": "Indonesia",
+    "city": null,
+    "category": "unrest",
+    "severity": 5,
+    "confidence": "B3",
+    "time": "2026-12-03T02:48:06+00:00"
+   },
+   {
+    "id": "3d0d7fef322e",
+    "title": "Myanmar: UNICEF urges greater protection for children as violence ramps up",
     "country": "Myanmar",
     "city": null,
     "category": "conflict",
-    "severity": 4,
-    "confidence": "A1",
-    "time": "2026-12-02T04:01:55+00:00"
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-02T12:00:00+00:00"
    },
    {
-    "id": "8ac6d52db1c0",
-    "title": "Green flood alert in Philippines",
-    "country": "Philippines",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-02T08:20:39+00:00"
-   },
-   {
-    "id": "f8b0d460fc69",
-    "title": "Green flood alert in Indonesia",
+    "id": "d1d39cff0926",
+    "title": "Indonesia",
     "country": "Indonesia",
     "city": null,
-    "category": "hazard",
+    "category": "advisory",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-02T07:31:12+00:00"
+    "time": "2026-12-03T05:55:56+00:00"
    },
    {
-    "id": "0e98d86b0173",
-    "title": "Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation",
+    "id": "f24759730e86",
+    "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
+    "country": "China",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-03T03:00:38+00:00"
+   },
+   {
+    "id": "7dfb92a7af5d",
+    "title": "Papua New Guinea",
     "country": "Papua New Guinea",
     "city": null,
-    "category": "unrest",
+    "category": "advisory",
     "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-02T04:11:43+00:00"
+    "confidence": "A1",
+    "time": "2026-12-02T16:41:01+00:00"
    },
    {
-    "id": "d479eb4aec45",
-    "title": "M4.8 earthquake, 179 km WSW of Gorontalo, Indonesia",
+    "id": "fa79da152187",
+    "title": "M5.0 earthquake, 21 km W of Pariaman, Indonesia",
     "country": "Indonesia",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-01T12:11:37.376000+00:00"
-   }
-  ],
-  "Middle East & N. Africa": [
-   {
-    "id": "ce04731b55c1",
-    "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-    "country": "Lebanon",
-    "city": null,
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-01T17:47:29+00:00"
+    "time": "2026-12-02T13:17:48.163000+00:00"
    },
    {
-    "id": "53b8fde248e1",
-    "title": "Israeli militants burn nativity scene in ‘acts of terrorism’ at West Bank churches",
-    "country": "Palestine",
-    "city": null,
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-01T14:14:49+00:00"
-   },
-   {
-    "id": "568beda270e3",
-    "title": "Israeli settlers vandalise, set fire to churches in occupied West Bank",
-    "country": "Palestine",
-    "city": null,
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-01T10:07:02+00:00"
-   },
-   {
-    "id": "c74bd56cc29c",
-    "title": "From the ruins of Bara and al-Obeid, Sudan’s shifting front lines",
-    "country": "Sudan",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-02T07:26:46+00:00"
-   },
-   {
-    "id": "53ec632a06cf",
-    "title": "Live: Saudi Arabia strikes cities across Yemen, Houthi media reports",
-    "country": "Yemen",
-    "city": "Sanaa",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-02T06:52:49+00:00"
-   },
-   {
-    "id": "46d46eff4b3f",
-    "title": "The hospital bombed in a ceasefire – podcast",
-    "country": "Palestine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-02T03:00:18+00:00"
-   },
-   {
-    "id": "0a77533eef62",
-    "title": "Houthi strike on Saudi Arabia reportedly kills 60 Yemeni soldiers",
-    "country": "Saudi Arabia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-01T12:40:28+00:00"
-   },
-   {
-    "id": "06f843a5378c",
-    "title": "Sudan: Children caught in escalating Blue Nile crisis as 137,000 flee renewed violence",
-    "country": "Sudan",
-    "city": "Khartoum",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "A1",
-    "time": "2026-12-01T09:40:01+00:00"
-   }
-  ],
-  "Eastern Europe": [
-   {
-    "id": "a7a2cd69123b",
-    "title": "Massive Ukraine drone attack kills at least three people in Russia, authorities say",
-    "country": "Ukraine",
-    "city": "Kyiv",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-02T08:19:26+00:00"
-   },
-   {
-    "id": "6f0280e309a0",
-    "title": "General Staff: Russia has lost 1,660,339 troops in Ukraine since Feb. 24, 2022",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-02T07:21:20+00:00"
-   },
-   {
-    "id": "4eec82b206d9",
-    "title": "New UK sanctions follow Russia into outer space in bid to thwart Moscow's answer to Starlink",
-    "country": "Russia",
-    "city": "Moscow",
-    "category": "political",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-02T07:04:57+00:00"
-   },
-   {
-    "id": "47cac7d3d8b6",
-    "title": "Trump's Ukraine negotiators face bipartisan pushback during closed-door Senate briefing",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-02T05:12:19+00:00"
-   },
-   {
-    "id": "5eb5c8bd9f48",
-    "title": "Lithuania to reinforce troops along Russia's Kaliningrad border amid threat of provocations",
-    "country": "Lithuania",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-02T02:56:58+00:00"
-   },
-   {
-    "id": "089037974899",
-    "title": "Estonia shuts Russia border over Ukraine war, alleged sabotage",
-    "country": "Estonia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-01T21:03:42+00:00"
-   },
-   {
-    "id": "1e799812bc04",
-    "title": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – as it happened",
-    "country": "Ukraine",
-    "city": "Kyiv",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-01T17:43:22+00:00"
-   },
-   {
-    "id": "f34145f02f8a",
-    "title": "As peace talks continue, Putin signs budget locking in record military spending",
-    "country": "Russia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-01T17:20:40+00:00"
-   }
-  ],
-  "Western Europe": [
-   {
-    "id": "ff90b90addb8",
-    "title": "Lebanon: UN Finds Serious Crimes During Hostilities",
-    "country": "Switzerland",
-    "city": "Geneva",
-    "category": "political",
-    "severity": 3,
-    "confidence": "A1",
-    "time": "2026-12-02T06:02:49+00:00"
-   },
-   {
-    "id": "2d6fa029d420",
-    "title": "World: The inclusion of gender provisions in ceasefires - A guide for policy makers based on 77 ceasefires",
-    "country": "Norway",
-    "city": "Oslo",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "A1",
-    "time": "2026-12-02T05:48:15+00:00"
-   },
-   {
-    "id": "82c99ac31608",
-    "title": "Canada unveils new sanctions targeting Russia's missile program",
-    "country": "Belgium",
-    "city": "Brussels",
-    "category": "political",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-01T10:32:40+00:00"
-   },
-   {
-    "id": "a39092efc458",
-    "title": "Fewer than half of women would be confident reporting sexual assault to police – UK poll",
-    "country": "United Kingdom",
-    "city": null,
-    "category": "health",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-02T06:00:23+00:00"
-   },
-   {
-    "id": "9881905fa031",
-    "title": "World: Climate Overshoot: Implications for the Humanitarian Sector",
-    "country": "France",
-    "city": "Paris",
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-02T03:14:41+00:00"
-   },
-   {
-    "id": "e0a80c4c4c83",
-    "title": "Switzerland",
-    "country": "Switzerland",
+    "id": "8dd3ffab928a",
+    "title": "China",
+    "country": "China",
     "city": null,
     "category": "advisory",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-01T11:39:03+00:00"
-   },
-   {
-    "id": "f63b10be9731",
-    "title": "France",
-    "country": "France",
-    "city": null,
-    "category": "advisory",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-01T11:38:59+00:00"
-   },
-   {
-    "id": "9a9712be34bc",
-    "title": "Sweden",
-    "country": "Sweden",
-    "city": null,
-    "category": "advisory",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-01T11:38:31+00:00"
-   }
-  ],
-  "Latin America & Caribbean": [
-   {
-    "id": "2d699fcb3746",
-    "title": "Nearly 100 Salvadoran troops have chosen to return home from Haiti",
-    "country": "Brazil",
-    "city": "Salvador",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-01T08:57:20+00:00"
-   },
-   {
-    "id": "c933f37ce7b7",
-    "title": "Norway strengthens peace efforts in Colombia with NOK 10 million",
-    "country": "Colombia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-02T05:23:04+00:00"
-   },
-   {
-    "id": "2755d63fa9c8",
-    "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
-    "country": "El Salvador",
-    "city": null,
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-01T22:32:29+00:00"
-   },
-   {
-    "id": "cc7fbe857a11",
-    "title": "M4.6 earthquake, 13 km ESE of Bagadó, Colombia",
-    "country": "Colombia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-01T15:27:16.225000+00:00"
-   }
-  ],
-  "North America": [
-   {
-    "id": "f3d233f71bab",
-    "title": "California storm prompts emergency rescues as flooding intensifies",
-    "country": "United States",
-    "city": "Los Angeles",
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B2",
-    "time": "2026-12-01T23:01:31+00:00"
-   },
-   {
-    "id": "c258aeeb45af",
-    "title": "Canada reveals 125,000 global affairs files were breached in cyberattacks",
-    "country": "Canada",
-    "city": null,
-    "category": "cyber",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-02T02:29:22+00:00"
-   }
-  ],
-  "Sub-Saharan Africa": [
-   {
-    "id": "a2b82e7d90b8",
-    "title": "Green forest fire notification in Burkina Faso",
-    "country": "Burkina Faso",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-02T08:00:15+00:00"
-   },
-   {
-    "id": "11be3998a59d",
-    "title": "Green forest fire notification in Ghana",
-    "country": "Ghana",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-02T04:21:43+00:00"
-   },
-   {
-    "id": "eb963c928f9b",
-    "title": "Green forest fire notification in South Africa",
-    "country": "South Africa",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-02T04:11:42+00:00"
-   },
-   {
-    "id": "4bc2ee6bd7c4",
-    "title": "Ghana banks hit by cyber attacks",
-    "country": "DRC",
-    "city": null,
-    "category": "cyber",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-01T21:28:49+00:00"
-   },
-   {
-    "id": "9122a6d9fd97",
-    "title": "Tanzania: Priest among 5 sentenced to death for murdering albino child",
-    "country": "Tanzania",
-    "city": null,
-    "category": "crime",
-    "severity": 2,
-    "confidence": "C4",
-    "time": "2026-12-01T20:01:09+00:00"
-   },
-   {
-    "id": "5833d5b6c06e",
-    "title": "Pix of the Day, 1st December 2026: Ebola fight ongoing as death toll tops 6,000",
-    "country": "DRC",
-    "city": null,
-    "category": "health",
-    "severity": 2,
-    "confidence": "C4",
-    "time": "2026-12-01T13:24:53+00:00"
-   },
-   {
-    "id": "816f18094c3d",
-    "title": "Mozambique: 2026 Humanitarian Response (Conflict), as 30 September 2026 [EN/PT]",
-    "country": "Mozambique",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-01T10:41:25+00:00"
-   },
-   {
-    "id": "2748fb025ee6",
-    "title": "Volunteers in DRC receive candidate vaccine against Bundibugyo strain of Ebola",
-    "country": "DRC",
-    "city": null,
-    "category": "health",
-    "severity": 2,
-    "confidence": "C4",
-    "time": "2026-12-01T09:28:46+00:00"
+    "time": "2026-12-02T12:39:29+00:00"
    }
   ],
   "Oceania": [
    {
-    "id": "0bccd3109f10",
-    "title": "M5.3 earthquake, 71 km N of Isangel, Vanuatu",
-    "country": "Vanuatu",
+    "id": "8c7003696e9f",
+    "title": "Asio warns Jewish communities face ‘heightened’ terrorism threat as Hanukah begins",
+    "country": "Australia",
     "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-02T06:02:43.034000+00:00"
+    "category": "terrorism",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-03T10:07:42+00:00"
    },
    {
-    "id": "85ac0f2ab84a",
-    "title": "M4.6 earthquake, 40 km WNW of Kirakira, Solomon Islands",
-    "country": "Solomon Islands",
+    "id": "333f6589772c",
+    "title": "Murdoch nephew resigns from board roles after Australia child sex abuse survivor comments",
+    "country": "Australia",
     "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-02T03:18:47.226000+00:00"
+    "category": "political",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-03T08:10:06+00:00"
    },
    {
-    "id": "90ac44415344",
-    "title": "M4.7 earthquake, 22 km S of Hihifo, Tonga",
-    "country": "Tonga",
+    "id": "005a48bd8f47",
+    "title": "ABC ombudsman to investigate Victorian election night coverage after Greens leader makes complaint",
+    "country": "Australia",
     "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-02T01:06:23.489000+00:00"
+    "category": "political",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-03T07:17:04+00:00"
    },
    {
-    "id": "ce6034589ae0",
-    "title": "M5.0 earthquake, south of the Fiji Islands",
-    "country": "Fiji",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-01T09:26:47.046000+00:00"
+    "id": "bc4fc9bcc779",
+    "title": "Grace Tame calls resignations of ex-Murdoch media executive a ‘vindication’ after ‘looking to be raped’ comment",
+    "country": "Australia",
+    "city": "Sydney",
+    "category": "political",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-03T05:37:16+00:00"
    },
    {
-    "id": "9dd203b89022",
-    "title": "Green flood alert in Australia",
+    "id": "34a536178ab0",
+    "title": "M4.9 earthquake, 48 km NNE of Eimeo, Australia",
     "country": "Australia",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-01T08:44:51+00:00"
-   }
-  ],
-  "South Asia": [
-   {
-    "id": "8c1581f7ea00",
-    "title": "Bulldozer at glacial lake: Kashmiris protest India building Himalayan road",
-    "country": "India",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-02T05:37:40+00:00"
+    "time": "2026-12-03T02:21:26.119000+00:00"
    },
    {
-    "id": "1d33196b14a2",
-    "title": "Green forest fire notification in India",
-    "country": "India",
+    "id": "0a9d3a9fae9a",
+    "title": "M5.1 earthquake, 166 km SSW of ‘Ohonua, Tonga",
+    "country": "Tonga",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-01T16:59:49+00:00"
+    "time": "2026-12-02T19:05:44.330000+00:00"
+   },
+   {
+    "id": "bcb7d099eaa0",
+    "title": "Fiji",
+    "country": "Fiji",
+    "city": null,
+    "category": "advisory",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-02T16:39:58+00:00"
+   },
+   {
+    "id": "d04d093432ae",
+    "title": "Solomon Islands",
+    "country": "Solomon Islands",
+    "city": null,
+    "category": "advisory",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-02T16:38:56+00:00"
+   }
+  ],
+  "Eastern Europe": [
+   {
+    "id": "140581a54078",
+    "title": "Watch: Moment drone strike hits near Kyiv Opera House",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B1",
+    "time": "2026-12-03T05:11:47+00:00"
+   },
+   {
+    "id": "54973c883594",
+    "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-03T08:42:30+00:00"
+   },
+   {
+    "id": "c47f1e4fa5aa",
+    "title": "General Staff: Russia has lost 1,662,706 troops in Ukraine since Feb. 24, 2022",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-03T08:02:47+00:00"
+   },
+   {
+    "id": "bff449ff7d83",
+    "title": "Russian strike kills six at Kharkiv bus station, Zelensky demands sanctions",
+    "country": "Russia",
+    "city": "Moscow",
+    "category": "political",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-02T17:04:26+00:00"
+   },
+   {
+    "id": "1b18aa279b9f",
+    "title": "Russian strikes kill at least two dozen across Ukraine, damage German embassy in Kyiv",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-02T16:30:06+00:00"
+   },
+   {
+    "id": "c19b86fb48f2",
+    "title": "Russian oligarch who funded Trump Jr.'s wedding helped annex Crimea, aids Russia's war in Ukraine, journalists say",
+    "country": "Ukraine",
+    "city": null,
+    "category": "crime",
+    "severity": 2,
+    "confidence": "C4",
+    "time": "2026-12-02T18:13:16+00:00"
+   },
+   {
+    "id": "cf950e12798a",
+    "title": "Estonia border closure: After escalating Russian 'sabotage attacks' & other forms of hybrid warfare",
+    "country": "Estonia",
+    "city": "Tallinn",
+    "category": "transport",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-02T16:52:26+00:00"
+   },
+   {
+    "id": "a2ae3601d2c3",
+    "title": "M5.2 earthquake, 40 km SSE of Severo-Kuril’sk, Russia",
+    "country": "Russia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-02T11:07:30.222000+00:00"
+   }
+  ],
+  "Middle East & N. Africa": [
+   {
+    "id": "8aad43718953",
+    "title": "Live: Saudi Arabia and Houthi rebels accuse each other of missile strikes",
+    "country": "Saudi Arabia",
+    "city": "Riyadh",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B2",
+    "time": "2026-12-03T03:53:58+00:00"
+   },
+   {
+    "id": "894a818ec1c3",
+    "title": "Do these videos shared by Israel really prove that there is lots of food in Gaza?",
+    "country": "Palestine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-03T10:12:23+00:00"
+   },
+   {
+    "id": "dc95e69b2e79",
+    "title": "UAE withdraws from Sudan Quad peace group as ceasefire efforts stall",
+    "country": "UAE",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-03T09:32:30+00:00"
+   },
+   {
+    "id": "dcda9b757ee5",
+    "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
+    "country": "UAE",
+    "city": "Abu Dhabi",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-02T16:56:00+00:00"
+   },
+   {
+    "id": "11cfb6b42570",
+    "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
+    "country": "Yemen",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-02T12:00:00+00:00"
+   },
+   {
+    "id": "0ab73d9740b2",
+    "title": "Five-year-old boy drowns in Gaza as winter storm floods worsen",
+    "country": "Palestine",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-03T09:21:16+00:00"
+   },
+   {
+    "id": "8a90971c128d",
+    "title": "Green forest fire notification in South Sudan",
+    "country": "Sudan",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-03T08:04:35+00:00"
+   },
+   {
+    "id": "429a79336f1e",
+    "title": "Syria: Israeli Forces Kill Man with Down Syndrome - Villager Shot in Raid, Body Dumped at UN Site [EN/AR]",
+    "country": "Lebanon",
+    "city": "Beirut",
+    "category": "crime",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-03T06:48:39+00:00"
+   }
+  ],
+  "North America": [
+   {
+    "id": "1df6b68bb66d",
+    "title": "Mexico: Deadly floods hit Baja California, forcing hundreds to evacuate",
+    "country": "Mexico",
+    "city": "Tijuana",
+    "category": "hazard",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-03T07:04:02+00:00"
+   },
+   {
+    "id": "7e16a7c2c014",
+    "title": "M4.8 earthquake, 147 km WSW of Puerto Madero, Mexico",
+    "country": "Mexico",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-03T09:41:12.195000+00:00"
+   },
+   {
+    "id": "7281cc4185b4",
+    "title": "Adrienne Kennedy, influential US playwright, dies aged 95",
+    "country": "United States",
+    "city": "New York",
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-03T01:48:16+00:00"
+   }
+  ],
+  "Western Europe": [
+   {
+    "id": "2cd6a4dd3c9d",
+    "title": "Norway provides NOK 1.4 billion in humanitarian support to Ukraine",
+    "country": "Norway",
+    "city": null,
+    "category": "crime",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-03T06:04:35+00:00"
+   },
+   {
+    "id": "f81bbf2c9061",
+    "title": "'I don't see why that would be controversial' — Rubio signals openness to Poland's proposal to intercept Russian missiles over Ukraine",
+    "country": "Belgium",
+    "city": "Brussels",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-03T02:29:06+00:00"
+   },
+   {
+    "id": "4e87144f8a21",
+    "title": "Thames Water reports rise in serious pollution at sewage works as heatwaves hit profits",
+    "country": "United Kingdom",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-03T10:13:41+00:00"
+   },
+   {
+    "id": "a8012dd45303",
+    "title": "REPLAY: NATO Secretary General Mark Rutte holds press conference",
+    "country": "Belgium",
+    "city": "Brussels",
+    "category": "transport",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-03T09:55:10+00:00"
+   },
+   {
+    "id": "bfe105fbe6de",
+    "title": "Chile frees French athletes held over trespassing on ancient site for ad shoot",
+    "country": "France",
+    "city": "Paris",
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-03T09:51:45+00:00"
+   },
+   {
+    "id": "17dc4a32ae0e",
+    "title": "Syria: Syrie : Les forces israéliennes ont tué un homme atteint du syndrome de Down",
+    "country": "Italy",
+    "city": "Rome",
+    "category": "crime",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-03T06:50:40+00:00"
+   }
+  ],
+  "Sub-Saharan Africa": [
+   {
+    "id": "e62f1f953247",
+    "title": "Mali - Mise à jour des messages clés : Les contraintes majeures d'accès liées à la baisse de production et à l’insécurité maintiennent les résultats de Crise à Urgence, Novembre 2026 - Mai 2027",
+    "country": "Mali",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-03T05:36:48+00:00"
+   },
+   {
+    "id": "f38de2812ab9",
+    "title": "Madagascar - Key Message Update: Successive poor harvests and rising costs prolong Crisis outcomes in the south, November 2026 - May 2027",
+    "country": "Madagascar",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-03T06:01:02+00:00"
+   },
+   {
+    "id": "db0a32109b23",
+    "title": "World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique",
+    "country": "Mozambique",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-02T12:00:00+00:00"
+   }
+  ],
+  "South Asia": [
+   {
+    "id": "a95574bebed0",
+    "title": "Nepal confirms thousands more deaths from August floods",
+    "country": "Nepal",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B2",
+    "time": "2026-12-03T09:28:18+00:00"
+   },
+   {
+    "id": "f973d3775cce",
+    "title": "Thousands missing since Nepal flood disaster declared dead",
+    "country": "Nepal",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-03T10:29:57+00:00"
+   }
+  ],
+  "Latin America & Caribbean": [
+   {
+    "id": "45f7828dde53",
+    "title": "New extension of Haiti's main hospital opens in triumph against gangs",
+    "country": "Haiti",
+    "city": "Port-au-Prince",
+    "category": "crime",
+    "severity": 2,
+    "confidence": "C4",
+    "time": "2026-12-03T10:20:21+00:00"
+   },
+   {
+    "id": "ef0879865a27",
+    "title": "Haiti deploys Salvadoran soldiers in push to retake gang-controlled territory",
+    "country": "Haiti",
+    "city": "Port-au-Prince",
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-03T02:38:05+00:00"
+   },
+   {
+    "id": "89d5e1be0bb3",
+    "title": "M5.0 earthquake, 30 km S of Mulatupo, Panama",
+    "country": "Panama",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-02T17:45:12.082000+00:00"
+   },
+   {
+    "id": "1fd8d36d94bc",
+    "title": "M5.1 earthquake, West Chile Rise",
+    "country": "Chile",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-02T16:51:04.571000+00:00"
+   },
+   {
+    "id": "8b921822dc8f",
+    "title": "Bolivia",
+    "country": "Bolivia",
+    "city": null,
+    "category": "advisory",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-02T12:12:16+00:00"
+   },
+   {
+    "id": "9b29352298d0",
+    "title": "Haiti's efforts to save traditional metal art earns UNESCO recognition",
+    "country": "Haiti",
+    "city": null,
+    "category": "crime",
+    "severity": 2,
+    "confidence": "C4",
+    "time": "2026-12-02T10:42:36+00:00"
    }
   ]
  }
