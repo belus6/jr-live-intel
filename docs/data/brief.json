@@ -1,23 +1,94 @@
 {
- "generated": "2026-12-04T16:17:00.763188+00:00",
+ "generated": "2026-12-04T23:26:31.547140+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 34,
-  "3": 21,
+  "2": 45,
+  "3": 23,
   "4": 6,
   "5": 0
  },
  "watch_hits": [
   "cdccf00ad6e7",
-  "42d7352345d3",
+  "5cc135daff35",
   "9012a78f0c0f",
   "c8019050b467",
-  "9fc97489541b",
-  "aebfddf59934"
+  "9fc97489541b"
  ],
  "regions": {
+  "Oceania": [
+   {
+    "id": "30d06d7d20ed",
+    "title": "M6.4 earthquake, Fiji region",
+    "country": "Fiji",
+    "city": null,
+    "category": "hazard",
+    "severity": 4,
+    "confidence": "A1",
+    "time": "2026-12-04T22:15:57.478000+00:00"
+   },
+   {
+    "id": "79cbb7f3da29",
+    "title": "Green earthquake (Magnitude 6.4M, Depth:575.302km) in Fiji Islands Region 04/12/2026 22:15 UTC, No people affected in 100km.",
+    "country": "Fiji",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-04T22:35:26+00:00"
+   },
+   {
+    "id": "74306495aacc",
+    "title": "Australia",
+    "country": "Australia",
+    "city": null,
+    "category": "advisory",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-04T16:55:12+00:00"
+   },
+   {
+    "id": "3dea2bc1440b",
+    "title": "M5.3 earthquake, 113 km WNW of Lata, Solomon Islands",
+    "country": "Solomon Islands",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-04T12:47:24.141000+00:00"
+   },
+   {
+    "id": "d52b8db4da67",
+    "title": "Police hunt for gunman after man shot dead at Sydney pub",
+    "country": "Australia",
+    "city": "Sydney",
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-04T07:08:07+00:00"
+   },
+   {
+    "id": "32536c843ac5",
+    "title": "Sydney bakes in first major heatwave of Australia’s bushfire season",
+    "country": "Australia",
+    "city": "Sydney",
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-04T03:50:26+00:00"
+   },
+   {
+    "id": "0aa86cd5b4da",
+    "title": "M4.8 earthquake, 120 km ENE of Hihifo, Tonga",
+    "country": "Tonga",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-04T02:44:21.653000+00:00"
+   }
+  ],
   "Western Europe": [
    {
     "id": "edf2022a0051",
@@ -50,14 +121,24 @@
     "time": "2026-12-04T11:09:29+00:00"
    },
    {
-    "id": "cd822bd95294",
-    "title": "Germany to expedite missile deliveries to Ukraine after Russian drones damage embassy",
-    "country": "Germany",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-03T22:19:18+00:00"
+    "id": "fb6e6d4a96a5",
+    "title": "France: Tribute to the victims of the racist attack in the Yvelines",
+    "country": "France",
+    "city": "Paris",
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-04T16:31:46+00:00"
+   },
+   {
+    "id": "31a773023249",
+    "title": "Black man killed in racially motivated attack near Paris honored at national tribute",
+    "country": "France",
+    "city": "Paris",
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-04T16:28:06+00:00"
    },
    {
     "id": "0287bd2fe732",
@@ -90,366 +171,16 @@
     "time": "2026-12-04T05:00:37+00:00"
    }
   ],
-  "East & SE Asia": [
-   {
-    "id": "1dba4cef007a",
-    "title": "South Korean court lowers ex-President Yoon’s sentence for drone incursions",
-    "country": "South Korea",
-    "city": null,
-    "category": "political",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-04T11:28:35+00:00"
-   },
-   {
-    "id": "190ae94ceea4",
-    "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
-    "country": "China",
-    "city": "Hong Kong",
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B2",
-    "time": "2026-12-04T04:38:48+00:00"
-   },
-   {
-    "id": "9b4e40570085",
-    "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-    "country": "China",
-    "city": "Hong Kong",
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B2",
-    "time": "2026-12-04T04:38:48+00:00"
-   },
-   {
-    "id": "f57caa45bcda",
-    "title": "How Indonesia's deadly riots unfolded",
-    "country": "Indonesia",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-04T16:00:32+00:00"
-   },
-   {
-    "id": "5a6b9330d752",
-    "title": "Myanmar nationalists protest against ICJ’s Rohingya genocide ruling",
-    "country": "Myanmar",
-    "city": "Yangon",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-04T15:11:15+00:00"
-   },
-   {
-    "id": "22cec8da07fd",
-    "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
-    "country": "Indonesia",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-04T14:46:45+00:00"
-   }
-  ],
-  "Latin America & Caribbean": [
-   {
-    "id": "666f0523e617",
-    "title": "Salvadoran soldiers in Haiti: A PR coup for President Bukele or real progress on the ground?",
-    "country": "Haiti",
-    "city": "Port-au-Prince",
-    "category": "conflict",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-03T18:46:17+00:00"
-   },
-   {
-    "id": "15f41018a8ba",
-    "title": "Paraguay begins second round of refund payments after banking scandal",
-    "country": "Chile",
-    "city": "Santiago",
-    "category": "political",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-04T02:13:39+00:00"
-   },
-   {
-    "id": "5ac6a201f82a",
-    "title": "Salvadoran forces in Haiti secure critical infrastructure from gangs",
-    "country": "Haiti",
-    "city": null,
-    "category": "crime",
-    "severity": 2,
-    "confidence": "C4",
-    "time": "2026-12-04T07:35:53+00:00"
-   },
-   {
-    "id": "eae3f19dac03",
-    "title": "Salvadoran troops in Haiti seize critical infrastructure from gangs",
-    "country": "Haiti",
-    "city": null,
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-04T02:23:24+00:00"
-   },
-   {
-    "id": "80fe352ce2f0",
-    "title": "Salvadorans join Haitian forces to retake strategic sites from gangs",
-    "country": "Haiti",
-    "city": "Port-au-Prince",
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-04T01:47:51+00:00"
-   },
-   {
-    "id": "8888d390d55a",
-    "title": "M5.0 earthquake, 7 km WNW of Tonosí, Panama",
-    "country": "Panama",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-03T17:42:52.208000+00:00"
-   }
-  ],
-  "Eastern Europe": [
-   {
-    "id": "3124ea8c7101",
-    "title": "4 killed as Kyiv mall takes direct Russian hit in third straight day of strikes",
-    "country": "Ukraine",
-    "city": "Kyiv",
-    "category": "conflict",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-03T16:17:33+00:00"
-   },
-   {
-    "id": "3ab59d35eb84",
-    "title": "Shooting down Russian drones and missiles: Poland threatens intervention in Ukrainian airspace",
-    "country": "Poland",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-04T15:32:16+00:00"
-   },
-   {
-    "id": "c1f24c8d389f",
-    "title": "'We pushed them back' — Operation Whale 'eliminates' 16,000 Russian troops, Ukraine's Air Assault Forces announce",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-04T15:31:07+00:00"
-   },
-   {
-    "id": "99e85ea6268d",
-    "title": "EU announces 1.8 billion euros to shield Ukraine's skies with SAMP/T missiles",
-    "country": "Ukraine",
-    "city": "Kyiv",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-04T10:58:27+00:00"
-   },
-   {
-    "id": "ec2ffc300cc9",
-    "title": "They left Iraq for a better life. They died on the front lines of Russia's war",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-04T10:00:00+00:00"
-   },
-   {
-    "id": "0a3cca035a54",
-    "title": "Kyiv's Libya strike gives Italy's Ukraine skeptics a new weapon",
-    "country": "Ukraine",
-    "city": "Kyiv",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-04T08:55:30+00:00"
-   },
-   {
-    "id": "d04b774cf453",
-    "title": "General Staff: Russia has lost 1,665,157 troops in Ukraine since Feb. 24, 2022",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-04T07:27:56+00:00"
-   },
-   {
-    "id": "0f4b093f81d2",
-    "title": "Moscow warns of reciprocal action unless US frees Russian reporter",
-    "country": "Russia",
-    "city": "Moscow",
-    "category": "political",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-04T03:27:17+00:00"
-   }
-  ],
-  "Middle East & N. Africa": [
-   {
-    "id": "3f4182eeb114",
-    "title": "Houthi rebels strike central Riyadh for first time in years-long war",
-    "country": "Saudi Arabia",
-    "city": "Riyadh",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B2",
-    "time": "2026-12-03T22:39:23+00:00"
-   },
-   {
-    "id": "cea636660114",
-    "title": "US general says 500 troops could deploy to Gaza within 60 days",
-    "country": "Palestine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-04T12:40:46+00:00"
-   },
-   {
-    "id": "cdccf00ad6e7",
-    "title": "Clashes in Beirut as Hezbollah protests enter third day",
-    "country": "Lebanon",
-    "city": "Beirut",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-04T00:35:06+00:00"
-   },
-   {
-    "id": "81dda2c404dc",
-    "title": "US plans to send 500 international troops to Gaza – with no winter relief for Palestinians",
-    "country": "Palestine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-03T20:06:58+00:00"
-   },
-   {
-    "id": "42d7352345d3",
-    "title": "Lebanon’s government faces test of will in clashes with Hezbollah over arms shipment",
-    "country": "Lebanon",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-03T19:22:03+00:00"
-   },
-   {
-    "id": "9012a78f0c0f",
-    "title": "Hezbollah vows to 'cut off the hand' of anyone targeting its weapons during anti-govt protests",
-    "country": "Lebanon",
-    "city": "Beirut",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-04T16:13:15+00:00"
-   },
-   {
-    "id": "c8019050b467",
-    "title": "Lebanon",
-    "country": "Lebanon",
-    "city": null,
-    "category": "advisory",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-04T16:05:04+00:00"
-   },
-   {
-    "id": "2e6316c3e899",
-    "title": "Egypt",
-    "country": "Egypt",
-    "city": null,
-    "category": "advisory",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-04T14:25:02+00:00"
-   }
-  ],
-  "North America": [
-   {
-    "id": "3750b218f611",
-    "title": "Canadian Museum for Human Rights CEO quits following Nakba exhibit backlash",
-    "country": "Canada",
-    "city": null,
-    "category": "political",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-04T05:07:15+00:00"
-   },
-   {
-    "id": "96ff34fd2001",
-    "title": "Head of Canada’s human rights museum resigns over Palestine exhibit controversy",
-    "country": "Canada",
-    "city": null,
-    "category": "political",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-03T20:07:38+00:00"
-   },
-   {
-    "id": "33134a3b5522",
-    "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
-    "country": "United States",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-04T14:14:50+00:00"
-   },
-   {
-    "id": "73ca65ec2f99",
-    "title": "Blazers rally from 18 down to beat Jazz in NBA; Heat and Cavaliers also win",
-    "country": "United States",
-    "city": "Miami",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-04T09:32:36+00:00"
-   },
-   {
-    "id": "df9c8625c401",
-    "title": "Green flood alert in Mexico",
-    "country": "Mexico",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-04T08:17:46+00:00"
-   },
-   {
-    "id": "5f3fae3964b7",
-    "title": "Trump seems more than willing to hand control to the Huang gang",
-    "country": "United States",
-    "city": null,
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-04T07:00:37+00:00"
-   }
-  ],
   "Sub-Saharan Africa": [
    {
-    "id": "a89a34cc8a1d",
-    "title": "Drone attacks overwhelm hospital as fighting intensifies in eastern DR Congo",
-    "country": "DRC",
+    "id": "fc3ae3b32704",
+    "title": "Somalia: Radio Ergo Weekly Feedback Report, Issued: 3 Dec 2026",
+    "country": "Somalia",
     "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-03T18:35:45+00:00"
+    "category": "hazard",
+    "severity": 4,
+    "confidence": "A1",
+    "time": "2026-12-04T14:52:54+00:00"
    },
    {
     "id": "1fde2e5652a9",
@@ -492,56 +223,384 @@
     "time": "2026-12-04T04:09:49+00:00"
    }
   ],
-  "Oceania": [
+  "East & SE Asia": [
    {
-    "id": "3dea2bc1440b",
-    "title": "M5.3 earthquake, 113 km WNW of Lata, Solomon Islands",
-    "country": "Solomon Islands",
+    "id": "1dba4cef007a",
+    "title": "South Korean court lowers ex-President Yoon’s sentence for drone incursions",
+    "country": "South Korea",
     "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-04T12:47:24.141000+00:00"
+    "category": "political",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-04T11:28:35+00:00"
    },
    {
-    "id": "d52b8db4da67",
-    "title": "Police hunt for gunman after man shot dead at Sydney pub",
-    "country": "Australia",
-    "city": "Sydney",
+    "id": "60bf6b5a818a",
+    "title": "Malaysia must stop sending people back to danger in Myanmar says MSF",
+    "country": "Myanmar",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-04T22:13:24+00:00"
+   },
+   {
+    "id": "190ae94ceea4",
+    "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+    "country": "China",
+    "city": "Hong Kong",
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B2",
+    "time": "2026-12-04T04:38:48+00:00"
+   },
+   {
+    "id": "9b4e40570085",
+    "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+    "country": "China",
+    "city": "Hong Kong",
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B2",
+    "time": "2026-12-04T04:38:48+00:00"
+   },
+   {
+    "id": "6c54119005ce",
+    "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+    "country": "China",
+    "city": "Hong Kong",
     "category": "crime",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-04T07:08:07+00:00"
+    "time": "2026-12-04T19:02:19+00:00"
    },
    {
-    "id": "32536c843ac5",
-    "title": "Sydney bakes in first major heatwave of Australia’s bushfire season",
-    "country": "Australia",
-    "city": "Sydney",
+    "id": "f57caa45bcda",
+    "title": "How Indonesia's deadly riots unfolded",
+    "country": "Indonesia",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-04T16:00:32+00:00"
+   },
+   {
+    "id": "16cef0508b43",
+    "title": "How deadly riots in Indonesia's Papua region unfolded",
+    "country": "Indonesia",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-04T16:00:32+00:00"
+   },
+   {
+    "id": "5a6b9330d752",
+    "title": "Myanmar nationalists protest against ICJ’s Rohingya genocide ruling",
+    "country": "Myanmar",
+    "city": "Yangon",
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-04T15:11:15+00:00"
+   }
+  ],
+  "Middle East & N. Africa": [
+   {
+    "id": "3ebc71a39ecf",
+    "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+    "country": "Iran",
+    "city": "Tehran",
+    "category": "political",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-04T20:05:19+00:00"
+   },
+   {
+    "id": "717f636c2a18",
+    "title": "WFP Yemen Country Brief, November 2026",
+    "country": "Yemen",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-04T15:05:58+00:00"
+   },
+   {
+    "id": "77ff4da2ac65",
+    "title": "South Sudan: Humanitarian Access Snapshot (November 2026)",
+    "country": "Sudan",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-04T14:56:17+00:00"
+   },
+   {
+    "id": "993a99e1b1e9",
+    "title": "Syrian Arab Republic : Humanitarian Advocacy Update (Last Updated 4 December 2026)",
+    "country": "Syria",
+    "city": null,
+    "category": "political",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-04T13:03:06+00:00"
+   },
+   {
+    "id": "cea636660114",
+    "title": "US general says 500 troops could deploy to Gaza within 60 days",
+    "country": "Palestine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-04T12:40:46+00:00"
+   },
+   {
+    "id": "584c2d4b3551",
+    "title": "oPt: Humanitarian Situation Report | 3 December 2026",
+    "country": "Palestine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-04T12:02:59+00:00"
+   },
+   {
+    "id": "cdccf00ad6e7",
+    "title": "Clashes in Beirut as Hezbollah protests enter third day",
+    "country": "Lebanon",
+    "city": "Beirut",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-04T00:35:06+00:00"
+   },
+   {
+    "id": "4c1f26fdefe5",
+    "title": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
+    "country": "Palestine",
+    "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-04T03:50:26+00:00"
+    "time": "2026-12-04T21:30:18+00:00"
+   }
+  ],
+  "Eastern Europe": [
+   {
+    "id": "a34a62079994",
+    "title": "Russian drone hits central Kyiv, injuring 4",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-04T18:44:15+00:00"
    },
    {
-    "id": "0aa86cd5b4da",
-    "title": "M4.8 earthquake, 120 km ENE of Hihifo, Tonga",
-    "country": "Tonga",
+    "id": "3ab59d35eb84",
+    "title": "Shooting down Russian drones and missiles: Poland threatens intervention in Ukrainian airspace",
+    "country": "Poland",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-04T15:32:16+00:00"
+   },
+   {
+    "id": "c1f24c8d389f",
+    "title": "'We pushed them back' — Operation Whale 'eliminates' 16,000 Russian troops, Ukraine's Air Assault Forces announce",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-04T15:31:07+00:00"
+   },
+   {
+    "id": "46747ee708dd",
+    "title": "Nowhere safe in Ukraine as horrific attacks make life unlivable, people short of heat and fuel | International Rescue Committee",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-04T12:33:07+00:00"
+   },
+   {
+    "id": "99e85ea6268d",
+    "title": "EU announces 1.8 billion euros to shield Ukraine's skies with SAMP/T missiles",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-04T10:58:27+00:00"
+   },
+   {
+    "id": "ec2ffc300cc9",
+    "title": "They left Iraq for a better life. They died on the front lines of Russia's war",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-04T10:00:00+00:00"
+   },
+   {
+    "id": "0a3cca035a54",
+    "title": "Kyiv's Libya strike gives Italy's Ukraine skeptics a new weapon",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-04T08:55:30+00:00"
+   },
+   {
+    "id": "d04b774cf453",
+    "title": "General Staff: Russia has lost 1,665,157 troops in Ukraine since Feb. 24, 2022",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-04T07:27:56+00:00"
+   }
+  ],
+  "North America": [
+   {
+    "id": "3750b218f611",
+    "title": "Canadian Museum for Human Rights CEO quits following Nakba exhibit backlash",
+    "country": "Canada",
+    "city": null,
+    "category": "political",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-04T05:07:15+00:00"
+   },
+   {
+    "id": "db4e7ab86e8b",
+    "title": "Four Texas sheriff’s deputies and 18-year-old wounded by gunfire during hostage standoff",
+    "country": "United States",
+    "city": "Houston",
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-04T22:29:15+00:00"
+   },
+   {
+    "id": "33134a3b5522",
+    "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+    "country": "United States",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-04T14:14:50+00:00"
+   },
+   {
+    "id": "73ca65ec2f99",
+    "title": "Blazers rally from 18 down to beat Jazz in NBA; Heat and Cavaliers also win",
+    "country": "United States",
+    "city": "Miami",
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-04T09:32:36+00:00"
+   },
+   {
+    "id": "df9c8625c401",
+    "title": "Green flood alert in Mexico",
+    "country": "Mexico",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-04T02:44:21.653000+00:00"
+    "time": "2026-12-04T08:17:46+00:00"
    },
    {
-    "id": "303543ff045a",
-    "title": "M4.7 earthquake, 72 km WSW of Buala, Solomon Islands",
-    "country": "Solomon Islands",
+    "id": "5f3fae3964b7",
+    "title": "Trump seems more than willing to hand control to the Huang gang",
+    "country": "United States",
+    "city": null,
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-04T07:00:37+00:00"
+   }
+  ],
+  "Latin America & Caribbean": [
+   {
+    "id": "15f41018a8ba",
+    "title": "Paraguay begins second round of refund payments after banking scandal",
+    "country": "Chile",
+    "city": "Santiago",
+    "category": "political",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-04T02:13:39+00:00"
+   },
+   {
+    "id": "c768ddfe8b00",
+    "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+    "country": "Cuba",
+    "city": "Havana",
+    "category": "transport",
+    "severity": 2,
+    "confidence": "B2",
+    "time": "2026-12-04T20:54:46+00:00"
+   },
+   {
+    "id": "0b5f750d019c",
+    "title": "Haiti: Latin America & The Caribbean Weekly Situation Update as of 4 December 2026",
+    "country": "Haiti",
+    "city": "Port-au-Prince",
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-04T20:52:21+00:00"
+   },
+   {
+    "id": "e7418f7833fe",
+    "title": "Venezuela (Bolivarian Republic of): Earthquake Response – Situation Report #33 (1–30 November 2026)",
+    "country": "Venezuela",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-03T19:25:14.899000+00:00"
+    "time": "2026-12-04T15:20:34+00:00"
+   },
+   {
+    "id": "5ac6a201f82a",
+    "title": "Salvadoran forces in Haiti secure critical infrastructure from gangs",
+    "country": "Haiti",
+    "city": null,
+    "category": "crime",
+    "severity": 2,
+    "confidence": "C4",
+    "time": "2026-12-04T07:35:53+00:00"
+   },
+   {
+    "id": "eae3f19dac03",
+    "title": "Salvadoran troops in Haiti seize critical infrastructure from gangs",
+    "country": "Haiti",
+    "city": null,
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-04T02:23:24+00:00"
+   },
+   {
+    "id": "80fe352ce2f0",
+    "title": "Salvadorans join Haitian forces to retake strategic sites from gangs",
+    "country": "Haiti",
+    "city": "Port-au-Prince",
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-04T01:47:51+00:00"
    }
   ]
  }
