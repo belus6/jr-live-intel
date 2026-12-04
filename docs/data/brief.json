@@ -1,29 +1,105 @@
 {
- "generated": "2026-12-04T07:15:30.442295+00:00",
+ "generated": "2026-12-04T16:17:00.763188+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 32,
-  "3": 23,
-  "4": 4,
-  "5": 1
+  "2": 34,
+  "3": 21,
+  "4": 6,
+  "5": 0
  },
  "watch_hits": [
   "cdccf00ad6e7",
-  "42d7352345d3"
+  "42d7352345d3",
+  "9012a78f0c0f",
+  "c8019050b467",
+  "9fc97489541b",
+  "aebfddf59934"
  ],
  "regions": {
+  "Western Europe": [
+   {
+    "id": "edf2022a0051",
+    "title": "French local official 'worried' a racist terror attack could happen in his city",
+    "country": "France",
+    "city": "Paris",
+    "category": "terrorism",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-04T15:00:49+00:00"
+   },
+   {
+    "id": "475c0a713e5e",
+    "title": "The French mother who became the voice of the Islamic State group",
+    "country": "France",
+    "city": null,
+    "category": "terrorism",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-04T13:05:53+00:00"
+   },
+   {
+    "id": "9cd600dcaf59",
+    "title": "Italy’s right has made Islam itself the enemy",
+    "country": "Italy",
+    "city": null,
+    "category": "terrorism",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-04T11:09:29+00:00"
+   },
+   {
+    "id": "cd822bd95294",
+    "title": "Germany to expedite missile deliveries to Ukraine after Russian drones damage embassy",
+    "country": "Germany",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-03T22:19:18+00:00"
+   },
+   {
+    "id": "0287bd2fe732",
+    "title": "Student obsessed with TV’s Dexter jailed for murder of young woman",
+    "country": "United Kingdom",
+    "city": null,
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-04T15:29:43+00:00"
+   },
+   {
+    "id": "e80e30375eea",
+    "title": "Australia swelters through ‘scorcher’ heatwave with train delays, pet warnings and free pool entry",
+    "country": "United Kingdom",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-04T07:00:38+00:00"
+   },
+   {
+    "id": "b2bf14f1ba3d",
+    "title": "‘Setting the agenda’: Meloni to welcome Le Pen and Abascal at meeting of Europe’s aspiring far right",
+    "country": "Italy",
+    "city": "Rome",
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-04T05:00:37+00:00"
+   }
+  ],
   "East & SE Asia": [
    {
-    "id": "ebfada1f4d35",
-    "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
-    "country": "Indonesia",
+    "id": "1dba4cef007a",
+    "title": "South Korean court lowers ex-President Yoon’s sentence for drone incursions",
+    "country": "South Korea",
     "city": null,
-    "category": "unrest",
-    "severity": 5,
+    "category": "political",
+    "severity": 4,
     "confidence": "B3",
-    "time": "2026-12-03T13:55:56+00:00"
+    "time": "2026-12-04T11:28:35+00:00"
    },
    {
     "id": "190ae94ceea4",
@@ -36,14 +112,44 @@
     "time": "2026-12-04T04:38:48+00:00"
    },
    {
-    "id": "61508d3e8828",
-    "title": "M5.3 earthquake, 64 km NNW of Ende, Indonesia",
+    "id": "9b4e40570085",
+    "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+    "country": "China",
+    "city": "Hong Kong",
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B2",
+    "time": "2026-12-04T04:38:48+00:00"
+   },
+   {
+    "id": "f57caa45bcda",
+    "title": "How Indonesia's deadly riots unfolded",
     "country": "Indonesia",
     "city": null,
-    "category": "hazard",
+    "category": "unrest",
     "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-03T11:32:08.646000+00:00"
+    "confidence": "B3",
+    "time": "2026-12-04T16:00:32+00:00"
+   },
+   {
+    "id": "5a6b9330d752",
+    "title": "Myanmar nationalists protest against ICJ’s Rohingya genocide ruling",
+    "country": "Myanmar",
+    "city": "Yangon",
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-04T15:11:15+00:00"
+   },
+   {
+    "id": "22cec8da07fd",
+    "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
+    "country": "Indonesia",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-04T14:46:45+00:00"
    }
   ],
   "Latin America & Caribbean": [
@@ -66,6 +172,16 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-04T02:13:39+00:00"
+   },
+   {
+    "id": "5ac6a201f82a",
+    "title": "Salvadoran forces in Haiti secure critical infrastructure from gangs",
+    "country": "Haiti",
+    "city": null,
+    "category": "crime",
+    "severity": 2,
+    "confidence": "C4",
+    "time": "2026-12-04T07:35:53+00:00"
    },
    {
     "id": "eae3f19dac03",
@@ -96,16 +212,6 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-03T17:42:52.208000+00:00"
-   },
-   {
-    "id": "45f7828dde53",
-    "title": "New extension of Haiti's main hospital opens in triumph against gangs",
-    "country": "Haiti",
-    "city": "Port-au-Prince",
-    "category": "crime",
-    "severity": 2,
-    "confidence": "C4",
-    "time": "2026-12-03T10:20:21+00:00"
    }
   ],
   "Eastern Europe": [
@@ -120,14 +226,64 @@
     "time": "2026-12-03T16:17:33+00:00"
    },
    {
-    "id": "466dce34c80c",
-    "title": "Russia bombards Kyiv with drones on third day of terror, several killed in shopping center strike",
+    "id": "3ab59d35eb84",
+    "title": "Shooting down Russian drones and missiles: Poland threatens intervention in Ukrainian airspace",
+    "country": "Poland",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-04T15:32:16+00:00"
+   },
+   {
+    "id": "c1f24c8d389f",
+    "title": "'We pushed them back' — Operation Whale 'eliminates' 16,000 Russian troops, Ukraine's Air Assault Forces announce",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-04T15:31:07+00:00"
+   },
+   {
+    "id": "99e85ea6268d",
+    "title": "EU announces 1.8 billion euros to shield Ukraine's skies with SAMP/T missiles",
     "country": "Ukraine",
     "city": "Kyiv",
-    "category": "terrorism",
-    "severity": 4,
+    "category": "conflict",
+    "severity": 3,
     "confidence": "C4",
-    "time": "2026-12-03T08:39:00+00:00"
+    "time": "2026-12-04T10:58:27+00:00"
+   },
+   {
+    "id": "ec2ffc300cc9",
+    "title": "They left Iraq for a better life. They died on the front lines of Russia's war",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-04T10:00:00+00:00"
+   },
+   {
+    "id": "0a3cca035a54",
+    "title": "Kyiv's Libya strike gives Italy's Ukraine skeptics a new weapon",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-04T08:55:30+00:00"
+   },
+   {
+    "id": "d04b774cf453",
+    "title": "General Staff: Russia has lost 1,665,157 troops in Ukraine since Feb. 24, 2022",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-04T07:27:56+00:00"
    },
    {
     "id": "0f4b093f81d2",
@@ -138,138 +294,6 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-04T03:27:17+00:00"
-   },
-   {
-    "id": "eb9fd17c99b2",
-    "title": "Russian explosives plant, military arsenal damaged in reported drone attack, ASTRA reports",
-    "country": "Russia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-04T03:14:27+00:00"
-   },
-   {
-    "id": "591a02d803a0",
-    "title": "Explosions reported at Temryuk port amid Ukrainian drone attack",
-    "country": "Russia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-04T00:54:52+00:00"
-   },
-   {
-    "id": "99aabd13d0f3",
-    "title": "Zelenskyy pushes for interceptors as Russian attacks intensify",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-03T23:53:49+00:00"
-   },
-   {
-    "id": "9bb2baf0061d",
-    "title": "Kremlin threatens 'symmetrical actions' if Poland shoots down Russian missiles over Ukraine",
-    "country": "Poland",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-03T23:39:09+00:00"
-   },
-   {
-    "id": "19d8247d3376",
-    "title": "Marco Rubio says Russia-Ukraine war could spill into other countries",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-03T11:44:42+00:00"
-   }
-  ],
-  "Oceania": [
-   {
-    "id": "8c7003696e9f",
-    "title": "Asio warns Jewish communities face ‘heightened’ terrorism threat as Hanukah begins",
-    "country": "Australia",
-    "city": null,
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-03T10:07:42+00:00"
-   },
-   {
-    "id": "333f6589772c",
-    "title": "Murdoch nephew resigns from board roles after Australia child sex abuse survivor comments",
-    "country": "Australia",
-    "city": null,
-    "category": "political",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-03T08:10:06+00:00"
-   },
-   {
-    "id": "005a48bd8f47",
-    "title": "ABC ombudsman to investigate Victorian election night coverage after Greens leader makes complaint",
-    "country": "Australia",
-    "city": null,
-    "category": "political",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-03T07:17:04+00:00"
-   },
-   {
-    "id": "d52b8db4da67",
-    "title": "Police hunt for gunman after man shot dead at Sydney pub",
-    "country": "Australia",
-    "city": "Sydney",
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-04T07:08:07+00:00"
-   },
-   {
-    "id": "32536c843ac5",
-    "title": "Sydney bakes in first major heatwave of Australia’s bushfire season",
-    "country": "Australia",
-    "city": "Sydney",
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-04T03:50:26+00:00"
-   },
-   {
-    "id": "303543ff045a",
-    "title": "M4.7 earthquake, 72 km WSW of Buala, Solomon Islands",
-    "country": "Solomon Islands",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-03T19:25:14.899000+00:00"
-   },
-   {
-    "id": "ebac5cd0cf83",
-    "title": "Super El Niño and climate change fuel fears of extreme Australian summer",
-    "country": "Australia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-03T16:16:11+00:00"
-   },
-   {
-    "id": "2c0b08085820",
-    "title": "M4.9 earthquake, Tonga region",
-    "country": "Tonga",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-03T16:03:11.090000+00:00"
    }
   ],
   "Middle East & N. Africa": [
@@ -284,14 +308,14 @@
     "time": "2026-12-03T22:39:23+00:00"
    },
    {
-    "id": "9a72ec6c9370",
-    "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
-    "country": "Sudan",
+    "id": "cea636660114",
+    "title": "US general says 500 troops could deploy to Gaza within 60 days",
+    "country": "Palestine",
     "city": null,
     "category": "conflict",
     "severity": 3,
-    "confidence": "B2",
-    "time": "2026-12-03T12:00:00+00:00"
+    "confidence": "B3",
+    "time": "2026-12-04T12:40:46+00:00"
    },
    {
     "id": "cdccf00ad6e7",
@@ -324,34 +348,34 @@
     "time": "2026-12-03T19:22:03+00:00"
    },
    {
-    "id": "894a818ec1c3",
-    "title": "Do these videos shared by Israel really prove that there is lots of food in Gaza?",
-    "country": "Palestine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-03T10:12:23+00:00"
-   },
-   {
-    "id": "dc95e69b2e79",
-    "title": "UAE withdraws from Sudan Quad peace group as ceasefire efforts stall",
-    "country": "UAE",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-03T09:32:30+00:00"
-   },
-   {
-    "id": "300006361869",
-    "title": "Gaza: Thousands of families battle floodwaters as humanitarian crisis deepens",
-    "country": "Palestine",
-    "city": null,
-    "category": "hazard",
+    "id": "9012a78f0c0f",
+    "title": "Hezbollah vows to 'cut off the hand' of anyone targeting its weapons during anti-govt protests",
+    "country": "Lebanon",
+    "city": "Beirut",
+    "category": "unrest",
     "severity": 2,
-    "confidence": "C4",
-    "time": "2026-12-03T23:14:05+00:00"
+    "confidence": "B3",
+    "time": "2026-12-04T16:13:15+00:00"
+   },
+   {
+    "id": "c8019050b467",
+    "title": "Lebanon",
+    "country": "Lebanon",
+    "city": null,
+    "category": "advisory",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-04T16:05:04+00:00"
+   },
+   {
+    "id": "2e6316c3e899",
+    "title": "Egypt",
+    "country": "Egypt",
+    "city": null,
+    "category": "advisory",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-04T14:25:02+00:00"
    }
   ],
   "North America": [
@@ -376,6 +400,36 @@
     "time": "2026-12-03T20:07:38+00:00"
    },
    {
+    "id": "33134a3b5522",
+    "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+    "country": "United States",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-04T14:14:50+00:00"
+   },
+   {
+    "id": "73ca65ec2f99",
+    "title": "Blazers rally from 18 down to beat Jazz in NBA; Heat and Cavaliers also win",
+    "country": "United States",
+    "city": "Miami",
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-04T09:32:36+00:00"
+   },
+   {
+    "id": "df9c8625c401",
+    "title": "Green flood alert in Mexico",
+    "country": "Mexico",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-04T08:17:46+00:00"
+   },
+   {
     "id": "5f3fae3964b7",
     "title": "Trump seems more than willing to hand control to the Huang gang",
     "country": "United States",
@@ -384,78 +438,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-04T07:00:37+00:00"
-   },
-   {
-    "id": "7e16a7c2c014",
-    "title": "M4.8 earthquake, 147 km WSW of Puerto Madero, Mexico",
-    "country": "Mexico",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-03T09:41:12.195000+00:00"
-   }
-  ],
-  "Western Europe": [
-   {
-    "id": "cd822bd95294",
-    "title": "Germany to expedite missile deliveries to Ukraine after Russian drones damage embassy",
-    "country": "Germany",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-03T22:19:18+00:00"
-   },
-   {
-    "id": "e80e30375eea",
-    "title": "Australia swelters through ‘scorcher’ heatwave with train delays, pet warnings and free pool entry",
-    "country": "United Kingdom",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-04T07:00:38+00:00"
-   },
-   {
-    "id": "b2bf14f1ba3d",
-    "title": "‘Setting the agenda’: Meloni to welcome Le Pen and Abascal at meeting of Europe’s aspiring far right",
-    "country": "Italy",
-    "city": "Rome",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-04T05:00:37+00:00"
-   },
-   {
-    "id": "4e87144f8a21",
-    "title": "Thames Water reports rise in serious pollution at sewage works as heatwaves hit profits",
-    "country": "United Kingdom",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-03T10:13:41+00:00"
-   },
-   {
-    "id": "a8012dd45303",
-    "title": "REPLAY: NATO Secretary General Mark Rutte holds press conference",
-    "country": "Belgium",
-    "city": "Brussels",
-    "category": "transport",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-03T09:55:10+00:00"
-   },
-   {
-    "id": "bfe105fbe6de",
-    "title": "Chile frees French athletes held over trespassing on ancient site for ad shoot",
-    "country": "France",
-    "city": "Paris",
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-03T09:51:45+00:00"
    }
   ],
   "Sub-Saharan Africa": [
@@ -468,6 +450,26 @@
     "severity": 3,
     "confidence": "C4",
     "time": "2026-12-03T18:35:45+00:00"
+   },
+   {
+    "id": "1fde2e5652a9",
+    "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
+    "country": "Somalia",
+    "city": null,
+    "category": "health",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-04T12:00:00+00:00"
+   },
+   {
+    "id": "eac5e1188b03",
+    "title": "New hope in DRC after introduction of trial Ebola vaccine",
+    "country": "DRC",
+    "city": null,
+    "category": "health",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-04T08:21:00+00:00"
    },
    {
     "id": "51de45366d20",
@@ -488,38 +490,58 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-04T04:09:49+00:00"
-   },
-   {
-    "id": "8e2e7cd417b2",
-    "title": "Central African Republic",
-    "country": "CAR",
-    "city": null,
-    "category": "advisory",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-03T12:05:31+00:00"
    }
   ],
-  "South Asia": [
+  "Oceania": [
    {
-    "id": "a95574bebed0",
-    "title": "Nepal confirms thousands more deaths from August floods",
-    "country": "Nepal",
+    "id": "3dea2bc1440b",
+    "title": "M5.3 earthquake, 113 km WNW of Lata, Solomon Islands",
+    "country": "Solomon Islands",
     "city": null,
     "category": "hazard",
     "severity": 2,
-    "confidence": "B2",
-    "time": "2026-12-03T09:28:18+00:00"
+    "confidence": "A1",
+    "time": "2026-12-04T12:47:24.141000+00:00"
    },
    {
-    "id": "f973d3775cce",
-    "title": "Thousands missing since Nepal flood disaster declared dead",
-    "country": "Nepal",
-    "city": null,
+    "id": "d52b8db4da67",
+    "title": "Police hunt for gunman after man shot dead at Sydney pub",
+    "country": "Australia",
+    "city": "Sydney",
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-04T07:08:07+00:00"
+   },
+   {
+    "id": "32536c843ac5",
+    "title": "Sydney bakes in first major heatwave of Australia’s bushfire season",
+    "country": "Australia",
+    "city": "Sydney",
     "category": "hazard",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-03T10:29:57+00:00"
+    "time": "2026-12-04T03:50:26+00:00"
+   },
+   {
+    "id": "0aa86cd5b4da",
+    "title": "M4.8 earthquake, 120 km ENE of Hihifo, Tonga",
+    "country": "Tonga",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-04T02:44:21.653000+00:00"
+   },
+   {
+    "id": "303543ff045a",
+    "title": "M4.7 earthquake, 72 km WSW of Buala, Solomon Islands",
+    "country": "Solomon Islands",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-03T19:25:14.899000+00:00"
    }
   ]
  }
