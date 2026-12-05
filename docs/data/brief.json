@@ -1,16 +1,15 @@
 {
- "generated": "2026-12-04T23:26:31.547140+00:00",
+ "generated": "2026-12-05T04:39:06.809253+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 45,
-  "3": 23,
+  "2": 42,
+  "3": 17,
   "4": 6,
   "5": 0
  },
  "watch_hits": [
-  "cdccf00ad6e7",
   "5cc135daff35",
   "9012a78f0c0f",
   "c8019050b467",
@@ -67,26 +66,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-04T07:08:07+00:00"
-   },
-   {
-    "id": "32536c843ac5",
-    "title": "Sydney bakes in first major heatwave of Australia’s bushfire season",
-    "country": "Australia",
-    "city": "Sydney",
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-04T03:50:26+00:00"
-   },
-   {
-    "id": "0aa86cd5b4da",
-    "title": "M4.8 earthquake, 120 km ENE of Hihifo, Tonga",
-    "country": "Tonga",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-04T02:44:21.653000+00:00"
    }
   ],
   "Western Europe": [
@@ -201,26 +180,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-04T08:21:00+00:00"
-   },
-   {
-    "id": "51de45366d20",
-    "title": "Green forest fire notification in Côte d'Ivoire",
-    "country": "Cote d'Ivoire",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-04T04:39:00+00:00"
-   },
-   {
-    "id": "d6ac3e829911",
-    "title": "Green forest fire notification in Benin, Niger",
-    "country": "Benin",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-04T04:09:49+00:00"
    }
   ],
   "East & SE Asia": [
@@ -243,26 +202,6 @@
     "severity": 3,
     "confidence": "A1",
     "time": "2026-12-04T22:13:24+00:00"
-   },
-   {
-    "id": "190ae94ceea4",
-    "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
-    "country": "China",
-    "city": "Hong Kong",
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B2",
-    "time": "2026-12-04T04:38:48+00:00"
-   },
-   {
-    "id": "9b4e40570085",
-    "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-    "country": "China",
-    "city": "Hong Kong",
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B2",
-    "time": "2026-12-04T04:38:48+00:00"
    },
    {
     "id": "6c54119005ce",
@@ -303,6 +242,26 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-04T15:11:15+00:00"
+   },
+   {
+    "id": "22cec8da07fd",
+    "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
+    "country": "Indonesia",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-04T14:46:45+00:00"
+   },
+   {
+    "id": "4ee202cd73ec",
+    "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
+    "country": "China",
+    "city": "Hong Kong",
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-04T05:24:48+00:00"
    }
   ],
   "Middle East & N. Africa": [
@@ -367,16 +326,6 @@
     "time": "2026-12-04T12:02:59+00:00"
    },
    {
-    "id": "cdccf00ad6e7",
-    "title": "Clashes in Beirut as Hezbollah protests enter third day",
-    "country": "Lebanon",
-    "city": "Beirut",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-04T00:35:06+00:00"
-   },
-   {
     "id": "4c1f26fdefe5",
     "title": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
     "country": "Palestine",
@@ -385,9 +334,29 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-04T21:30:18+00:00"
+   },
+   {
+    "id": "2f01e269e06e",
+    "title": "Crete: Protests as more and more refugees arrive from Libya",
+    "country": "Libya",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-04T18:33:00+00:00"
    }
   ],
   "Eastern Europe": [
+   {
+    "id": "229f349b7309",
+    "title": "Ukraine war latest: Operation Whale 'eliminates' 16,000 Russian troops, Ukraine says",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-04T19:36:04+00:00"
+   },
    {
     "id": "a34a62079994",
     "title": "Russian drone hits central Kyiv, injuring 4",
@@ -457,16 +426,6 @@
     "severity": 3,
     "confidence": "C4",
     "time": "2026-12-04T08:55:30+00:00"
-   },
-   {
-    "id": "d04b774cf453",
-    "title": "General Staff: Russia has lost 1,665,157 troops in Ukraine since Feb. 24, 2022",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-04T07:27:56+00:00"
    }
   ],
   "North America": [
@@ -533,16 +492,6 @@
   ],
   "Latin America & Caribbean": [
    {
-    "id": "15f41018a8ba",
-    "title": "Paraguay begins second round of refund payments after banking scandal",
-    "country": "Chile",
-    "city": "Santiago",
-    "category": "political",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-04T02:13:39+00:00"
-   },
-   {
     "id": "c768ddfe8b00",
     "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
     "country": "Cuba",
@@ -551,6 +500,26 @@
     "severity": 2,
     "confidence": "B2",
     "time": "2026-12-04T20:54:46+00:00"
+   },
+   {
+    "id": "bfc83df0a7d4",
+    "title": "Green forest fire notification in Guyana",
+    "country": "Guyana",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-05T04:23:40+00:00"
+   },
+   {
+    "id": "55006ef7bab1",
+    "title": "Pilot films anti-government leaflet drop stunt over Cuban capital",
+    "country": "Cuba",
+    "city": "Havana",
+    "category": "transport",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-05T03:04:37+00:00"
    },
    {
     "id": "0b5f750d019c",
@@ -581,26 +550,28 @@
     "severity": 2,
     "confidence": "C4",
     "time": "2026-12-04T07:35:53+00:00"
-   },
+   }
+  ],
+  "South Asia": [
    {
-    "id": "eae3f19dac03",
-    "title": "Salvadoran troops in Haiti seize critical infrastructure from gangs",
-    "country": "Haiti",
+    "id": "42dfc5838168",
+    "title": "Pakistan: Separatists seize hostages at Canadian-run mine",
+    "country": "Pakistan",
     "city": null,
     "category": "crime",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-04T02:23:24+00:00"
+    "time": "2026-12-05T04:04:00+00:00"
    },
    {
-    "id": "80fe352ce2f0",
-    "title": "Salvadorans join Haitian forces to retake strategic sites from gangs",
-    "country": "Haiti",
-    "city": "Port-au-Prince",
+    "id": "5bc74bad00de",
+    "title": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine",
+    "country": "Pakistan",
+    "city": null,
     "category": "crime",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-04T01:47:51+00:00"
+    "time": "2026-12-05T03:10:28+00:00"
    }
   ]
  }
