@@ -1,15 +1,17 @@
 {
- "generated": "2026-12-05T21:44:41.182135+00:00",
+ "generated": "2026-12-06T02:48:24.306380+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 38,
-  "3": 11,
+  "2": 45,
+  "3": 13,
   "4": 3,
-  "5": 2
+  "5": 3
  },
  "watch_hits": [
+  "497d5143f2f7",
+  "e2e162ec7ea3",
   "9f67db43cfd1",
   "3e51d9ae2377",
   "2d5f70fbedcb"
@@ -25,6 +27,26 @@
     "severity": 5,
     "confidence": "B2",
     "time": "2026-12-05T20:01:00+00:00"
+   },
+   {
+    "id": "a096d3b8ff47",
+    "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
+    "country": "Pakistan",
+    "city": null,
+    "category": "terrorism",
+    "severity": 5,
+    "confidence": "B2",
+    "time": "2026-12-05T20:01:00+00:00"
+   },
+   {
+    "id": "d0cfce7dc0df",
+    "title": "Watch: What we know about attack on Pakistan mine",
+    "country": "Pakistan",
+    "city": null,
+    "category": "terrorism",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-05T22:59:01+00:00"
    },
    {
     "id": "ceeda7581761",
@@ -57,6 +79,16 @@
     "time": "2026-12-05T21:27:32+00:00"
    },
    {
+    "id": "02658dd26384",
+    "title": "Albanese condemns terrorist attack after Australian hostage killed by militants in Pakistan mine",
+    "country": "Pakistan",
+    "city": null,
+    "category": "crime",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-05T21:27:32+00:00"
+   },
+   {
     "id": "35b4f7bf0248",
     "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
     "country": "Pakistan",
@@ -65,36 +97,6 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-05T11:46:11+00:00"
-   },
-   {
-    "id": "5ff3c4926bd2",
-    "title": "Baloch separatists take hostages from Reko Diq copper mine in Pakistan",
-    "country": "Pakistan",
-    "city": null,
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-05T08:27:25+00:00"
-   },
-   {
-    "id": "2dd21b8ec3c5",
-    "title": "At least 30 hostages taken at Canadian-run mine in Pakistan",
-    "country": "Pakistan",
-    "city": "Islamabad",
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-05T06:12:11+00:00"
-   },
-   {
-    "id": "6201c0f8939e",
-    "title": "At least two Australians among miners taken hostage in Pakistan",
-    "country": "Pakistan",
-    "city": null,
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-05T04:46:18+00:00"
    }
   ],
   "East & SE Asia": [
@@ -117,16 +119,6 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-05T13:29:29+00:00"
-   },
-   {
-    "id": "60bf6b5a818a",
-    "title": "Malaysia must stop sending people back to danger in Myanmar says MSF",
-    "country": "Myanmar",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "A1",
-    "time": "2026-12-04T22:13:24+00:00"
    },
    {
     "id": "93fb8e1a7ef0",
@@ -159,6 +151,16 @@
     "severity": 4,
     "confidence": "C4",
     "time": "2026-12-05T16:03:02+00:00"
+   },
+   {
+    "id": "a77f2ff96b4c",
+    "title": "Ukrainian missiles, drones reportedly target Russian chemical plant in Tver Oblast",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-06T00:41:10+00:00"
    },
    {
     "id": "05f4e43ca8ad",
@@ -201,6 +203,16 @@
     "time": "2026-12-05T07:17:11+00:00"
    },
    {
+    "id": "c8770633a615",
+    "title": "M4.5 earthquake, 83 km SSE of Mil’kovo, Russia",
+    "country": "Russia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-05T15:45:13.519000+00:00"
+   },
+   {
     "id": "c23cfac932d1",
     "title": "M4.9 earthquake, 96 km SE of Ozernovskiy, Russia",
     "country": "Russia",
@@ -209,68 +221,28 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-05T13:55:59.572000+00:00"
-   },
-   {
-    "id": "fc7daba693eb",
-    "title": "Is NATO ready for a Russian attack on Estonia? Military exercises on the border",
-    "country": "Estonia",
-    "city": null,
-    "category": "transport",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-05T10:21:42+00:00"
-   },
-   {
-    "id": "1a0c136f2775",
-    "title": "M4.5 earthquake, 77 km SSW of Severo-Kuril’sk, Russia",
-    "country": "Russia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-05T02:36:30.262000+00:00"
    }
   ],
-  "Oceania": [
+  "Sub-Saharan Africa": [
    {
-    "id": "30d06d7d20ed",
-    "title": "M6.4 earthquake, Fiji region",
-    "country": "Fiji",
+    "id": "87efd31c4563",
+    "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
+    "country": "DRC",
     "city": null,
-    "category": "hazard",
-    "severity": 4,
-    "confidence": "A1",
-    "time": "2026-12-04T22:15:57.478000+00:00"
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-06T02:02:16+00:00"
    },
    {
-    "id": "6f0f5a37d00f",
-    "title": "M4.9 earthquake, 77 km ESE of Pangai, Tonga",
-    "country": "Tonga",
+    "id": "9172e67e2d2f",
+    "title": "Missing in Uganda: Where is human rights activist Praise Alokin Opoloje?",
+    "country": "Uganda",
     "city": null,
-    "category": "hazard",
+    "category": "crime",
     "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-05T04:15:42.745000+00:00"
-   },
-   {
-    "id": "79cbb7f3da29",
-    "title": "Green earthquake (Magnitude 6.4M, Depth:575.302km) in Fiji Islands Region 04/12/2026 22:15 UTC, No people affected in 100km.",
-    "country": "Fiji",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-04T22:35:26+00:00"
-   },
-   {
-    "id": "c824e8e008c1",
-    "title": "Green earthquake (Magnitude 6.4M, Depth:571km) in Fiji Islands Region 04/12/2026 22:15 UTC, No people affected in 100km.",
-    "country": "Fiji",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-04T22:35:26+00:00"
+    "confidence": "B3",
+    "time": "2026-12-05T15:33:21+00:00"
    }
   ],
   "Western Europe": [
@@ -283,6 +255,26 @@
     "severity": 3,
     "confidence": "C4",
     "time": "2026-12-05T21:06:16+00:00"
+   },
+   {
+    "id": "7587a26441a4",
+    "title": "Cars swept away as floods devastate Portugal’s Azores",
+    "country": "Portugal",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-06T00:21:19+00:00"
+   },
+   {
+    "id": "0245e651c6fa",
+    "title": "Pro-Palestine marchers rally in Rome amid worries over anti-Semitism law",
+    "country": "Italy",
+    "city": "Rome",
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-05T21:44:31+00:00"
    },
    {
     "id": "373c2ae7da4b",
@@ -333,26 +325,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-05T12:49:21+00:00"
-   },
-   {
-    "id": "43807ce0c63e",
-    "title": "Fire chiefs in England call for funding to tackle floods amid big rise in callouts",
-    "country": "United Kingdom",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-05T10:00:23+00:00"
-   },
-   {
-    "id": "24c2d9868985",
-    "title": "Starstruck in Cannes: FRANCE 24’s two decades at the world’s top film festival",
-    "country": "France",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-05T09:03:04+00:00"
    }
   ],
   "Middle East & N. Africa": [
@@ -365,6 +337,36 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-05T13:00:27+00:00"
+   },
+   {
+    "id": "497d5143f2f7",
+    "title": "Grenade injures Lebanese security forces during Hezbollah protests",
+    "country": "Lebanon",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-06T02:19:56+00:00"
+   },
+   {
+    "id": "e2e162ec7ea3",
+    "title": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
+    "country": "Lebanon",
+    "city": "Beirut",
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-06T00:00:00+00:00"
+   },
+   {
+    "id": "5edb41550c75",
+    "title": "Full stop saves Palestine Action protester from ‘terrorism’ arrest",
+    "country": "Palestine",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-05T23:47:47+00:00"
    },
    {
     "id": "9f67db43cfd1",
@@ -405,39 +407,61 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-05T10:54:13+00:00"
-   },
+   }
+  ],
+  "North America": [
    {
-    "id": "3e51d9ae2377",
-    "title": "What’s next for Lebanon; could Hezbollah clash with the government?",
-    "country": "Lebanon",
-    "city": null,
+    "id": "85d54d15bc2f",
+    "title": "New York City activists rally against plan to raze and rebuild public housing",
+    "country": "United States",
+    "city": "New York",
     "category": "unrest",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-05T10:42:21+00:00"
+    "time": "2026-12-06T00:43:28+00:00"
    },
    {
-    "id": "2d5f70fbedcb",
-    "title": "Hezbollah supporters block Beirut roads and clash with Lebanese police over weapons case",
-    "country": "Lebanon",
-    "city": "Beirut",
+    "id": "b13a1f403bf4",
+    "title": "‘His life was not cheap’: New York City march honors chef slain in subway attack",
+    "country": "United States",
+    "city": "New York",
     "category": "unrest",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-05T10:38:55+00:00"
+    "time": "2026-12-05T22:36:01+00:00"
    },
    {
-    "id": "0d0f6a21173f",
-    "title": "‘Enough with the siege’: Gaza’s residents battle floodwaters and disease",
-    "country": "Palestine",
+    "id": "88e542c0b767",
+    "title": "M4.7 earthquake, 40 km SSE of San Mateo del Mar, Mexico",
+    "country": "Mexico",
     "city": null,
     "category": "hazard",
     "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-05T09:27:29+00:00"
+    "confidence": "A1",
+    "time": "2026-12-05T10:40:51.235000+00:00"
    }
   ],
   "Latin America & Caribbean": [
+   {
+    "id": "2d5551a1bb31",
+    "title": "Guatemala",
+    "country": "Guatemala",
+    "city": null,
+    "category": "advisory",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-06T00:34:01+00:00"
+   },
+   {
+    "id": "7154da60baea",
+    "title": "M4.7 earthquake, 88 km NW of Campo Verde, Peru",
+    "country": "Peru",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-05T21:55:39.475000+00:00"
+   },
    {
     "id": "b5756caab0e4",
     "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
@@ -489,38 +513,16 @@
     "time": "2026-12-05T03:04:37+00:00"
    }
   ],
-  "Sub-Saharan Africa": [
+  "Oceania": [
    {
-    "id": "9172e67e2d2f",
-    "title": "Missing in Uganda: Where is human rights activist Praise Alokin Opoloje?",
-    "country": "Uganda",
-    "city": null,
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-05T15:33:21+00:00"
-   }
-  ],
-  "North America": [
-   {
-    "id": "88e542c0b767",
-    "title": "M4.7 earthquake, 40 km SSE of San Mateo del Mar, Mexico",
-    "country": "Mexico",
+    "id": "6f0f5a37d00f",
+    "title": "M4.9 earthquake, 77 km ESE of Pangai, Tonga",
+    "country": "Tonga",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-05T10:40:51.235000+00:00"
-   },
-   {
-    "id": "db4e7ab86e8b",
-    "title": "Four Texas sheriff’s deputies and 18-year-old wounded by gunfire during hostage standoff",
-    "country": "United States",
-    "city": "Houston",
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-04T22:29:15+00:00"
+    "time": "2026-12-05T04:15:42.745000+00:00"
    }
   ]
  }
