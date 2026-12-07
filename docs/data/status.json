@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:28:32.583837+00:00",
+ "generated": "2026-12-07T01:26:43.786727+00:00",
  "sources": [
   {
    "id": "us-state-advisories",
@@ -15,7 +15,7 @@
    "ok": true,
    "items": 19,
    "note": "ok",
-   "secs": 0.1
+   "secs": 0.2
   },
   {
    "id": "cdc-notices",
@@ -29,17 +29,17 @@
    "id": "usgs-quakes",
    "name": "USGS earthquakes M4.5+",
    "ok": true,
-   "items": 7,
+   "items": 8,
    "note": "ok",
-   "secs": 0.1
+   "secs": 0.0
   },
   {
    "id": "gdacs",
    "name": "GDACS disaster alerts",
    "ok": true,
-   "items": 48,
+   "items": 47,
    "note": "ok",
-   "secs": 2.2
+   "secs": 3.3
   },
   {
    "id": "reliefweb",
@@ -47,13 +47,13 @@
    "ok": true,
    "items": 3,
    "note": "ok",
-   "secs": 0.9
+   "secs": 1.4
   },
   {
    "id": "un-news",
    "name": "UN News",
    "ok": true,
-   "items": 1,
+   "items": 2,
    "note": "ok",
    "secs": 0.2
   },
@@ -63,21 +63,21 @@
    "ok": true,
    "items": 7,
    "note": "ok",
-   "secs": 0.3
+   "secs": 0.2
   },
   {
    "id": "aljazeera",
    "name": "Al Jazeera",
    "ok": true,
-   "items": 8,
+   "items": 4,
    "note": "ok",
-   "secs": 0.3
+   "secs": 0.2
   },
   {
    "id": "france24",
    "name": "France 24",
    "ok": true,
-   "items": 8,
+   "items": 9,
    "note": "ok",
    "secs": 0.2
   },
@@ -87,13 +87,13 @@
    "ok": true,
    "items": 2,
    "note": "ok",
-   "secs": 0.4
+   "secs": 0.5
   },
   {
    "id": "guardian-world",
    "name": "The Guardian World",
    "ok": true,
-   "items": 6,
+   "items": 8,
    "note": "ok",
    "secs": 0.5
   },
@@ -109,15 +109,15 @@
    "id": "africanews",
    "name": "Africanews",
    "ok": true,
-   "items": 1,
+   "items": 2,
    "note": "ok",
-   "secs": 0.4
+   "secs": 0.2
   },
   {
    "id": "kyiv-independent",
    "name": "Kyiv Independent",
    "ok": true,
-   "items": 6,
+   "items": 8,
    "note": "ok",
    "secs": 0.3
   },
@@ -131,10 +131,9 @@
   {
    "id": "gdelt-security",
    "name": "GDELT security events (English)",
-   "ok": true,
+   "ok": false,
    "items": 0,
-   "note": "ok",
-   "secs": 15.1
+   "note": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28protest%20OR%20airstrike%20OR%20explosion%20OR%20%22gunmen%22%"
   },
   {
    "id": "gdelt-unrest-es-fr",
@@ -142,7 +141,7 @@
    "ok": true,
    "items": 0,
    "note": "ok",
-   "secs": 10.3
+   "secs": 12.4
   }
  ]
 }

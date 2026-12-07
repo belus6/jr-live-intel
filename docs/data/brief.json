@@ -1,104 +1,23 @@
 {
- "generated": "2026-12-06T19:28:32.583837+00:00",
+ "generated": "2026-12-07T01:26:43.786727+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 34,
-  "3": 19,
-  "4": 7,
-  "5": 3
+  "2": 36,
+  "3": 22,
+  "4": 6,
+  "5": 1
  },
  "watch_hits": [
+  "83324f481d00",
+  "c78c3aefe430",
   "652827c896ea",
   "7968626a66c8",
   "5b7c022a2edf",
-  "497d5143f2f7",
-  "e2e162ec7ea3"
+  "497d5143f2f7"
  ],
  "regions": {
-  "South Asia": [
-   {
-    "id": "14dc6735cd59",
-    "title": "Pakistan: Three foreign nationals killed in mine attack",
-    "country": "Pakistan",
-    "city": null,
-    "category": "terrorism",
-    "severity": 5,
-    "confidence": "B2",
-    "time": "2026-12-05T20:01:00+00:00"
-   },
-   {
-    "id": "a096d3b8ff47",
-    "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
-    "country": "Pakistan",
-    "city": null,
-    "category": "terrorism",
-    "severity": 5,
-    "confidence": "B2",
-    "time": "2026-12-05T20:01:00+00:00"
-   },
-   {
-    "id": "d0cfce7dc0df",
-    "title": "Watch: What we know about attack on Pakistan mine",
-    "country": "Pakistan",
-    "city": null,
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-05T22:59:01+00:00"
-   },
-   {
-    "id": "704ea6cd5552",
-    "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
-    "country": "Pakistan",
-    "city": null,
-    "category": "crime",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-06T09:43:22+00:00"
-   },
-   {
-    "id": "c04f6cd03ee1",
-    "title": "Eight killed, including three foreigners, in separatist attack on Pakistan's Reko Diq mine",
-    "country": "Pakistan",
-    "city": null,
-    "category": "crime",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-05T22:02:53+00:00"
-   },
-   {
-    "id": "5611b2873c87",
-    "title": "One Australian hostage killed by militants in Pakistan mine attack",
-    "country": "Pakistan",
-    "city": null,
-    "category": "crime",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-05T21:27:32+00:00"
-   },
-   {
-    "id": "02658dd26384",
-    "title": "Albanese condemns terrorist attack after Australian hostage killed by militants in Pakistan mine",
-    "country": "Pakistan",
-    "city": null,
-    "category": "crime",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-05T21:27:32+00:00"
-   },
-   {
-    "id": "c067b2dada74",
-    "title": "Pakistan says all attackers are dead following a mining camp attack",
-    "country": "Pakistan",
-    "city": null,
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-06T09:52:02+00:00"
-   }
-  ],
   "Sub-Saharan Africa": [
    {
     "id": "50163f08df4c",
@@ -151,6 +70,16 @@
     "time": "2026-12-06T02:02:16+00:00"
    },
    {
+    "id": "f2adf0ba0f0e",
+    "title": "Green forest fire notification in Central African Republic, Sudan",
+    "country": "CAR",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-07T00:07:36+00:00"
+   },
+   {
     "id": "45e3426d9639",
     "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
     "country": "DRC",
@@ -161,14 +90,14 @@
     "time": "2026-12-06T14:08:35+00:00"
    },
    {
-    "id": "19521977e01e",
-    "title": "Green forest fire notification in Chad, Nigeria, Cameroon",
-    "country": "Chad",
+    "id": "08b3e541fd77",
+    "title": "Deadly fighting derails Ebola response in DR Congo",
+    "country": "DRC",
     "city": null,
-    "category": "hazard",
+    "category": "health",
     "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-06T00:04:57+00:00"
+    "confidence": "B3",
+    "time": "2026-12-06T12:00:00+00:00"
    }
   ],
   "Oceania": [
@@ -191,6 +120,26 @@
     "severity": 4,
     "confidence": "B3",
     "time": "2026-12-06T11:01:20+00:00"
+   },
+   {
+    "id": "1ebbbae060d6",
+    "title": "NSW man with possible Ebola transported to biocontainment facility for testing",
+    "country": "Australia",
+    "city": "Sydney",
+    "category": "health",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-06T23:53:31+00:00"
+   },
+   {
+    "id": "ff880c773dd0",
+    "title": "Traveller returning from DRC tested for possible Ebola in Australia",
+    "country": "Australia",
+    "city": null,
+    "category": "health",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-06T23:48:53+00:00"
    },
    {
     "id": "5af6b203258c",
@@ -231,16 +180,48 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-06T09:12:24.603000+00:00"
+   }
+  ],
+  "North America": [
+   {
+    "id": "051a8de0ec49",
+    "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
+    "country": "United States",
+    "city": null,
+    "category": "terrorism",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-06T23:24:58+00:00"
    },
    {
-    "id": "d01e2f9327c2",
-    "title": "Heatwaves intensify in Queensland and WA as bushfire risk spikes in Australia’s south-east",
-    "country": "Australia",
+    "id": "2c86ae62c0bb",
+    "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+    "country": "Canada",
     "city": null,
-    "category": "hazard",
+    "category": "terrorism",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-06T08:53:14+00:00"
+   },
+   {
+    "id": "f99249055643",
+    "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
+    "country": "United States",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-06T23:12:36+00:00"
+   },
+   {
+    "id": "c78c3aefe430",
+    "title": "Thousands take to Mexico's streets to protest electoral rules",
+    "country": "Mexico",
+    "city": "Mexico City",
+    "category": "unrest",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-06T06:33:20+00:00"
+    "time": "2026-12-06T20:35:09+00:00"
    }
   ],
   "Eastern Europe": [
@@ -253,6 +234,46 @@
     "severity": 4,
     "confidence": "C4",
     "time": "2026-12-06T16:05:16+00:00"
+   },
+   {
+    "id": "66ebccebda9d",
+    "title": "The War Beneath Their Feet: Two years after Assad’s fall, landmines kill civilians and threaten Syria’s recovery",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-07T00:48:14+00:00"
+   },
+   {
+    "id": "70fe09491189",
+    "title": "Ukraine expected to receive upgraded Ruta cruise missiles by year's end, manufacturer says",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-06T23:22:36+00:00"
+   },
+   {
+    "id": "1895c1122c86",
+    "title": "Destroying Russian ballistic missile launchers, disabling oil refineries — Ukraine's top commander details wins on Armed Forces Day",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-06T22:14:25+00:00"
+   },
+   {
+    "id": "cd1cb9786a11",
+    "title": "Twenty-five years of repression through the lens of exile",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-06T21:58:58+00:00"
    },
    {
     "id": "b52d15d0432f",
@@ -283,68 +304,6 @@
     "severity": 3,
     "confidence": "C4",
     "time": "2026-12-06T09:54:15+00:00"
-   },
-   {
-    "id": "163192e04216",
-    "title": "General Staff: Russia has lost 1,670,117 troops in Ukraine since Feb. 24, 2022",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-06T07:37:55+00:00"
-   },
-   {
-    "id": "a77f2ff96b4c",
-    "title": "Ukrainian missiles, drones reportedly target Russian chemical plant in Tver Oblast",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-06T00:41:10+00:00"
-   }
-  ],
-  "North America": [
-   {
-    "id": "2c86ae62c0bb",
-    "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
-    "country": "Canada",
-    "city": null,
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-06T08:53:14+00:00"
-   },
-   {
-    "id": "302618affe55",
-    "title": "US Army firing squad executes Fort Hood shooter Nidal Hasan",
-    "country": "United States",
-    "city": "Los Angeles",
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-05T21:56:42+00:00"
-   },
-   {
-    "id": "85d54d15bc2f",
-    "title": "New York City activists rally against plan to raze and rebuild public housing",
-    "country": "United States",
-    "city": "New York",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-06T00:43:28+00:00"
-   },
-   {
-    "id": "b13a1f403bf4",
-    "title": "‘His life was not cheap’: New York City march honors chef slain in subway attack",
-    "country": "United States",
-    "city": "New York",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-05T22:36:01+00:00"
    }
   ],
   "Western Europe": [
@@ -359,6 +318,16 @@
     "time": "2026-12-06T07:00:49+00:00"
    },
    {
+    "id": "e6d9d4002943",
+    "title": "Netherlands: Hundreds march in The Hague in support of the ICC",
+    "country": "Netherlands",
+    "city": null,
+    "category": "political",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-06T21:52:04+00:00"
+   },
+   {
     "id": "f7987d0d6c5d",
     "title": "UK’s Israel sanctions will not work, pro-Palestinian experts warn Ed Miliband",
     "country": "United Kingdom",
@@ -367,16 +336,6 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-06T06:00:46+00:00"
-   },
-   {
-    "id": "89132ceca2b6",
-    "title": "UK defense secretary backs NATO intercepting Russian missiles over Ukraine, media reports",
-    "country": "United Kingdom",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-05T21:06:16+00:00"
    },
    {
     "id": "e7ca254cf556",
@@ -417,19 +376,29 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-06T03:40:01+00:00"
-   },
-   {
-    "id": "7587a26441a4",
-    "title": "Cars swept away as floods devastate Portugal’s Azores",
-    "country": "Portugal",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-06T00:21:19+00:00"
    }
   ],
   "Middle East & N. Africa": [
+   {
+    "id": "7c7fb55db05e",
+    "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+    "country": "Saudi Arabia",
+    "city": "Riyadh",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-07T01:05:11+00:00"
+   },
+   {
+    "id": "2bee701ae5d9",
+    "title": "Houthi drone strikes iconic Riyadh tower",
+    "country": "Yemen",
+    "city": "Sanaa",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-06T20:24:16+00:00"
+   },
    {
     "id": "e3ee836f203a",
     "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
@@ -461,6 +430,16 @@
     "time": "2026-12-06T13:05:38+00:00"
    },
    {
+    "id": "83324f481d00",
+    "title": "Hezbollah supporters block Beirut airport route amid government clashes",
+    "country": "Lebanon",
+    "city": "Beirut",
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-06T21:46:25+00:00"
+   },
+   {
     "id": "cea4205ea319",
     "title": "Police advise pro-Palestine protester in Cornwall to add full stop to sign to avoid arrest",
     "country": "Palestine",
@@ -479,48 +458,70 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-06T13:08:52+00:00"
+   }
+  ],
+  "South Asia": [
+   {
+    "id": "704ea6cd5552",
+    "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
+    "country": "Pakistan",
+    "city": null,
+    "category": "crime",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-06T09:43:22+00:00"
    },
    {
-    "id": "ff5acbc63d22",
-    "title": "oPt: Gaza Protection Cluster Snapshot | Protection Monitoring | Reporting Period from 1 - 30 November 2026",
-    "country": "Palestine",
+    "id": "f0bbb53ca2cf",
+    "title": "Nepal: Rasuwa Flood Response 2026, Situation Report 17",
+    "country": "Nepal",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-06T11:26:23+00:00"
+    "time": "2026-12-07T01:00:02+00:00"
    },
    {
-    "id": "7968626a66c8",
-    "title": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
-    "country": "Lebanon",
+    "id": "c067b2dada74",
+    "title": "Pakistan says all attackers are dead following a mining camp attack",
+    "country": "Pakistan",
     "city": null,
-    "category": "unrest",
+    "category": "crime",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-06T10:25:33+00:00"
-   },
-   {
-    "id": "5b7c022a2edf",
-    "title": "Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares",
-    "country": "Lebanon",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-06T09:55:01+00:00"
+    "time": "2026-12-06T09:52:02+00:00"
    }
   ],
   "East & SE Asia": [
    {
-    "id": "3859a4237756",
-    "title": "M4.5 earthquake, 92 km SW of Modisi, Indonesia",
+    "id": "03daa1c37b00",
+    "title": "M5.6 earthquake, 108 km NNE of Bangkalan, Indonesia",
     "country": "Indonesia",
     "city": null,
     "category": "hazard",
     "severity": 3,
     "confidence": "A1",
-    "time": "2026-12-05T22:23:46.613000+00:00"
+    "time": "2026-12-06T06:03:19.431000+00:00"
+   },
+   {
+    "id": "adc8b98bdbf2",
+    "title": "M4.6 earthquake, 120 km NNE of Cabodiongan, Philippines",
+    "country": "Philippines",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-06T22:22:30.645000+00:00"
+   },
+   {
+    "id": "efcde0374ba4",
+    "title": "M4.9 earthquake, 123 km ENE of Turpan, China",
+    "country": "China",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-06T19:26:31.344000+00:00"
    },
    {
     "id": "8397d9bfe3f6",
@@ -561,19 +562,29 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-06T06:17:05+00:00"
-   },
+   }
+  ],
+  "Latin America & Caribbean": [
    {
-    "id": "93fb8e1a7ef0",
-    "title": "M4.6 earthquake, 103 km NNE of Tatsugō, Japan",
-    "country": "Japan",
+    "id": "83539a6b87a7",
+    "title": "M5.0 earthquake, 6 km WNW of Santa Ana Huista, Guatemala",
+    "country": "Guatemala",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-05T20:28:38.763000+00:00"
-   }
-  ],
-  "Latin America & Caribbean": [
+    "time": "2026-12-07T01:08:45.021000+00:00"
+   },
+   {
+    "id": "235881794ef6",
+    "title": "Five children killed as landslide buries family home in Ecuador",
+    "country": "Ecuador",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-06T21:17:08+00:00"
+   },
    {
     "id": "b7e61adb260a",
     "title": "Heavy rains trigger floods and landslides in Ecuador as El Nino intensifies",
@@ -583,26 +594,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-06T05:45:29+00:00"
-   },
-   {
-    "id": "2d5551a1bb31",
-    "title": "Guatemala",
-    "country": "Guatemala",
-    "city": null,
-    "category": "advisory",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-06T00:34:01+00:00"
-   },
-   {
-    "id": "7154da60baea",
-    "title": "M4.7 earthquake, 88 km NW of Campo Verde, Peru",
-    "country": "Peru",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-05T21:55:39.475000+00:00"
    }
   ]
  }
