@@ -1,21 +1,19 @@
 {
- "generated": "2026-12-07T01:26:43.786727+00:00",
+ "generated": "2026-12-07T10:24:28.104185+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 36,
+  "2": 52,
   "3": 22,
-  "4": 6,
+  "4": 4,
   "5": 1
  },
  "watch_hits": [
   "83324f481d00",
   "c78c3aefe430",
   "652827c896ea",
-  "7968626a66c8",
-  "5b7c022a2edf",
-  "497d5143f2f7"
+  "7968626a66c8"
  ],
  "regions": {
   "Sub-Saharan Africa": [
@@ -28,6 +26,26 @@
     "severity": 5,
     "confidence": "B3",
     "time": "2026-12-06T14:16:23+00:00"
+   },
+   {
+    "id": "b0d6ed794559",
+    "title": "Somalia: People and health facilities must be protected amid escalating violence in Baidoa, Southwest State",
+    "country": "Somalia",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-07T10:07:24+00:00"
+   },
+   {
+    "id": "201273a64635",
+    "title": "Fighting in Somalia's Baidoa as state forces, ex-leader's loyalists clash",
+    "country": "Somalia",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-07T09:13:47+00:00"
    },
    {
     "id": "f247674de725",
@@ -60,126 +78,106 @@
     "time": "2026-12-06T14:06:13+00:00"
    },
    {
-    "id": "87efd31c4563",
-    "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
-    "country": "DRC",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-06T02:02:16+00:00"
-   },
-   {
-    "id": "f2adf0ba0f0e",
-    "title": "Green forest fire notification in Central African Republic, Sudan",
+    "id": "e6030369686f",
+    "title": "Man charged with murdering partner, 23, in Brisbane CBD was subject to domestic violence order",
     "country": "CAR",
     "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-07T00:07:36+00:00"
-   },
-   {
-    "id": "45e3426d9639",
-    "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-    "country": "DRC",
-    "city": null,
-    "category": "health",
+    "category": "crime",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-06T14:08:35+00:00"
+    "time": "2026-12-07T07:20:56+00:00"
    },
    {
-    "id": "08b3e541fd77",
-    "title": "Deadly fighting derails Ebola response in DR Congo",
-    "country": "DRC",
+    "id": "c797b05cbc84",
+    "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+    "country": "Senegal",
     "city": null,
-    "category": "health",
+    "category": "unrest",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-06T12:00:00+00:00"
+    "time": "2026-12-07T07:11:13+00:00"
    }
   ],
-  "Oceania": [
+  "Western Europe": [
    {
-    "id": "3aaa3ca00efd",
-    "title": "Crowds gather at Sydney's Bondi Beach to mark anniversary of deadly anti-Semitic attack",
-    "country": "Australia",
-    "city": "Sydney",
-    "category": "crime",
-    "severity": 4,
-    "confidence": "B2",
-    "time": "2026-12-06T10:12:51+00:00"
-   },
-   {
-    "id": "53e5d447e461",
-    "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
-    "country": "Australia",
-    "city": "Sydney",
-    "category": "terrorism",
+    "id": "9e132870a1d0",
+    "title": "‘Witness to French history’: Napoleon’s sword goes under the hammer in Paris",
+    "country": "France",
+    "city": "Paris",
+    "category": "conflict",
     "severity": 4,
     "confidence": "B3",
-    "time": "2026-12-06T11:01:20+00:00"
+    "time": "2026-12-07T06:00:19+00:00"
    },
    {
-    "id": "1ebbbae060d6",
-    "title": "NSW man with possible Ebola transported to biocontainment facility for testing",
-    "country": "Australia",
-    "city": "Sydney",
-    "category": "health",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-06T23:53:31+00:00"
-   },
-   {
-    "id": "ff880c773dd0",
-    "title": "Traveller returning from DRC tested for possible Ebola in Australia",
-    "country": "Australia",
+    "id": "e6d9d4002943",
+    "title": "Netherlands: Hundreds march in The Hague in support of the ICC",
+    "country": "Netherlands",
     "city": null,
-    "category": "health",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-06T23:48:53+00:00"
+    "category": "political",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-06T21:52:04+00:00"
    },
    {
-    "id": "5af6b203258c",
-    "title": "Australia remembers Bondi shooting victims, almost one year on",
-    "country": "Australia",
+    "id": "a6d4b4f9059c",
+    "title": "German court to deliver verdict in ‘White Tiger’ online child abuse case",
+    "country": "Germany",
     "city": null,
     "category": "crime",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-06T13:02:54+00:00"
+    "time": "2026-12-07T05:04:59+00:00"
    },
    {
-    "id": "f556ab14aa7a",
-    "title": "Anniversary of Bondi Beach attack 'very difficult' for Jewish Australians",
-    "country": "Australia",
+    "id": "0b1c684073f3",
+    "title": "Pro-reunification opposition tops Northern Cyprus parliamentary election",
+    "country": "Cyprus",
     "city": null,
-    "category": "crime",
+    "category": "unrest",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-06T10:29:52+00:00"
+    "time": "2026-12-07T02:05:38+00:00"
    },
    {
-    "id": "9a30a9b32eda",
-    "title": "M4.8 earthquake, Fiji region",
-    "country": "Fiji",
-    "city": null,
-    "category": "hazard",
+    "id": "347da20b21c5",
+    "title": "Global Humanitarian Overview 2027: UN and partners launch $37 billion aid appeal for 2027, imploring the world to ‘choose solidarity’ [EN/AR]",
+    "country": "Switzerland",
+    "city": "Geneva",
+    "category": "health",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-06T10:00:06.288000+00:00"
+    "time": "2026-12-07T00:41:14+00:00"
    },
    {
-    "id": "388fd85b0eef",
-    "title": "M4.6 earthquake, 293 km SW of Gizo, Solomon Islands",
-    "country": "Solomon Islands",
-    "city": null,
-    "category": "hazard",
+    "id": "a471c4206062",
+    "title": "Replay: Raphaël Glucksmann holds major rally in Paris, full speech",
+    "country": "France",
+    "city": "Paris",
+    "category": "unrest",
     "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-06T09:12:24.603000+00:00"
+    "confidence": "B3",
+    "time": "2026-12-06T17:08:22+00:00"
+   },
+   {
+    "id": "e7ca254cf556",
+    "title": "Some scientists have linked tear gas to reproduction issues",
+    "country": "France",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-06T16:03:00+00:00"
+   },
+   {
+    "id": "158304f8ed2c",
+    "title": "First big rally for centre-left candidate Glucksmann in Paris",
+    "country": "France",
+    "city": "Paris",
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-06T14:23:35+00:00"
    }
   ],
   "North America": [
@@ -194,16 +192,6 @@
     "time": "2026-12-06T23:24:58+00:00"
    },
    {
-    "id": "2c86ae62c0bb",
-    "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
-    "country": "Canada",
-    "city": null,
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-06T08:53:14+00:00"
-   },
-   {
     "id": "f99249055643",
     "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
     "country": "United States",
@@ -212,6 +200,16 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-06T23:12:36+00:00"
+   },
+   {
+    "id": "c606cab9523d",
+    "title": "Spring-like warmth sweeps across central and eastern US",
+    "country": "United States",
+    "city": "New York",
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-07T09:04:34+00:00"
    },
    {
     "id": "c78c3aefe430",
@@ -234,6 +232,26 @@
     "severity": 4,
     "confidence": "C4",
     "time": "2026-12-06T16:05:16+00:00"
+   },
+   {
+    "id": "ec236e7ebdc0",
+    "title": "General Staff: Russia has lost 1,672,784 troops in Ukraine since Feb. 24, 2022",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-07T07:20:20+00:00"
+   },
+   {
+    "id": "dae29bdcebaf",
+    "title": "Europe outlines framework for Russia peace talks, develops sanctions 'snapback' mechanism, Politico reports",
+    "country": "Russia",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-07T01:51:06+00:00"
    },
    {
     "id": "66ebccebda9d",
@@ -284,101 +302,101 @@
     "severity": 3,
     "confidence": "C4",
     "time": "2026-12-06T19:22:49+00:00"
-   },
-   {
-    "id": "d08060203f7a",
-    "title": "Ukraine war latest: Ukraine strikes key Russian explosives factory, military arsenal in Nizhny Novgorod",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-06T17:46:10+00:00"
-   },
-   {
-    "id": "978245d3b15d",
-    "title": "Putin could turn to diplomacy if Russia's winter offensive fails, CIA director says",
-    "country": "Russia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-06T09:54:15+00:00"
    }
   ],
-  "Western Europe": [
+  "Oceania": [
    {
-    "id": "3aa825c8d5c6",
-    "title": "UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling",
-    "country": "United Kingdom",
-    "city": "London",
-    "category": "political",
+    "id": "53e5d447e461",
+    "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
+    "country": "Australia",
+    "city": "Sydney",
+    "category": "terrorism",
     "severity": 4,
     "confidence": "B3",
-    "time": "2026-12-06T07:00:49+00:00"
+    "time": "2026-12-06T11:01:20+00:00"
    },
    {
-    "id": "e6d9d4002943",
-    "title": "Netherlands: Hundreds march in The Hague in support of the ICC",
-    "country": "Netherlands",
-    "city": null,
-    "category": "political",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-06T21:52:04+00:00"
-   },
-   {
-    "id": "f7987d0d6c5d",
-    "title": "UK’s Israel sanctions will not work, pro-Palestinian experts warn Ed Miliband",
-    "country": "United Kingdom",
-    "city": null,
+    "id": "b318d1aed5d9",
+    "title": "Wilson government pledges law change after death of woman and unborn child in Melbourne car crash",
+    "country": "Australia",
+    "city": "Melbourne",
     "category": "political",
     "severity": 3,
     "confidence": "B3",
-    "time": "2026-12-06T06:00:46+00:00"
+    "time": "2026-12-07T06:05:10+00:00"
    },
    {
-    "id": "e7ca254cf556",
-    "title": "Some scientists have linked tear gas to reproduction issues",
-    "country": "France",
-    "city": null,
-    "category": "unrest",
+    "id": "6db7d5232bb4",
+    "title": "Fiji: PCRIC and WFP joint effort to Strengthen Financial Preparedness against Natural Disaster Amid El Niño Concerns",
+    "country": "Fiji",
+    "city": "Suva",
+    "category": "hazard",
     "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-06T16:03:00+00:00"
+    "confidence": "A1",
+    "time": "2026-12-07T04:14:50+00:00"
    },
    {
-    "id": "158304f8ed2c",
-    "title": "First big rally for centre-left candidate Glucksmann in Paris",
-    "country": "France",
-    "city": "Paris",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-06T14:23:35+00:00"
-   },
-   {
-    "id": "a4f6dc9d4ecf",
-    "title": "UK protesters demand more AI oversight",
-    "country": "United Kingdom",
-    "city": "London",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-06T14:12:52+00:00"
-   },
-   {
-    "id": "6021feb65f7c",
-    "title": "Flash floods injure at least five, displace dozens in Portugal’s Azores",
-    "country": "Portugal",
+    "id": "a3250705de2b",
+    "title": "M4.8 earthquake, 108 km SSE of Lata, Solomon Islands",
+    "country": "Solomon Islands",
     "city": null,
     "category": "hazard",
     "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-07T04:09:34.363000+00:00"
+   },
+   {
+    "id": "a9f35dc919c7",
+    "title": "M4.9 earthquake, 249 km E of Levuka, Fiji",
+    "country": "Fiji",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-07T03:00:27.556000+00:00"
+   },
+   {
+    "id": "1ebbbae060d6",
+    "title": "NSW man with possible Ebola transported to biocontainment facility for testing",
+    "country": "Australia",
+    "city": "Sydney",
+    "category": "health",
+    "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-06T03:40:01+00:00"
+    "time": "2026-12-06T23:53:31+00:00"
+   },
+   {
+    "id": "ff880c773dd0",
+    "title": "Traveller returning from DRC tested for possible Ebola in Australia",
+    "country": "Australia",
+    "city": null,
+    "category": "health",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-06T23:48:53+00:00"
+   },
+   {
+    "id": "5af6b203258c",
+    "title": "Australia remembers Bondi shooting victims, almost one year on",
+    "country": "Australia",
+    "city": null,
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-06T13:02:54+00:00"
    }
   ],
   "Middle East & N. Africa": [
+   {
+    "id": "1ac5469a7614",
+    "title": "Israeli air strike in Gaza kills at least two Palestinians",
+    "country": "Palestine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-07T10:02:39+00:00"
+   },
    {
     "id": "7c7fb55db05e",
     "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
@@ -436,72 +454,70 @@
     "city": "Beirut",
     "category": "unrest",
     "severity": 2,
-    "confidence": "B3",
+    "confidence": "B2",
     "time": "2026-12-06T21:46:25+00:00"
    },
    {
-    "id": "cea4205ea319",
-    "title": "Police advise pro-Palestine protester in Cornwall to add full stop to sign to avoid arrest",
+    "id": "d49a1edc4b26",
+    "title": "No respite: Palestinian families struggle as rain floods Gaza camps again",
     "country": "Palestine",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-06T19:10:44+00:00"
-   },
-   {
-    "id": "652827c896ea",
-    "title": "Lebanon on edge as Hezbollah continues ‘existential’ protests",
-    "country": "Lebanon",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-06T13:08:52+00:00"
-   }
-  ],
-  "South Asia": [
-   {
-    "id": "704ea6cd5552",
-    "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
-    "country": "Pakistan",
-    "city": null,
-    "category": "crime",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-06T09:43:22+00:00"
-   },
-   {
-    "id": "f0bbb53ca2cf",
-    "title": "Nepal: Rasuwa Flood Response 2026, Situation Report 17",
-    "country": "Nepal",
     "city": null,
     "category": "hazard",
     "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-07T01:00:02+00:00"
-   },
-   {
-    "id": "c067b2dada74",
-    "title": "Pakistan says all attackers are dead following a mining camp attack",
-    "country": "Pakistan",
-    "city": null,
-    "category": "crime",
-    "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-06T09:52:02+00:00"
+    "time": "2026-12-07T09:16:45+00:00"
    }
   ],
   "East & SE Asia": [
    {
-    "id": "03daa1c37b00",
-    "title": "M5.6 earthquake, 108 km NNE of Bangkalan, Indonesia",
+    "id": "62f3a7826981",
+    "title": "Philippines: Six months after M7.8 quake, Kaltuad breaks ground on safer homes as El Niño looms",
+    "country": "Philippines",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-07T10:03:43+00:00"
+   },
+   {
+    "id": "843fe06d0314",
+    "title": "Japan’s biggest IPO of 2026 suspended after cyberattack",
+    "country": "Japan",
+    "city": "Tokyo",
+    "category": "cyber",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-07T09:36:45+00:00"
+   },
+   {
+    "id": "529941fbcae5",
+    "title": "South Korea’s LG battery plants hit by cyberattack: What we know",
+    "country": "South Korea",
+    "city": null,
+    "category": "cyber",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-07T09:27:39+00:00"
+   },
+   {
+    "id": "4581f1ce84cd",
+    "title": "M4.6 earthquake, 71 km S of Gorontalo, Indonesia",
     "country": "Indonesia",
     "city": null,
     "category": "hazard",
-    "severity": 3,
+    "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-06T06:03:19.431000+00:00"
+    "time": "2026-12-07T07:10:25.624000+00:00"
+   },
+   {
+    "id": "f82d42be154d",
+    "title": "M4.5 earthquake, 15 km SSE of Nakashibetsu, Japan",
+    "country": "Japan",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-07T05:57:10.027000+00:00"
    },
    {
     "id": "adc8b98bdbf2",
@@ -532,39 +548,51 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-06T18:48:24+00:00"
+   }
+  ],
+  "South Asia": [
+   {
+    "id": "45855ab23e3d",
+    "title": "Grounded aircraft, mounting debts: Can India's SpiceJet get back in the air?",
+    "country": "India",
+    "city": null,
+    "category": "transport",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-07T09:15:47+00:00"
    },
    {
-    "id": "7e3862f4f7d6",
-    "title": "M5.3 earthquake, 71 km NW of Baa, Indonesia",
-    "country": "Indonesia",
+    "id": "31c43cfc167d",
+    "title": "Nepal flood survivors wait for aid as winter sets in",
+    "country": "Nepal",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-07T09:12:26+00:00"
+   },
+   {
+    "id": "f0bbb53ca2cf",
+    "title": "Nepal: Rasuwa Flood Response 2026, Situation Report 17",
+    "country": "Nepal",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-06T17:33:52.141000+00:00"
-   },
-   {
-    "id": "748b73e88845",
-    "title": "Green earthquake (Magnitude 5.6M, Depth:10km) in Papua New Guinea 06/12/2026 12:21 UTC, Few people affected in MMI>=III.",
-    "country": "Papua New Guinea",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-06T12:38:20+00:00"
-   },
-   {
-    "id": "7980b1a6954b",
-    "title": "Green earthquake (Magnitude 5.6M, Depth:588.668km) in Indonesia 06/12/2026 06:03 UTC, 710 thousand in 100km.",
-    "country": "Indonesia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-06T06:17:05+00:00"
+    "time": "2026-12-07T01:00:02+00:00"
    }
   ],
   "Latin America & Caribbean": [
+   {
+    "id": "ecd46f1565d7",
+    "title": "Ecuador arrests former Chilean police major over dictatorship-era murders",
+    "country": "Ecuador",
+    "city": null,
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-07T04:02:28+00:00"
+   },
    {
     "id": "83539a6b87a7",
     "title": "M5.0 earthquake, 6 km WNW of Santa Ana Huista, Guatemala",
@@ -584,16 +612,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-06T21:17:08+00:00"
-   },
-   {
-    "id": "b7e61adb260a",
-    "title": "Heavy rains trigger floods and landslides in Ecuador as El Nino intensifies",
-    "country": "Ecuador",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-06T05:45:29+00:00"
    }
   ]
  }
