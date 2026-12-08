@@ -1,102 +1,21 @@
 {
- "generated": "2026-12-08T10:42:12.565265+00:00",
+ "generated": "2026-12-08T22:05:53.060076+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 59,
-  "3": 22,
-  "4": 6,
-  "5": 2
+  "2": 53,
+  "3": 20,
+  "4": 4,
+  "5": 1
  },
  "watch_hits": [
-  "ddeb75a67a7b",
-  "75fab1a3a06e",
-  "c75bf165eece"
+  "1595df641e55",
+  "0fc71351ae75",
+  "6fc63db46ec0",
+  "ddeb75a67a7b"
  ],
  "regions": {
-  "Eastern Europe": [
-   {
-    "id": "1054d8facfa8",
-    "title": "Trump says US could halt Ukraine aid, withdraw troops overseas if government shuts down",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 5,
-    "confidence": "B2",
-    "time": "2026-12-07T19:55:00+00:00"
-   },
-   {
-    "id": "8f8e8a1ac3aa",
-    "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-08T10:21:37+00:00"
-   },
-   {
-    "id": "17bd1428d749",
-    "title": "Hegseth weighs halting Ukraine aid, intelligence sharing amid US shutdown threat, WSJ reports",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-07T23:49:00+00:00"
-   },
-   {
-    "id": "416100785b4d",
-    "title": "Wes Streeting says Burnham must attend G20 despite Trump excluding Zelenskyy",
-    "country": "Ukraine",
-    "city": "Kyiv",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-07T19:16:38+00:00"
-   },
-   {
-    "id": "3ce1f9a9135f",
-    "title": "Ukraine war latest: UK to supply Ukraine with new Storm Shadow missiles from January, Burnham says",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-07T19:04:39+00:00"
-   },
-   {
-    "id": "9dcde18244fb",
-    "title": "'Ukraine has to have its own, on-the-ground independent voice': The Kyiv Independent",
-    "country": "Ukraine",
-    "city": "Kyiv",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-07T14:48:05+00:00"
-   },
-   {
-    "id": "76f119324833",
-    "title": "Ukraine: Humanitarian Access Severity Overview (as of October 2026)",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "A1",
-    "time": "2026-12-07T12:13:50+00:00"
-   },
-   {
-    "id": "11e50befb95d",
-    "title": "First Russian deported from Estonia after border closure",
-    "country": "Estonia",
-    "city": "Tallinn",
-    "category": "transport",
-    "severity": 2,
-    "confidence": "C4",
-    "time": "2026-12-08T09:40:53+00:00"
-   }
-  ],
   "Sub-Saharan Africa": [
    {
     "id": "10f5e2b3dfc4",
@@ -109,14 +28,44 @@
     "time": "2026-12-08T02:14:29+00:00"
    },
    {
-    "id": "0786ea20156f",
-    "title": "Nigeria's Tinubu orders probe after gunmen killed at least 80",
-    "country": "Nigeria",
+    "id": "ad19ff5e95d0",
+    "title": "EU drops Namibia, three other African countries from high-risk financial crime list",
+    "country": "Namibia",
     "city": null,
     "category": "terrorism",
     "severity": 4,
     "confidence": "C4",
-    "time": "2026-12-07T14:17:43+00:00"
+    "time": "2026-12-08T12:11:58+00:00"
+   },
+   {
+    "id": "b264bda28bf3",
+    "title": "Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns",
+    "country": "DRC",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-08T16:53:12+00:00"
+   },
+   {
+    "id": "a75e93d4ea6a",
+    "title": "Fighting in Somalia's Baidoa enters third day as hospitals struggle to treat wounded",
+    "country": "Somalia",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-08T13:36:58+00:00"
+   },
+   {
+    "id": "72083070052e",
+    "title": "Renewed clashes in DR Congo's South Kivu province threaten civilians",
+    "country": "DRC",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-08T10:13:25+00:00"
    },
    {
     "id": "d87c00a716a0",
@@ -129,54 +78,148 @@
     "time": "2026-12-08T05:02:28+00:00"
    },
    {
-    "id": "07cdddc91c9e",
-    "title": "SOMALIA: Heavy fighting in Baidoa town, Bay region| Flash Update No.1",
-    "country": "Somalia",
+    "id": "f50784d31b9b",
+    "title": "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese",
+    "country": "Ethiopia",
+    "city": "Addis Ababa",
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B2",
+    "time": "2026-12-08T12:40:52+00:00"
+   },
+   {
+    "id": "58a52fbd7818",
+    "title": "Green forest fire notification in Benin",
+    "country": "Benin",
     "city": null,
-    "category": "conflict",
-    "severity": 3,
+    "category": "hazard",
+    "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-07T19:27:04+00:00"
+    "time": "2026-12-08T20:11:55+00:00"
+   }
+  ],
+  "Middle East & N. Africa": [
+   {
+    "id": "331c78465b84",
+    "title": "Pakistan attacks Afghan site after terror attack on mine project",
+    "country": "Afghanistan",
+    "city": null,
+    "category": "terrorism",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-08T12:49:00+00:00"
    },
    {
-    "id": "8eca792ff5ee",
-    "title": "Dozens reported killed in second day of clashes in Somalia",
-    "country": "Somalia",
+    "id": "2086c3fd5cce",
+    "title": "Afghanistan says at least three soldiers killed in Pakistani strike",
+    "country": "Afghanistan",
+    "city": "Kabul",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-08T08:00:47+00:00"
+   },
+   {
+    "id": "00cafaf3a297",
+    "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+    "country": "Yemen",
     "city": null,
     "category": "conflict",
     "severity": 3,
     "confidence": "B3",
-    "time": "2026-12-07T19:13:29+00:00"
+    "time": "2026-12-08T05:00:51+00:00"
    },
    {
-    "id": "dd3bfb443a19",
-    "title": "Death toll unclear as fighting flares again in Somalia's Baidoa",
-    "country": "Somalia",
+    "id": "1595df641e55",
+    "title": "Hezbollah calls for nationwide strike as President Aoun vows to pursue explosives case",
+    "country": "Lebanon",
     "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-07T14:25:52+00:00"
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B2",
+    "time": "2026-12-08T19:35:20+00:00"
    },
    {
-    "id": "f772d785300a",
-    "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
-    "country": "DRC",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
+    "id": "0fc71351ae75",
+    "title": "Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?",
+    "country": "Lebanon",
+    "city": "Beirut",
+    "category": "unrest",
+    "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-07T12:00:00+00:00"
+    "time": "2026-12-08T16:20:00+00:00"
    },
    {
-    "id": "d09df95aa11d",
-    "title": "DR Congo's Pygmy communities see way of life transformed by war and Ebola",
-    "country": "DRC",
-    "city": null,
-    "category": "health",
+    "id": "6fc63db46ec0",
+    "title": "Supporters of Hezbollah throw fireworks at police during demonstrations in Beirut",
+    "country": "Lebanon",
+    "city": "Beirut",
+    "category": "unrest",
     "severity": 2,
     "confidence": "C4",
-    "time": "2026-12-08T09:32:15+00:00"
+    "time": "2026-12-08T11:55:38+00:00"
+   },
+   {
+    "id": "d7e9063f6bfb",
+    "title": "Half of Syrian families surveyed by IRC can't put enough food on the table",
+    "country": "Syria",
+    "city": "Damascus",
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-08T07:03:06+00:00"
+   },
+   {
+    "id": "ddeb75a67a7b",
+    "title": "Lebanese army fires tear gas at Hezbollah supporters",
+    "country": "Lebanon",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-07T22:06:12+00:00"
+   }
+  ],
+  "South Asia": [
+   {
+    "id": "07be45bdc3f7",
+    "title": "World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terrorist attacks in Pakistan",
+    "country": "Pakistan",
+    "city": null,
+    "category": "terrorism",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-08T12:00:00+00:00"
+   },
+   {
+    "id": "add3f66b5bdf",
+    "title": "Pakistani air strike kills three Afghan soldiers in Nimroz, official says",
+    "country": "Pakistan",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-08T04:43:57+00:00"
+   },
+   {
+    "id": "800df9b464cc",
+    "title": "Maldives",
+    "country": "Maldives",
+    "city": null,
+    "category": "advisory",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-08T16:23:53+00:00"
+   },
+   {
+    "id": "768810a5b58f",
+    "title": "Bangladesh and India face a Ganges dilemma as water treaty nears expiry",
+    "country": "Bangladesh",
+    "city": null,
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-08T09:43:52+00:00"
    }
   ],
   "Latin America & Caribbean": [
@@ -189,6 +232,26 @@
     "severity": 4,
     "confidence": "B3",
     "time": "2026-12-08T07:50:11+00:00"
+   },
+   {
+    "id": "42fc5a9e30e2",
+    "title": "Residents of Haitian capital neighbourhood flee as anti-gang forces fight back",
+    "country": "Haiti",
+    "city": "Port-au-Prince",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-08T13:54:23+00:00"
+   },
+   {
+    "id": "31a1d2f48848",
+    "title": "M4.5 earthquake, 11 km SW of Camargo, Bolivia",
+    "country": "Bolivia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-08T11:59:43.885000+00:00"
    },
    {
     "id": "1f78722d2a23",
@@ -219,255 +282,101 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-08T03:01:54+00:00"
-   },
-   {
-    "id": "3314449434e9",
-    "title": "Haiti sees glimmer of hope as security forces push gangs back, but residents face devastation",
-    "country": "Haiti",
-    "city": "Port-au-Prince",
-    "category": "crime",
-    "severity": 2,
-    "confidence": "C4",
-    "time": "2026-12-07T16:11:19+00:00"
-   },
-   {
-    "id": "e70b598b4b9d",
-    "title": "Heavy rains in Ecuador unleash deadly landslide and floods",
-    "country": "Ecuador",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-07T15:56:58+00:00"
-   },
-   {
-    "id": "29649df39abf",
-    "title": "Colombia Humanitarian Fund - Second Reserve Allocation 2026 (As of 01 December 2026)",
-    "country": "Colombia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-07T14:29:38+00:00"
-   },
-   {
-    "id": "2aad69ff1a0b",
-    "title": "World: Crop Monitor for AMIS | No. 145 – December 2026",
-    "country": "Argentina",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-07T13:13:23+00:00"
    }
   ],
-  "Western Europe": [
+  "Eastern Europe": [
    {
-    "id": "52d7590afa77",
-    "title": "Counter-terrorism police return to Oxfordshire barracks after more suspicious packages found",
-    "country": "Ireland",
-    "city": null,
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-07T19:52:31+00:00"
-   },
-   {
-    "id": "c0fa2dbcab89",
-    "title": "UK to supply Ukraine with new Storm Shadow missiles from January, Burnham says",
-    "country": "United Kingdom",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B2",
-    "time": "2026-12-07T15:02:43+00:00"
-   },
-   {
-    "id": "7f6970ce29ff",
-    "title": "Disgraced, sanctioned, on the run — Inside the network of ex-Ukrainian officials in Austria pushing ‘peace’",
-    "country": "Austria",
-    "city": null,
-    "category": "political",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-08T06:22:00+00:00"
-   },
-   {
-    "id": "f4668e401927",
-    "title": "Live: Trump threatens to pull troops, cut Ukraine aid if US government shuts down",
-    "country": "Finland",
-    "city": null,
+    "id": "5978c456f557",
+    "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
+    "country": "Ukraine",
+    "city": "Kyiv",
     "category": "conflict",
     "severity": 3,
     "confidence": "B3",
-    "time": "2026-12-08T04:23:41+00:00"
+    "time": "2026-12-08T20:24:44+00:00"
    },
    {
-    "id": "3b7ce9adbb7b",
-    "title": "Zelensky: Russia 'now at its weakest on the battlefield in years' as UK pledges long-range missiles",
-    "country": "United Kingdom",
-    "city": "London",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-07T21:44:09+00:00"
-   },
-   {
-    "id": "03938c760ed2",
-    "title": "The stained-glass standoff: How Notre-Dame's windows became the restoration's longest feud",
-    "country": "France",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-07T16:10:35+00:00"
-   },
-   {
-    "id": "d3a76425d8d1",
-    "title": "Belgian murderer swaps clothes with daughter to escape prison",
-    "country": "Belgium",
-    "city": "Brussels",
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B2",
-    "time": "2026-12-07T17:08:23+00:00"
-   },
-   {
-    "id": "24f33ee9973d",
-    "title": "No decision in first round of voting in Saxony-Anhalt as Germany’s far-right AfD bids for state government – Europe live",
-    "country": "Germany",
-    "city": "Berlin",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-08T10:21:17+00:00"
-   }
-  ],
-  "Middle East & N. Africa": [
-   {
-    "id": "34942581dcf6",
-    "title": "Who was behind jihadist attack in southern Syria foiled by IDF?",
-    "country": "Syria",
-    "city": null,
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-07T16:01:15+00:00"
-   },
-   {
-    "id": "6736d4c39f38",
-    "title": "Israel extends detention of Palestinian Hebrew University student",
-    "country": "Israel",
-    "city": "Jerusalem",
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-07T14:50:17+00:00"
-   },
-   {
-    "id": "2086c3fd5cce",
-    "title": "Afghanistan says at least three soldiers killed in Pakistani strike",
-    "country": "Afghanistan",
-    "city": "Kabul",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-08T08:00:47+00:00"
-   },
-   {
-    "id": "00cafaf3a297",
-    "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
-    "country": "Yemen",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-08T05:00:51+00:00"
-   },
-   {
-    "id": "018c2ca7ab4d",
-    "title": "UAE accused of training Colombian mercenaries and RSF to fight in Sudan: HRW",
-    "country": "Sudan",
+    "id": "eaf5f20039a2",
+    "title": "General Staff: Russia has lost 1,674,637 troops in Ukraine since Feb. 24, 2022",
+    "country": "Ukraine",
     "city": null,
     "category": "conflict",
     "severity": 3,
     "confidence": "C4",
-    "time": "2026-12-07T13:25:35+00:00"
+    "time": "2026-12-08T17:18:41+00:00"
    },
    {
-    "id": "0b5cdb822db7",
-    "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
-    "country": "Palestine",
+    "id": "f93eb7b86921",
+    "title": "Two years after Assad's fall: Inside Syria's political transition",
+    "country": "Russia",
     "city": null,
     "category": "conflict",
     "severity": 3,
     "confidence": "B3",
-    "time": "2026-12-07T12:00:00+00:00"
+    "time": "2026-12-08T16:43:11+00:00"
    },
    {
-    "id": "d7e9063f6bfb",
-    "title": "Half of Syrian families surveyed by IRC can't put enough food on the table",
-    "country": "Syria",
-    "city": "Damascus",
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-08T07:03:06+00:00"
-   },
-   {
-    "id": "ddeb75a67a7b",
-    "title": "Lebanese army fires tear gas at Hezbollah supporters",
-    "country": "Lebanon",
+    "id": "1014523d7396",
+    "title": "AI-guided drone takes down Geran-5 head-on, Ukraine says",
+    "country": "Ukraine",
     "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-07T22:06:12+00:00"
-   }
-  ],
-  "South Asia": [
-   {
-    "id": "3f58ff35cbd0",
-    "title": "Will Balochistan militancy harm Pakistan's foreign investment push?",
-    "country": "Pakistan",
-    "city": null,
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-07T15:54:00+00:00"
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-08T16:04:38+00:00"
    },
    {
-    "id": "add3f66b5bdf",
-    "title": "Pakistani air strike kills three Afghan soldiers in Nimroz, official says",
-    "country": "Pakistan",
+    "id": "9ae7ad4eeb78",
+    "title": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
+    "country": "Ukraine",
     "city": null,
     "category": "conflict",
     "severity": 3,
     "confidence": "B3",
-    "time": "2026-12-08T04:43:57+00:00"
+    "time": "2026-12-08T12:00:00+00:00"
    },
    {
-    "id": "768810a5b58f",
-    "title": "Bangladesh and India face a Ganges dilemma as water treaty nears expiry",
-    "country": "Bangladesh",
+    "id": "fdeecc987332",
+    "title": "'You're not attacking anyone' — Zelensky urges partners to shoot down Russian missiles over Ukraine",
+    "country": "Ukraine",
     "city": null,
-    "category": "crime",
-    "severity": 2,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-08T10:55:46+00:00"
+   },
+   {
+    "id": "8f8e8a1ac3aa",
+    "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
     "confidence": "B3",
-    "time": "2026-12-08T09:43:52+00:00"
+    "time": "2026-12-08T10:21:37+00:00"
    },
    {
-    "id": "243f6fc05e38",
-    "title": "World: GEOGLAM Global Crop Monitor | No. 50 – December 2026",
-    "country": "India",
+    "id": "17bd1428d749",
+    "title": "Hegseth weighs halting Ukraine aid, intelligence sharing amid US shutdown threat, WSJ reports",
+    "country": "Ukraine",
     "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-07T13:20:09+00:00"
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-07T23:49:00+00:00"
    }
   ],
   "East & SE Asia": [
+   {
+    "id": "e83cd37de0bd",
+    "title": "Audi clashes with unions over plans to cut 12,500 jobs to compete with rivals",
+    "country": "China",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-08T15:27:35+00:00"
+   },
    {
     "id": "bc4d9205a90b",
     "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua",
@@ -477,6 +386,16 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-08T07:51:31+00:00"
+   },
+   {
+    "id": "df90985d47bb",
+    "title": "M4.6 earthquake, 82 km SE of Gorontalo, Indonesia",
+    "country": "Indonesia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-08T20:10:09.559000+00:00"
    },
    {
     "id": "92ee50289f3c",
@@ -517,48 +436,110 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-07T23:00:49+00:00"
-   },
+   }
+  ],
+  "Western Europe": [
    {
-    "id": "2ad4707aa720",
-    "title": "M4.6 earthquake, 2 km ESE of Tarragona, Philippines",
-    "country": "Philippines",
+    "id": "7f6970ce29ff",
+    "title": "Disgraced, sanctioned, on the run — Inside the network of ex-Ukrainian officials in Austria pushing ‘peace’",
+    "country": "Austria",
     "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-07T12:22:31.600000+00:00"
+    "category": "political",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-08T06:22:00+00:00"
    },
    {
-    "id": "ee6ee9b744d6",
-    "title": "M4.8 earthquake, 100 km ESE of Madang, Papua New Guinea",
-    "country": "Papua New Guinea",
+    "id": "f4668e401927",
+    "title": "Live: Trump threatens to pull troops, cut Ukraine aid if US government shuts down",
+    "country": "Finland",
     "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-07T12:14:09.363000+00:00"
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-08T04:23:41+00:00"
    },
    {
-    "id": "1d4a200e647c",
-    "title": "World: Advancing AI for health: from innovation to impact through global collaboration",
-    "country": "China",
+    "id": "3696e7eeb2a3",
+    "title": "Accessory to crime law is ‘catalyst for injustice’, parliamentary inquiry finds",
+    "country": "United Kingdom",
+    "city": null,
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-08T20:00:47+00:00"
+   },
+   {
+    "id": "3ba1a7992b42",
+    "title": "Protests in Magdeburg as AfD's Siegmund wins Saxony-Anhalt state premiership",
+    "country": "France",
     "city": null,
     "category": "unrest",
     "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-07T11:52:55+00:00"
+    "confidence": "B3",
+    "time": "2026-12-08T19:55:40+00:00"
+   },
+   {
+    "id": "c7f8eeb028f3",
+    "title": "AfD forms Germany's first far-right state govt since World War II",
+    "country": "Germany",
+    "city": "Berlin",
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-08T19:37:33+00:00"
+   },
+   {
+    "id": "0a60f8aadb72",
+    "title": "Convicted murderer escapes Belgian prison dressed as her daughter",
+    "country": "Belgium",
+    "city": null,
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-08T17:41:26+00:00"
+   },
+   {
+    "id": "7d55d1d8f542",
+    "title": "France may force budget through after pension concession to the far right",
+    "country": "France",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-08T16:28:36+00:00"
+   },
+   {
+    "id": "89820d6552e5",
+    "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
+    "country": "Germany",
+    "city": "Berlin",
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-08T16:27:37+00:00"
    }
   ],
   "North America": [
    {
-    "id": "d29e4cb83b0c",
-    "title": "'Sad and angry': Killing of Chinese chef sparks anger in New York and Beijing",
-    "country": "United States",
-    "city": "New York",
+    "id": "892bf34e27d1",
+    "title": "Carney silent on attending Modi’s Toronto rally amid Sikh-Canadian concerns",
+    "country": "Canada",
+    "city": "Toronto",
     "category": "unrest",
     "severity": 2,
-    "confidence": "B2",
-    "time": "2026-12-07T15:55:51+00:00"
+    "confidence": "B3",
+    "time": "2026-12-08T20:33:18+00:00"
+   },
+   {
+    "id": "270444267020",
+    "title": "NYPD sends 100 additional officers to patrol city’s subways after killing of chef",
+    "country": "United States",
+    "city": "New York",
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-08T20:30:12+00:00"
    },
    {
     "id": "dd2dea00b83d",
@@ -589,26 +570,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-07T22:34:39+00:00"
-   },
-   {
-    "id": "75fab1a3a06e",
-    "title": "Thousands protest election rules that ‘favour the ruling party’ in Mexico",
-    "country": "Mexico",
-    "city": "Mexico City",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-07T21:54:10+00:00"
-   },
-   {
-    "id": "533f7da2f115",
-    "title": "World: Crop Monitor for Early Warning | No. 122 – December 2026",
-    "country": "United States",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-07T13:09:52+00:00"
    }
   ],
   "Oceania": [
@@ -631,16 +592,6 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-08T01:28:51.251000+00:00"
-   },
-   {
-    "id": "54af24e78377",
-    "title": "M4.9 earthquake, 180 km NW of Port-Olry, Vanuatu",
-    "country": "Vanuatu",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-07T11:08:53.405000+00:00"
    }
   ]
  }
