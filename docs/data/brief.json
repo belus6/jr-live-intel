@@ -1,31 +1,113 @@
 {
- "generated": "2026-12-08T22:05:53.060076+00:00",
+ "generated": "2026-12-09T06:45:54.172688+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 53,
-  "3": 20,
-  "4": 4,
-  "5": 1
+  "2": 51,
+  "3": 22,
+  "4": 6,
+  "5": 2
  },
  "watch_hits": [
+  "074502489780",
   "1595df641e55",
   "0fc71351ae75",
-  "6fc63db46ec0",
-  "ddeb75a67a7b"
+  "6fc63db46ec0"
  ],
  "regions": {
-  "Sub-Saharan Africa": [
+  "Middle East & N. Africa": [
    {
-    "id": "10f5e2b3dfc4",
-    "title": "Reports of up to 100 killed in southern Somalia",
-    "country": "Somalia",
+    "id": "964b12b70dec",
+    "title": "Yemen - Key Message Update November 2026 - May 2027: Amid territorial shifts and restrictions, Famine (IPC Phase 5) risk persists in Ta’izz City",
+    "country": "Yemen",
     "city": null,
     "category": "conflict",
     "severity": 5,
+    "confidence": "A1",
+    "time": "2026-12-09T03:08:54+00:00"
+   },
+   {
+    "id": "752fa636c099",
+    "title": "Afghanistan Flood 2026 - DREF Operation Update (MDRAF021) (5 Dec 2026)",
+    "country": "Afghanistan",
+    "city": null,
+    "category": "hazard",
+    "severity": 4,
+    "confidence": "A1",
+    "time": "2026-12-09T03:46:18+00:00"
+   },
+   {
+    "id": "bde7f510c284",
+    "title": "Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles",
+    "country": "Saudi Arabia",
+    "city": "Riyadh",
+    "category": "conflict",
+    "severity": 4,
     "confidence": "B3",
-    "time": "2026-12-08T02:14:29+00:00"
+    "time": "2026-12-09T01:16:30+00:00"
+   },
+   {
+    "id": "331c78465b84",
+    "title": "Pakistan attacks Afghan site after terror attack on mine project",
+    "country": "Afghanistan",
+    "city": null,
+    "category": "terrorism",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-08T12:49:00+00:00"
+   },
+   {
+    "id": "de711365ed1d",
+    "title": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
+    "country": "Iran",
+    "city": null,
+    "category": "political",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-09T02:02:52+00:00"
+   },
+   {
+    "id": "372e0a5a698c",
+    "title": "Iran war live: US tightens sanctions; 13 wounded in attack on Riyadh tower",
+    "country": "Saudi Arabia",
+    "city": "Riyadh",
+    "category": "political",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-09T00:00:00+00:00"
+   },
+   {
+    "id": "2086c3fd5cce",
+    "title": "Afghanistan says at least three soldiers killed in Pakistani strike",
+    "country": "Afghanistan",
+    "city": "Kabul",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-08T08:00:47+00:00"
+   },
+   {
+    "id": "1595df641e55",
+    "title": "Hezbollah calls for nationwide strike as President Aoun vows to pursue explosives case",
+    "country": "Lebanon",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B2",
+    "time": "2026-12-08T19:35:20+00:00"
+   }
+  ],
+  "Sub-Saharan Africa": [
+   {
+    "id": "0fa37afde999",
+    "title": "UNICEF Zambia Humanitarian Flash Update No.2 (Cholera Outbreak), 2 December 2026",
+    "country": "Zambia",
+    "city": "Lusaka",
+    "category": "health",
+    "severity": 5,
+    "confidence": "A1",
+    "time": "2026-12-09T02:38:05+00:00"
    },
    {
     "id": "ad19ff5e95d0",
@@ -68,16 +150,6 @@
     "time": "2026-12-08T10:13:25+00:00"
    },
    {
-    "id": "d87c00a716a0",
-    "title": "Mali - Key Message Update: Access constraints, reduced production, and insecurity sustain Crisis and Emergency, November 2026 - May 2027",
-    "country": "Mali",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "A1",
-    "time": "2026-12-08T05:02:28+00:00"
-   },
-   {
     "id": "f50784d31b9b",
     "title": "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese",
     "country": "Ethiopia",
@@ -88,96 +160,24 @@
     "time": "2026-12-08T12:40:52+00:00"
    },
    {
-    "id": "58a52fbd7818",
-    "title": "Green forest fire notification in Benin",
-    "country": "Benin",
+    "id": "75d5a6857b5e",
+    "title": "Congo BVD Preparedness 2026 - DREF Operation Update (MDRCG031)",
+    "country": "DRC",
+    "city": null,
+    "category": "health",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-09T03:39:33+00:00"
+   },
+   {
+    "id": "ae0cd8392ae8",
+    "title": "Tanzania: Mbeya Nzonvwe Flood Response 2026 - DREF Operation (MDRTZ045)",
+    "country": "Tanzania",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-08T20:11:55+00:00"
-   }
-  ],
-  "Middle East & N. Africa": [
-   {
-    "id": "331c78465b84",
-    "title": "Pakistan attacks Afghan site after terror attack on mine project",
-    "country": "Afghanistan",
-    "city": null,
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-08T12:49:00+00:00"
-   },
-   {
-    "id": "2086c3fd5cce",
-    "title": "Afghanistan says at least three soldiers killed in Pakistani strike",
-    "country": "Afghanistan",
-    "city": "Kabul",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-08T08:00:47+00:00"
-   },
-   {
-    "id": "00cafaf3a297",
-    "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
-    "country": "Yemen",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-08T05:00:51+00:00"
-   },
-   {
-    "id": "1595df641e55",
-    "title": "Hezbollah calls for nationwide strike as President Aoun vows to pursue explosives case",
-    "country": "Lebanon",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B2",
-    "time": "2026-12-08T19:35:20+00:00"
-   },
-   {
-    "id": "0fc71351ae75",
-    "title": "Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?",
-    "country": "Lebanon",
-    "city": "Beirut",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-08T16:20:00+00:00"
-   },
-   {
-    "id": "6fc63db46ec0",
-    "title": "Supporters of Hezbollah throw fireworks at police during demonstrations in Beirut",
-    "country": "Lebanon",
-    "city": "Beirut",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "C4",
-    "time": "2026-12-08T11:55:38+00:00"
-   },
-   {
-    "id": "d7e9063f6bfb",
-    "title": "Half of Syrian families surveyed by IRC can't put enough food on the table",
-    "country": "Syria",
-    "city": "Damascus",
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-08T07:03:06+00:00"
-   },
-   {
-    "id": "ddeb75a67a7b",
-    "title": "Lebanese army fires tear gas at Hezbollah supporters",
-    "country": "Lebanon",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-07T22:06:12+00:00"
+    "time": "2026-12-09T03:23:08+00:00"
    }
   ],
   "South Asia": [
@@ -192,14 +192,34 @@
     "time": "2026-12-08T12:00:00+00:00"
    },
    {
-    "id": "add3f66b5bdf",
-    "title": "Pakistani air strike kills three Afghan soldiers in Nimroz, official says",
+    "id": "443434497f74",
+    "title": "Afghanistan launches strikes on Pakistan as conflict intensifies",
     "country": "Pakistan",
-    "city": null,
+    "city": "Islamabad",
     "category": "conflict",
     "severity": 3,
     "confidence": "B3",
-    "time": "2026-12-08T04:43:57+00:00"
+    "time": "2026-12-09T00:33:27+00:00"
+   },
+   {
+    "id": "5d8db76df384",
+    "title": "Sri Lanka National Dengue Control Unit: Current Status of Dengue in Sri Lanka (As of 07.12.2026 midnight)",
+    "country": "Sri Lanka",
+    "city": null,
+    "category": "health",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-09T03:43:40+00:00"
+   },
+   {
+    "id": "80704e272331",
+    "title": "Nepal: Key Message Update - Weather improvement, rebounding tourism, and harvest improve food security, November 2026 - May 2027",
+    "country": "Nepal",
+    "city": "Kathmandu",
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-09T02:53:39+00:00"
    },
    {
     "id": "800df9b464cc",
@@ -234,6 +254,26 @@
     "time": "2026-12-08T07:50:11+00:00"
    },
    {
+    "id": "aa879540fc04",
+    "title": "Argentina: NEA Flooding - DREF Operation Update (MDRAR026)",
+    "country": "Brazil",
+    "city": null,
+    "category": "hazard",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-09T03:34:26+00:00"
+   },
+   {
+    "id": "d65935672cae",
+    "title": "Philippines | Earthquake and Typhoons 2025 - Operation Update #5 (1-Yr) (MDRPH057)",
+    "country": "Colombia",
+    "city": "Medellin",
+    "category": "hazard",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-09T03:20:18+00:00"
+   },
+   {
     "id": "42fc5a9e30e2",
     "title": "Residents of Haitian capital neighbourhood flee as anti-gang forces fight back",
     "country": "Haiti",
@@ -242,6 +282,16 @@
     "severity": 3,
     "confidence": "C4",
     "time": "2026-12-08T13:54:23+00:00"
+   },
+   {
+    "id": "c5b4bc284682",
+    "title": "M4.6 earthquake, 42 km NNW of Güiria, Venezuela",
+    "country": "Venezuela",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-09T04:04:00.801000+00:00"
    },
    {
     "id": "31a1d2f48848",
@@ -262,29 +312,29 @@
     "severity": 2,
     "confidence": "C4",
     "time": "2026-12-08T09:39:45+00:00"
-   },
-   {
-    "id": "4379827c4383",
-    "title": "Honduras: Key Message Update - Labor is increasing seasonally, but below-average harvests continue to limit food access, November 2026 - May 2027",
-    "country": "Honduras",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-08T05:09:48+00:00"
-   },
-   {
-    "id": "0002b3cecac5",
-    "title": "Texas district attorney to launch separate investigation into ICE agent’s shooting of man",
-    "country": "Honduras",
-    "city": null,
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-08T03:01:54+00:00"
    }
   ],
   "Eastern Europe": [
+   {
+    "id": "8cf73899ce0b",
+    "title": "'Christmas gift' for Putin — Republican senator slams Trump's threat to cut Ukraine aid, withdraw US troops",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-09T03:20:35+00:00"
+   },
+   {
+    "id": "17d1329971a4",
+    "title": "New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-08T23:15:44+00:00"
+   },
    {
     "id": "5978c456f557",
     "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
@@ -294,6 +344,16 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-08T20:24:44+00:00"
+   },
+   {
+    "id": "456219a4dac9",
+    "title": "Ukraine war latest: Ukraine says AI-guided interceptor drone downed Russian jet-powered Geran-5 in head-on strike",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-08T18:53:46+00:00"
    },
    {
     "id": "eaf5f20039a2",
@@ -334,36 +394,6 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-08T12:00:00+00:00"
-   },
-   {
-    "id": "fdeecc987332",
-    "title": "'You're not attacking anyone' — Zelensky urges partners to shoot down Russian missiles over Ukraine",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-08T10:55:46+00:00"
-   },
-   {
-    "id": "8f8e8a1ac3aa",
-    "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-08T10:21:37+00:00"
-   },
-   {
-    "id": "17bd1428d749",
-    "title": "Hegseth weighs halting Ukraine aid, intelligence sharing amid US shutdown threat, WSJ reports",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-07T23:49:00+00:00"
    }
   ],
   "East & SE Asia": [
@@ -388,6 +418,16 @@
     "time": "2026-12-08T07:51:31+00:00"
    },
    {
+    "id": "7943c2b4e17c",
+    "title": "National Guard patrols added to NYC subway after Chinese man fatally beaten",
+    "country": "China",
+    "city": null,
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-08T22:38:48+00:00"
+   },
+   {
     "id": "df90985d47bb",
     "title": "M4.6 earthquake, 82 km SE of Gorontalo, Indonesia",
     "country": "Indonesia",
@@ -396,68 +436,102 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-08T20:10:09.559000+00:00"
+   }
+  ],
+  "Oceania": [
+   {
+    "id": "aea78afca87f",
+    "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
+    "country": "Australia",
+    "city": null,
+    "category": "cyber",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-09T06:27:21+00:00"
    },
    {
-    "id": "92ee50289f3c",
-    "title": "Trump demands ‘retribution’ over fatal subway attack",
-    "country": "China",
+    "id": "eadec65f41ca",
+    "title": "Australian man accused of murdering Thai teenager to take stand after chaotic day in court",
+    "country": "Australia",
     "city": null,
     "category": "crime",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-08T06:02:31+00:00"
-   },
+    "time": "2026-12-09T02:14:23+00:00"
+   }
+  ],
+  "North America": [
    {
-    "id": "5d48fb89d5d2",
-    "title": "M5.0 earthquake, 120 km SSW of Kokopo, Papua New Guinea",
-    "country": "Papua New Guinea",
+    "id": "4247b8aa7fb3",
+    "title": "Protests hit Canada over bill to speed major projects",
+    "country": "Canada",
     "city": null,
-    "category": "hazard",
+    "category": "unrest",
     "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-08T05:12:04.543000+00:00"
+    "confidence": "B3",
+    "time": "2026-12-09T04:25:18+00:00"
    },
    {
-    "id": "98e333f88544",
-    "title": "M5.0 earthquake, 18 km NNE of Labuan Lombok, Indonesia",
-    "country": "Indonesia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-08T01:03:45.602000+00:00"
-   },
-   {
-    "id": "b3f89555d5fe",
-    "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
-    "country": "China",
+    "id": "e36a4dbe3b86",
+    "title": "Rights groups slam US strikes on alleged drug boats as ‘mass murder’",
+    "country": "United States",
     "city": null,
     "category": "crime",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-07T23:00:49+00:00"
+    "time": "2026-12-09T01:23:42+00:00"
+   },
+   {
+    "id": "892bf34e27d1",
+    "title": "Carney silent on attending Modi’s Toronto rally amid Sikh-Canadian concerns",
+    "country": "Canada",
+    "city": "Toronto",
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-08T20:33:18+00:00"
+   },
+   {
+    "id": "270444267020",
+    "title": "NYPD sends 100 additional officers to patrol city’s subways after killing of chef",
+    "country": "United States",
+    "city": "New York",
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-08T20:30:12+00:00"
+   },
+   {
+    "id": "dd2dea00b83d",
+    "title": "New York: Protesters demand justice after fatal subway attack on Chinese immigrant",
+    "country": "United States",
+    "city": "New York",
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "C4",
+    "time": "2026-12-08T08:02:25+00:00"
    }
   ],
   "Western Europe": [
    {
-    "id": "7f6970ce29ff",
-    "title": "Disgraced, sanctioned, on the run — Inside the network of ex-Ukrainian officials in Austria pushing ‘peace’",
-    "country": "Austria",
+    "id": "374204352e23",
+    "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+    "country": "United Kingdom",
     "city": null,
-    "category": "political",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-08T06:22:00+00:00"
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-09T00:37:21+00:00"
    },
    {
-    "id": "f4668e401927",
-    "title": "Live: Trump threatens to pull troops, cut Ukraine aid if US government shuts down",
-    "country": "Finland",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-08T04:23:41+00:00"
+    "id": "9b91a5fe3d7a",
+    "title": "Sweden deploys Patriot system to Poland to protect Ukrainian logistics hub",
+    "country": "Sweden",
+    "city": "Stockholm",
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "C4",
+    "time": "2026-12-08T22:16:40+00:00"
    },
    {
     "id": "3696e7eeb2a3",
@@ -518,80 +592,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-08T16:27:37+00:00"
-   }
-  ],
-  "North America": [
-   {
-    "id": "892bf34e27d1",
-    "title": "Carney silent on attending Modi’s Toronto rally amid Sikh-Canadian concerns",
-    "country": "Canada",
-    "city": "Toronto",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-08T20:33:18+00:00"
-   },
-   {
-    "id": "270444267020",
-    "title": "NYPD sends 100 additional officers to patrol city’s subways after killing of chef",
-    "country": "United States",
-    "city": "New York",
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-08T20:30:12+00:00"
-   },
-   {
-    "id": "dd2dea00b83d",
-    "title": "New York: Protesters demand justice after fatal subway attack on Chinese immigrant",
-    "country": "United States",
-    "city": "New York",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "C4",
-    "time": "2026-12-08T08:02:25+00:00"
-   },
-   {
-    "id": "e5f6c4915581",
-    "title": "New York subway teens face murder over Chinese immigrant death",
-    "country": "United States",
-    "city": "New York",
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-08T04:08:12+00:00"
-   },
-   {
-    "id": "1a8d1619ee4e",
-    "title": "ICE agent pretended to be outraged over killing of Alex Pretti to join activist group, audio reveals",
-    "country": "United States",
-    "city": "Minneapolis",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-07T22:34:39+00:00"
-   }
-  ],
-  "Oceania": [
-   {
-    "id": "3284fcacb560",
-    "title": "M4.9 earthquake, 174 km NNW of Sola, Vanuatu",
-    "country": "Vanuatu",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-08T04:18:11.701000+00:00"
-   },
-   {
-    "id": "b96d8c594f4b",
-    "title": "M5.0 earthquake, 180 km SE of Hihifo, Tonga",
-    "country": "Tonga",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-08T01:28:51.251000+00:00"
    }
   ]
  }
