@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-12T10:32:54.222227+00:00",
+ "generated": "2026-12-13T02:21:28.553457+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 32,
-  "3": 25,
-  "4": 0,
-  "5": 2
+  "2": 29,
+  "3": 16,
+  "4": 3,
+  "5": 0
  },
  "watch_hits": [
   "64087e6a7198"
@@ -15,14 +15,64 @@
  "regions": {
   "Eastern Europe": [
    {
-    "id": "2830173978e2",
-    "title": "Deadly Russian strikes across Ukraine as car blast rocks Kyiv",
+    "id": "39babc1b4c2d",
+    "title": "Several killed in Serbia explosions",
+    "country": "Serbia",
+    "city": "Belgrade",
+    "category": "political",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-12T15:28:31+00:00"
+   },
+   {
+    "id": "eed56e53a2a8",
+    "title": "Deadly blast hits Serbian factory, injuring hundreds of people",
+    "country": "Serbia",
+    "city": "Belgrade",
+    "category": "political",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-12T14:28:02+00:00"
+   },
+   {
+    "id": "8aeacefda40e",
+    "title": "Russian forces increased Kherson attacks by up to 30% after Oleshky humanitarian ceasefire, Zelensky says",
+    "country": "Russia",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-12T22:45:17+00:00"
+   },
+   {
+    "id": "476b3eb53019",
+    "title": "As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril",
     "country": "Ukraine",
     "city": "Kyiv",
-    "category": "terrorism",
-    "severity": 5,
-    "confidence": "B2",
-    "time": "2026-12-11T15:25:36+00:00"
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-12T22:35:46+00:00"
+   },
+   {
+    "id": "1d68e70caac7",
+    "title": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
+    "country": "Russia",
+    "city": "Moscow",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-12T20:15:54+00:00"
+   },
+   {
+    "id": "73e81b3ca2a2",
+    "title": "Belgian Prime Minister resigns, adding to risk of EU budget paralysis, Ukraine support in 2027",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "political",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-12T15:35:33+00:00"
    },
    {
     "id": "216f30e68c61",
@@ -43,118 +93,192 @@
     "severity": 3,
     "confidence": "C4",
     "time": "2026-12-12T07:30:17+00:00"
-   },
-   {
-    "id": "476faeb04e5f",
-    "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-12T06:02:14+00:00"
-   },
-   {
-    "id": "d8e86bdf61b5",
-    "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
-    "country": "Russia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-12T04:05:40+00:00"
-   },
-   {
-    "id": "7a7c2a5ae64f",
-    "title": "Russian chemical, power plants under fire in mass Ukrainian drone attack across country, locals say",
-    "country": "Russia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-12T00:51:28+00:00"
-   },
-   {
-    "id": "1171fafbd797",
-    "title": "Zelensky says proposed holiday ceasefires an opportunity to 'negotiate a lasting peace'",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-11T21:50:24+00:00"
-   },
-   {
-    "id": "c85b543a9269",
-    "title": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-11T19:57:08+00:00"
    }
   ],
-  "Latin America & Caribbean": [
+  "Sub-Saharan Africa": [
    {
-    "id": "0cff257866e9",
-    "title": "Haiti: Latin America & The Caribbean Weekly Situation Update as of 11 December 2026",
-    "country": "Dominican Republic",
-    "city": "Santo Domingo",
+    "id": "e9bbd30372a9",
+    "title": "Burkina Faso's national day marked with parade showcasing military",
+    "country": "Burkina Faso",
+    "city": "Ouagadougou",
+    "category": "political",
+    "severity": 4,
+    "confidence": "C4",
+    "time": "2026-12-12T09:46:40+00:00"
+   },
+   {
+    "id": "42df36a95b3b",
+    "title": "Exclusive: The lawyer who fled Madagascar while fighting for her father",
+    "country": "Madagascar",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-12T09:18:58+00:00"
+   },
+   {
+    "id": "19e5983c0d67",
+    "title": "M5.2 earthquake, 129 km ENE of Mocímboa, Mozambique",
+    "country": "Mozambique",
+    "city": null,
     "category": "hazard",
-    "severity": 5,
+    "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-11T18:40:14+00:00"
+    "time": "2026-12-12T11:17:20.823000+00:00"
    },
    {
-    "id": "420d83dd6d1d",
-    "title": "Who is David Lisnard, the hardliner emerging as a challenger to Marine Le Pen?",
-    "country": "Argentina",
+    "id": "ab3785ba51de",
+    "title": "Green forest fire notification in Benin, Burkina Faso",
+    "country": "Benin",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-12T08:33:42+00:00"
+   }
+  ],
+  "Middle East & N. Africa": [
+   {
+    "id": "b60c5f6f3b13",
+    "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+    "country": "Palestine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B1",
+    "time": "2026-12-12T12:44:39+00:00"
+   },
+   {
+    "id": "acdfba6939c9",
+    "title": "In Gaza, Morocco balances ties with Israel and aid for Palestinians",
+    "country": "Palestine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-12T20:46:00+00:00"
+   },
+   {
+    "id": "e61a117c0d35",
+    "title": "United Nations Security Council votes unanimously to extend sanctions on Sudan",
+    "country": "Sudan",
+    "city": null,
+    "category": "political",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-12T15:17:21+00:00"
+   },
+   {
+    "id": "700cda396ac1",
+    "title": "Israelis hold rival rallies for and against Eisenkot’s new government",
+    "country": "Israel",
     "city": null,
     "category": "unrest",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-12T05:00:25+00:00"
+    "time": "2026-12-13T00:28:53+00:00"
    },
    {
-    "id": "43ea2120ba65",
-    "title": "Haiti: Latinoamérica y El Caribe Resumen de Situación Semanal al 11 de diciembre 2026",
-    "country": "Dominican Republic",
-    "city": "Santo Domingo",
-    "category": "health",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-11T18:44:23+00:00"
-   },
-   {
-    "id": "aa8ad06d3d4e",
-    "title": "Fight against Haitian gangs causes hundreds to flee their homes",
-    "country": "Haiti",
-    "city": "Port-au-Prince",
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-11T15:36:19+00:00"
-   },
-   {
-    "id": "371014ccef47",
-    "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
-    "country": "Venezuela",
+    "id": "dc920d8debe6",
+    "title": "Ben-Gvir sprayed with sewage water during anti-Eisenkot protest",
+    "country": "Israel",
     "city": null,
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-11T12:00:06+00:00"
-   },
-   {
-    "id": "2d8965aa2201",
-    "title": "World: Bonn Technical Forum concludes with call to turn policy coherence into measurable resilience outcomes",
-    "country": "Chile",
-    "city": "Santiago",
     "category": "unrest",
     "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-12T23:06:57+00:00"
+   },
+   {
+    "id": "64087e6a7198",
+    "title": "Hezbollah supporters close Beirut roads overnight before planned march",
+    "country": "Lebanon",
+    "city": "Beirut",
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-12T07:21:53+00:00"
+   }
+  ],
+  "Western Europe": [
+   {
+    "id": "edc74d627cc1",
+    "title": "Belgian prime minister resigns after failure to agree cost-cutting budget",
+    "country": "Belgium",
+    "city": "Brussels",
+    "category": "political",
+    "severity": 3,
+    "confidence": "B2",
+    "time": "2026-12-12T18:38:29+00:00"
+   },
+   {
+    "id": "a569ca571d12",
+    "title": "Italian police fire water cannon as clashes erupt at Rome protest",
+    "country": "Italy",
+    "city": "Rome",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-12T20:55:33+00:00"
+   },
+   {
+    "id": "f616429227ee",
+    "title": "Belgium government collapses, PM resigns after budget talks fail",
+    "country": "Belgium",
+    "city": null,
+    "category": "political",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-12T15:04:37+00:00"
+   },
+   {
+    "id": "f591fa2d553f",
+    "title": "Back-to-back Australia-wide heatwaves prompt warnings of ‘dangerous and life-threatening’ conditions",
+    "country": "United Kingdom",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-13T01:13:28+00:00"
+   },
+   {
+    "id": "0735dd5c57c3",
+    "title": "Tommy Robinson holds Christmas rally ahead of sentencing",
+    "country": "United Kingdom",
+    "city": "London",
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-13T00:58:50+00:00"
+   },
+   {
+    "id": "0bbf3a802260",
+    "title": "Tens of thousands rally against far-right AfD across Germany",
+    "country": "Germany",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-12T22:55:58+00:00"
+   },
+   {
+    "id": "d715244e8b56",
+    "title": "South Sudan: From Antalya to Addis Ababa, Advancing Climate Priorities and the Politics of Who Pays",
+    "country": "Switzerland",
+    "city": "Geneva",
+    "category": "hazard",
+    "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-11T11:33:05+00:00"
+    "time": "2026-12-12T22:18:42+00:00"
+   },
+   {
+    "id": "468e2ecf2fc5",
+    "title": "Paris protesters demand French news channel CNews be taken off air",
+    "country": "France",
+    "city": "Paris",
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-12T19:40:31+00:00"
    }
   ],
   "North America": [
@@ -167,16 +291,6 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-12T09:21:34+00:00"
-   },
-   {
-    "id": "0aeedaf809a6",
-    "title": "Zelensky, Trump hold phone call following holiday ceasefire announcement",
-    "country": "United States",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-11T19:51:53+00:00"
    },
    {
     "id": "20222f3cffd1",
@@ -207,184 +321,82 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-12T06:39:01+00:00"
-   },
-   {
-    "id": "61621e2b6ea7",
-    "title": "Florida’s record-setting dengue outbreak may be winding down after over 700 cases",
-    "country": "United States",
-    "city": null,
-    "category": "health",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-11T18:42:17+00:00"
    }
   ],
-  "Sub-Saharan Africa": [
+  "Latin America & Caribbean": [
    {
-    "id": "42df36a95b3b",
-    "title": "Exclusive: The lawyer who fled Madagascar while fighting for her father",
-    "country": "Madagascar",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-12T09:18:58+00:00"
-   },
-   {
-    "id": "e32b116e5f02",
-    "title": "HRW urges probe into alleged war crimes in Tigray",
-    "country": "Malawi",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-11T21:21:54+00:00"
-   },
-   {
-    "id": "fd7e7afb50b2",
-    "title": "Human Rights Watch urges probe into alleged war crimes in Ethiopia’s Tigray",
-    "country": "Ethiopia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-11T17:20:13+00:00"
-   },
-   {
-    "id": "b43c72d6dec1",
-    "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
-    "country": "DRC",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-11T12:00:00+00:00"
-   },
-   {
-    "id": "d58e57408222",
-    "title": "Protection Alert: Life on the Line: Escalating Protection Risks Amid Renewed Violence and Displacement in South Kivu, Democratic Republic of the Congo - 11 December 2026",
-    "country": "DRC",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "A1",
-    "time": "2026-12-11T11:33:16+00:00"
-   },
-   {
-    "id": "ab3785ba51de",
-    "title": "Green forest fire notification in Benin, Burkina Faso",
-    "country": "Benin",
+    "id": "f2ed3402e654",
+    "title": "M4.5 earthquake, 36 km WNW of Ollagüe, Chile",
+    "country": "Chile",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-12T08:33:42+00:00"
+    "time": "2026-12-13T00:32:25.551000+00:00"
    },
    {
-    "id": "eb963c928f9b",
-    "title": "Green forest fire notification in South Africa",
-    "country": "South Africa",
+    "id": "420d83dd6d1d",
+    "title": "Who is David Lisnard, the hardliner emerging as a challenger to Marine Le Pen?",
+    "country": "Argentina",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-12T05:00:25+00:00"
+   }
+  ],
+  "Oceania": [
+   {
+    "id": "35058b77b042",
+    "title": "M5.3 earthquake, south of the Fiji Islands",
+    "country": "Fiji",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-11T16:08:26+00:00"
+    "time": "2026-12-12T21:52:03+00:00"
    },
    {
-    "id": "4189edea28c3",
-    "title": "Green forest fire notification in Togo",
-    "country": "Togo",
+    "id": "027d7c8a1fd3",
+    "title": "M4.9 earthquake, 196 km NNW of Houma, Tonga",
+    "country": "Tonga",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-11T16:05:06+00:00"
-   }
-  ],
-  "Middle East & N. Africa": [
+    "time": "2026-12-12T15:35:22.180000+00:00"
+   },
    {
-    "id": "91d5cbf28719",
-    "title": "Israel’s ambassador to the US to resign amid change of gov’t: Reports",
-    "country": "Israel",
+    "id": "7f8374e78acc",
+    "title": "Heatwave warnings issued across every part of Australia as hot weather intensifies",
+    "country": "Australia",
     "city": null,
-    "category": "political",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-11T18:23:22+00:00"
-   },
-   {
-    "id": "f5b316e38fb4",
-    "title": "Ukraine: UNHCR: Millions face freezing winter in damaged homes and makeshift shelters as funding shortages deepen",
-    "country": "Syria",
-    "city": "Damascus",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "A1",
-    "time": "2026-12-11T11:03:04+00:00"
-   },
-   {
-    "id": "64087e6a7198",
-    "title": "Hezbollah supporters close Beirut roads overnight before planned march",
-    "country": "Lebanon",
-    "city": "Beirut",
-    "category": "unrest",
+    "category": "hazard",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-12T07:21:53+00:00"
-   },
-   {
-    "id": "96c7ff5e6623",
-    "title": "Iraq closes Kurdistan border crossings with Iran",
-    "country": "Iraq",
-    "city": "Baghdad",
-    "category": "transport",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-11T17:25:59+00:00"
-   },
-   {
-    "id": "b67dd488a2c9",
-    "title": "Bye-bye, Bibi? In Israel, a Netanyahu comeback looks harder than ever",
-    "country": "Israel",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-11T15:37:07+00:00"
-   }
-  ],
-  "Western Europe": [
-   {
-    "id": "8035a5d6f1a8",
-    "title": "'Life and death moment': International Criminal Court faces growing threats",
-    "country": "France",
-    "city": null,
-    "category": "political",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-11T17:02:11+00:00"
-   },
-   {
-    "id": "2d7d2313f731",
-    "title": "Nationalist gains in Germany and Spain embolden France's Le Pen and RN",
-    "country": "Germany",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-12T08:17:00+00:00"
+    "time": "2026-12-12T05:41:26+00:00"
    }
   ],
   "East & SE Asia": [
    {
-    "id": "02de0835201f",
-    "title": "Same-sex marriage in France becomes legal in Japan for first time",
-    "country": "Japan",
-    "city": "Osaka",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-11T15:18:17+00:00"
+    "id": "797daad35584",
+    "title": "M4.9 earthquake, 41 km WSW of Panguna, Papua New Guinea",
+    "country": "Papua New Guinea",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-12T20:37:54.448000+00:00"
+   },
+   {
+    "id": "0d9776be24ba",
+    "title": "M4.5 earthquake, 268 km NW of Abepura, Indonesia",
+    "country": "Indonesia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-12T19:38:47.454000+00:00"
    },
    {
     "id": "a824377bd447",
@@ -397,6 +409,16 @@
     "time": "2026-12-12T09:27:47.617000+00:00"
    },
    {
+    "id": "a5b1ee7dd0cb",
+    "title": "M4.6 earthquake, 179 km NW of Tobelo, Indonesia",
+    "country": "Indonesia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-12T08:17:36.287000+00:00"
+   },
+   {
     "id": "11329c2c455f",
     "title": "M4.6 earthquake, 247 km SSW of Cilacap, Indonesia",
     "country": "Indonesia",
@@ -405,120 +427,6 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-12T03:25:35.187000+00:00"
-   },
-   {
-    "id": "221584a4c0c9",
-    "title": "M5.0 earthquake, 178 km NW of Tobelo, Indonesia",
-    "country": "Indonesia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-12T01:20:31.651000+00:00"
-   },
-   {
-    "id": "997f57efcaeb",
-    "title": "M4.9 earthquake, 120 km SSE of Sarangani, Philippines",
-    "country": "Philippines",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-11T16:24:55.582000+00:00"
-   },
-   {
-    "id": "61f830d755a0",
-    "title": "M5.0 earthquake, 104 km E of Tomioka, Japan",
-    "country": "Japan",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-11T15:53:29.259000+00:00"
-   },
-   {
-    "id": "15981d0a8911",
-    "title": "M5.0 earthquake, 77 km ENE of Mutsu, Japan",
-    "country": "Japan",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-11T12:58:22.665000+00:00"
-   }
-  ],
-  "Oceania": [
-   {
-    "id": "7f8374e78acc",
-    "title": "Heatwave warnings issued across every part of Australia as hot weather intensifies",
-    "country": "Australia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-12T05:41:26+00:00"
-   },
-   {
-    "id": "25758fc9b255",
-    "title": "Green notification for tropical cyclone YANI-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 478 .",
-    "country": "Cook Islands",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-11T20:21:00+00:00"
-   },
-   {
-    "id": "78f938c7718b",
-    "title": "M4.7 earthquake, 145 km S of Isangel, Vanuatu",
-    "country": "Vanuatu",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-11T19:02:14.164000+00:00"
-   },
-   {
-    "id": "ec63ebe9a678",
-    "title": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
-    "country": "Australia",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-11T13:08:44+00:00"
-   }
-  ],
-  "South Asia": [
-   {
-    "id": "6f256e37ac89",
-    "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-    "country": "Sri Lanka",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-11T17:03:26+00:00"
-   },
-   {
-    "id": "4fa70c05c66e",
-    "title": "Cyclone Kaani makes rare landfall in Maldives, no major damage reported",
-    "country": "Maldives",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "C4",
-    "time": "2026-12-11T13:52:24+00:00"
-   },
-   {
-    "id": "1d33196b14a2",
-    "title": "Green forest fire notification in India",
-    "country": "India",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-11T12:33:27+00:00"
    }
   ]
  }
