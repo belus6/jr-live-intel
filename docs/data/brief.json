@@ -1,121 +1,200 @@
 {
- "generated": "2026-12-14T06:41:04.125941+00:00",
+ "generated": "2026-12-15T02:48:30.259162+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 49,
-  "3": 23,
-  "4": 4,
-  "5": 0
+  "2": 44,
+  "3": 34,
+  "4": 8,
+  "5": 1
  },
- "watch_hits": [
-  "3fba318e32df",
-  "c473e91faafe"
- ],
+ "watch_hits": [],
  "regions": {
-  "East & SE Asia": [
+  "Middle East & N. Africa": [
    {
-    "id": "fa4ac556d466",
-    "title": "Scores dead as powerful earthquake strikes north-western China",
-    "country": "China",
+    "id": "effda2eabd32",
+    "title": "Afghanistan Complex Emergency - DREF Operational Update #2 (MDRAF020)",
+    "country": "Afghanistan",
+    "city": "Kabul",
+    "category": "conflict",
+    "severity": 5,
+    "confidence": "A1",
+    "time": "2026-12-15T01:56:44+00:00"
+   },
+   {
+    "id": "78db9fb9ee54",
+    "title": "The abandoned Egyptian village that has become a safe haven for Sudanese refugees",
+    "country": "Egypt",
+    "city": "Cairo",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-15T00:01:00+00:00"
+   },
+   {
+    "id": "1f6a3319801f",
+    "title": "BP inks $3.6 billion deal to exit North Sea production",
+    "country": "Iran",
     "city": null,
-    "category": "hazard",
+    "category": "political",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-14T22:09:57+00:00"
+   },
+   {
+    "id": "dfff64fc4282",
+    "title": "Yemen coalition launches dozens of attacks on Houthis along Taiz front",
+    "country": "Yemen",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-14T20:17:31+00:00"
+   },
+   {
+    "id": "494d1c99520b",
+    "title": "oPt: Remarks Delivered at the Second 2026 CSO Consultations convened by the Committee on the Exercise of the Inalienable Rights of the Palestinian People",
+    "country": "Israel",
+    "city": "Jerusalem",
+    "category": "political",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-14T18:33:07+00:00"
+   },
+   {
+    "id": "928ff31d52ad",
+    "title": "Mr. Mohamed Yahya, ASG for Humanitarian Affairs, on behalf of Mr. Tom Fletcher, USG for Humanitarian Affairs and Emergency Relief Coordinator – Briefing to the Security Council on the humanitarian situation in Syria, 11 December 2026",
+    "country": "Syria",
+    "city": "Damascus",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-14T15:52:00+00:00"
+   },
+   {
+    "id": "cb7a88e2bbe2",
+    "title": "Sudan army says RSF drone attack targeted Khartoum, injured civilians",
+    "country": "Sudan",
+    "city": "Khartoum",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-14T12:17:39+00:00"
+   },
+   {
+    "id": "81f680200c30",
+    "title": "Iran's Araghchi denounces US pressure in visit to Libya",
+    "country": "Iran",
+    "city": null,
+    "category": "political",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-14T06:17:44+00:00"
+   }
+  ],
+  "Eastern Europe": [
+   {
+    "id": "5e65c9539a30",
+    "title": "Russia confirms three holiday ceasefires in Ukraine",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
     "severity": 4,
+    "confidence": "B1",
+    "time": "2026-12-14T15:12:51+00:00"
+   },
+   {
+    "id": "d07fd395af12",
+    "title": "Remarks by USG DiCarlo to the Security Council on Ukraine [as delivered] (14 December 2026)",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 4,
+    "confidence": "A1",
+    "time": "2026-12-14T16:03:41+00:00"
+   },
+   {
+    "id": "8dd2592c690b",
+    "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
     "confidence": "B3",
-    "time": "2026-12-14T03:08:33+00:00"
+    "time": "2026-12-15T00:57:29+00:00"
    },
    {
-    "id": "ca8c799e5810",
-    "title": "Earthquake in northwest China kills at least 61",
-    "country": "China",
+    "id": "81f516763fbf",
+    "title": "Ukraine appoints new commander of Ground Forces' missile troops and artillery, media reports",
+    "country": "Ukraine",
     "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B2",
-    "time": "2026-12-14T03:02:15+00:00"
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-14T17:24:54+00:00"
    },
    {
-    "id": "a9092d9fd4e1",
-    "title": "Japan's Royal succession debate",
-    "country": "Japan",
+    "id": "069807363602",
+    "title": "Chechen commander fighting for Russia in Ukraine reportedly killed",
+    "country": "Ukraine",
     "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B2",
-    "time": "2026-12-13T13:38:22+00:00"
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-14T16:32:38+00:00"
    },
    {
-    "id": "7270ba9b2b70",
-    "title": "Death tolls rises after earthquake hits northwest China",
-    "country": "China",
+    "id": "2c9f53c52d36",
+    "title": "Did Russia really try to hack the UK’s energy network, and how do we know?",
+    "country": "Russia",
     "city": null,
-    "category": "hazard",
-    "severity": 2,
+    "category": "conflict",
+    "severity": 3,
     "confidence": "B3",
-    "time": "2026-12-14T05:17:33+00:00"
+    "time": "2026-12-14T15:35:35+00:00"
    },
    {
-    "id": "56865d12ad41",
-    "title": "M4.6 earthquake, 21 km ENE of Bagacay, Philippines",
-    "country": "Philippines",
+    "id": "7d7c75180a30",
+    "title": "Ukraine faces delays in US deliveries of NASAMS, not just Patriot interceptors, Zelensky says",
+    "country": "Ukraine",
     "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-13T22:03:37.115000+00:00"
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-14T15:28:02+00:00"
    },
    {
-    "id": "463768493d9a",
-    "title": "M5.4 earthquake, 73 km ENE of Dingxi, China",
-    "country": "China",
+    "id": "d8839acd82df",
+    "title": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
+    "country": "Ukraine",
     "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-13T21:13:20.947000+00:00"
-   },
-   {
-    "id": "d2e2a6cb4133",
-    "title": "M5.1 earthquake, 144 km ESE of Kimbe, Papua New Guinea",
-    "country": "Papua New Guinea",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-13T18:15:12.991000+00:00"
-   },
-   {
-    "id": "a28cf8c18547",
-    "title": "M4.7 earthquake, 19 km WNW of Ōtsuchi, Japan",
-    "country": "Japan",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-13T16:53:55.190000+00:00"
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-14T12:00:00+00:00"
    }
   ],
   "Oceania": [
    {
-    "id": "1c258b5c07ed",
-    "title": "Ten-year-old girl, Holocaust survivors: the Bondi Beach victims",
-    "country": "Australia",
+    "id": "3a8a7349e291",
+    "title": "Tonga | NEOC Situation Report 11: National Drought Response 2026",
+    "country": "Tonga",
     "city": null,
-    "category": "terrorism",
+    "category": "political",
     "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-13T16:05:24+00:00"
+    "confidence": "A1",
+    "time": "2026-12-14T22:26:16+00:00"
    },
    {
-    "id": "7bbe9eaa0170",
-    "title": "A year on from Bondi shooting, a divided Australia looks for hope",
-    "country": "Australia",
-    "city": "Sydney",
-    "category": "crime",
+    "id": "3a7a5e57ec54",
+    "title": "Nauru Airlines accused of serious safety risk as regulator urged to ground fleet",
+    "country": "Nauru",
+    "city": null,
+    "category": "transport",
     "severity": 2,
-    "confidence": "B1",
-    "time": "2026-12-13T19:02:42+00:00"
+    "confidence": "B3",
+    "time": "2026-12-15T02:05:24+00:00"
    },
    {
     "id": "390fc721c0ff",
@@ -146,285 +225,111 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-14T03:41:08+00:00"
-   },
+   }
+  ],
+  "Latin America & Caribbean": [
    {
-    "id": "48cef1f4beb5",
-    "title": "Watch: Bondi surf lifesavers reflect on first anniversary of shooting",
-    "country": "Australia",
+    "id": "096d97ab2eed",
+    "title": "At least 13 killed in armed attack in Colombia, president says",
+    "country": "Colombia",
     "city": null,
     "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-14T01:45:17+00:00"
-   },
-   {
-    "id": "9b5ae8618f45",
-    "title": "M4.8 earthquake, 150 km W of Houma, Tonga",
-    "country": "Tonga",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-13T17:13:02.362000+00:00"
-   },
-   {
-    "id": "932c7e90bda9",
-    "title": "M5.1 earthquake, 15 km SW of Lata, Solomon Islands",
-    "country": "Solomon Islands",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-13T08:39:06.191000+00:00"
-   }
-  ],
-  "Eastern Europe": [
-   {
-    "id": "3a4fe2674c6d",
-    "title": "Serbia: Death toll from factory blast rises to 13",
-    "country": "Serbia",
-    "city": "Belgrade",
-    "category": "political",
     "severity": 4,
     "confidence": "B3",
-    "time": "2026-12-13T13:43:09+00:00"
+    "time": "2026-12-14T18:16:02+00:00"
    },
    {
-    "id": "e2bab9eb1436",
-    "title": "Large fire reported in Russia's Taganrog amid Ukrainian drone attack",
-    "country": "Russia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-14T05:16:22+00:00"
-   },
-   {
-    "id": "807a21d0fea4",
-    "title": "East-West Georgia Flooding/Landslide 2026 - DREF Operational Update (MDRGE021)",
-    "country": "Georgia",
-    "city": null,
-    "category": "hazard",
-    "severity": 3,
-    "confidence": "A1",
-    "time": "2026-12-14T03:55:34+00:00"
-   },
-   {
-    "id": "e730b737b0bc",
-    "title": "Burnham will call out Putin if he joins G20 via video",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-14T01:18:38+00:00"
-   },
-   {
-    "id": "b13396787e97",
-    "title": "Fire erupts at Russian chemical plant in Voronezh Oblast after drone strike, media reports",
-    "country": "Russia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-13T20:48:19+00:00"
-   },
-   {
-    "id": "c29e313c697c",
-    "title": "Burnham hopes to confront Putin over Ukraine at G20 summit",
-    "country": "Russia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-13T20:00:12+00:00"
-   },
-   {
-    "id": "061a2c793a33",
-    "title": "How Operation Whale sank Russia's territorial ambitions in Ukraine's south",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-13T14:33:41+00:00"
-   },
-   {
-    "id": "ecd38b163c1c",
-    "title": "Russia's 'most powerful' missile Sarmat enters active service, Putin claims",
-    "country": "Russia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-13T13:15:47+00:00"
-   }
-  ],
-  "Middle East & N. Africa": [
-   {
-    "id": "f7e58e564b84",
-    "title": "HAYI terror group, active in Europe, believed to be linked to Iran",
-    "country": "Iran",
+    "id": "8b04a3d24ce9",
+    "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
+    "country": "Colombia",
     "city": null,
     "category": "terrorism",
     "severity": 4,
     "confidence": "B3",
-    "time": "2026-12-13T07:24:00+00:00"
+    "time": "2026-12-14T14:34:54+00:00"
    },
    {
-    "id": "81f680200c30",
-    "title": "Iran's Araghchi denounces US pressure in visit to Libya",
-    "country": "Iran",
-    "city": null,
-    "category": "political",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-14T06:17:44+00:00"
-   },
-   {
-    "id": "487ba9cea174",
-    "title": "oPt: When every space has to do everything: How shelter plot arrangements shape daily life in displacement sites - Khan Younis Governorate, Gaza Strip | December 2026",
-    "country": "Palestine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
+    "id": "250b9d95aff5",
+    "title": "World: Childhood in the Shadow of Violence: The struggle to grow up safely in Latin America and the Caribbean",
+    "country": "Panama",
+    "city": "Panama City",
+    "category": "crime",
+    "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-14T05:58:27+00:00"
+    "time": "2026-12-15T00:32:45+00:00"
    },
    {
-    "id": "9134fbb6abcf",
-    "title": "Iran claims drone attack on Kuwaiti airbase",
-    "country": "Iran",
+    "id": "11f1c8e4351e",
+    "title": "World: La infancia a la sombra de la violencia: El desafío de crecer seguros en América Latina y el Caribe",
+    "country": "Brazil",
     "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-14T05:35:32+00:00"
-   },
-   {
-    "id": "69f4db4e2581",
-    "title": "UK-made munition apparently used in deadly Saudi airstrike on Yemen",
-    "country": "Yemen",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-14T05:00:25+00:00"
-   },
-   {
-    "id": "bdbf81f676ce",
-    "title": "oPt: For Palestinians in Israeli Custody - We Are a Lifeline [EN/AR/HE]",
-    "country": "Israel",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
+    "category": "unrest",
+    "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-14T04:43:03+00:00"
+    "time": "2026-12-14T18:03:06+00:00"
    },
    {
-    "id": "f4a170861d58",
-    "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
-    "country": "Iran",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-14T00:00:00+00:00"
-   },
-   {
-    "id": "0ef9daa8e09a",
-    "title": "Israeli forces kill Palestinian girl as deadly attacks continue in Gaza",
-    "country": "Palestine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-13T16:07:42+00:00"
-   }
-  ],
-  "Western Europe": [
-   {
-    "id": "0fc60fa3f91d",
-    "title": "Rome’s ‘cinema kids’ battle to save historic venue from developers",
-    "country": "Italy",
-    "city": "Rome",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-14T06:00:26+00:00"
-   },
-   {
-    "id": "7335f3ed6a7e",
-    "title": "Lisnard slams France's high taxes and blasts \"bureaucratic madness\"",
-    "country": "France",
-    "city": "Lyon",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-13T17:08:39+00:00"
-   },
-   {
-    "id": "13a472a00c3c",
-    "title": "David Lisnard slams political violence and calls for \"spirit of independence\"",
-    "country": "France",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-13T17:07:49+00:00"
-   },
-   {
-    "id": "ed61820fcd07",
-    "title": "French right-wing mayor Lisnard launches presidential campaign",
-    "country": "France",
-    "city": "Lyon",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-13T15:53:50+00:00"
-   },
-   {
-    "id": "2030dbc0601f",
-    "title": "🔴 Watch live: French presidential hopeful Lisnard kicks off first major campaign rally",
-    "country": "France",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-13T14:46:39+00:00"
-   },
-   {
-    "id": "32e702a9f9de",
-    "title": "M4.7 earthquake, 43 km NNW of Malfa, Italy",
-    "country": "Italy",
+    "id": "8c32cb5633de",
+    "title": "M4.6 earthquake, 45 km W of San Agustín de Valle Fértil, Argentina",
+    "country": "Argentina",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-13T13:27:12.235000+00:00"
+    "time": "2026-12-14T08:49:49.409000+00:00"
    },
    {
-    "id": "24eb82090e9c",
-    "title": "Public inquiry orders new analysis of graphic images of Afghans killed in SAS raids",
-    "country": "United Kingdom",
+    "id": "3635215d9870",
+    "title": "Guatemala: Measles outbreak - DREF Final Report (MDRGT027)",
+    "country": "El Salvador",
     "city": null,
-    "category": "crime",
+    "category": "health",
     "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-13T12:47:24+00:00"
-   },
-   {
-    "id": "76a832c5e4a4",
-    "title": "French right-wing presidential hopeful Lisnard calls for 'spirit of independence'",
-    "country": "France",
-    "city": "Lyon",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-13T07:26:01+00:00"
+    "confidence": "A1",
+    "time": "2026-12-14T04:00:33+00:00"
    }
   ],
   "Sub-Saharan Africa": [
+   {
+    "id": "32aaf6cfd60d",
+    "title": "Chad",
+    "country": "Chad",
+    "city": null,
+    "category": "advisory",
+    "severity": 4,
+    "confidence": "A1",
+    "time": "2026-12-14T16:38:42+00:00"
+   },
+   {
+    "id": "ef9aaec9ed13",
+    "title": "EU sanctions top Rwandan mining CEO over DRC mineral trafficking",
+    "country": "DRC",
+    "city": null,
+    "category": "political",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-14T21:19:27+00:00"
+   },
+   {
+    "id": "5287bc702b76",
+    "title": "New documentary highlights The Gambia's battle over FGM",
+    "country": "Gambia",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-14T15:42:38+00:00"
+   },
+   {
+    "id": "b6a29bed060e",
+    "title": "West African leaders agree to normalize ties with army-led Sahel states",
+    "country": "Burkina Faso",
+    "city": null,
+    "category": "political",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-14T07:52:39+00:00"
+   },
    {
     "id": "4c797703002d",
     "title": "Gabon Floods - Imminent DREF Operation (MDRGA016)",
@@ -446,178 +351,232 @@
     "time": "2026-12-14T03:44:57+00:00"
    },
    {
-    "id": "6334deb800e2",
-    "title": "Record El Niño puts children in Burundi at greater risk as UNICEF urges action before the rains peak",
-    "country": "Burundi",
-    "city": "Bujumbura",
-    "category": "health",
+    "id": "215a4c45125a",
+    "title": "Uganda Flood 2026 - DREF Operation (MDRUG060)",
+    "country": "Uganda",
+    "city": null,
+    "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-14T06:29:22+00:00"
+    "time": "2026-12-15T02:05:35+00:00"
    },
    {
-    "id": "95b7b3191f1a",
-    "title": "Violent political gangs in Kenya use TikTok to advertise their services",
-    "country": "Kenya",
+    "id": "5b511b31cb09",
+    "title": "Green forest fire notification in Chad, Central African Republic",
+    "country": "Chad",
     "city": null,
-    "category": "crime",
+    "category": "hazard",
     "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-15T00:46:58+00:00"
+   }
+  ],
+  "East & SE Asia": [
+   {
+    "id": "698650f41840",
+    "title": "Scores killed as earthquake strikes mountainous Chinese region",
+    "country": "China",
+    "city": null,
+    "category": "hazard",
+    "severity": 4,
     "confidence": "B3",
-    "time": "2026-12-14T06:00:27+00:00"
+    "time": "2026-12-14T09:19:52+00:00"
    },
    {
-    "id": "4a7f90189c0c",
-    "title": "Kenya Polio Outbreak 2026 - DREF Operational Update (MDRKE073)",
-    "country": "Kenya",
+    "id": "fa4ac556d466",
+    "title": "Scores dead as powerful earthquake strikes north-western China",
+    "country": "China",
     "city": null,
-    "category": "health",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-14T03:51:25+00:00"
+    "category": "hazard",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-14T03:08:33+00:00"
    },
    {
-    "id": "ba45ac9e46ba",
-    "title": "Green forest fire notification in Cameroon, Chad",
-    "country": "Cameroon",
+    "id": "1ad741679310",
+    "title": "North Korea to revise nuclear posture over threats from South Korea and Japan",
+    "country": "North Korea",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-15T00:30:51+00:00"
+   },
+   {
+    "id": "137fcf74fb80",
+    "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
+    "country": "China",
+    "city": "Beijing",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-14T22:54:36+00:00"
+   },
+   {
+    "id": "8ab0382794c4",
+    "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
+    "country": "China",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B2",
+    "time": "2026-12-14T06:46:24+00:00"
+   },
+   {
+    "id": "ca8c799e5810",
+    "title": "Earthquake in northwest China kills at least 61",
+    "country": "China",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B2",
+    "time": "2026-12-14T03:02:15+00:00"
+   },
+   {
+    "id": "ad78075ce3e5",
+    "title": "M4.7 earthquake, 14 km W of Sarangani, Philippines",
+    "country": "Philippines",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-14T00:04:23+00:00"
+    "time": "2026-12-15T02:25:40.376000+00:00"
    },
    {
-    "id": "e9d6d604e289",
-    "title": "Green forest fire notification in Ghana, Burkina Faso",
-    "country": "Ghana",
+    "id": "11ce6eb11358",
+    "title": "M4.7 earthquake, 161 km ESE of Taira, Japan",
+    "country": "Japan",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-13T16:05:47+00:00"
+    "time": "2026-12-15T02:19:59.892000+00:00"
+   }
+  ],
+  "Western Europe": [
+   {
+    "id": "4175720a097d",
+    "title": "UK has new plans to defend itself and Nato from Russian attack, defence chief says",
+    "country": "United Kingdom",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-14T19:46:47+00:00"
    },
    {
-    "id": "72fec6f00ef2",
-    "title": "Presidential candidate for Angola's MPLA rallies supporters ahead of 2027 election",
-    "country": "Angola",
-    "city": "Luanda",
+    "id": "4eed5a615a42",
+    "title": "France's CNews hit with record €650,000 fines over broadcasting violations",
+    "country": "France",
+    "city": null,
+    "category": "political",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-14T16:39:27+00:00"
+   },
+   {
+    "id": "d3d5971004ea",
+    "title": "Trump expects 'respectful' treatment of Putin during G20 call-in",
+    "country": "United Kingdom",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-14T09:42:06+00:00"
+   },
+   {
+    "id": "0fc60fa3f91d",
+    "title": "Rome’s ‘cinema kids’ battle to save historic venue from developers",
+    "country": "Italy",
+    "city": "Rome",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-14T06:00:26+00:00"
+   },
+   {
+    "id": "fea4edf53e7c",
+    "title": "David who? 'French Milei' Lisnard surges in presidential race",
+    "country": "France",
+    "city": null,
     "category": "unrest",
     "severity": 2,
-    "confidence": "C4",
-    "time": "2026-12-13T12:26:35+00:00"
+    "confidence": "B3",
+    "time": "2026-12-14T19:55:41+00:00"
+   },
+   {
+    "id": "5f8f3fae17f0",
+    "title": "Rising French right-wing hopeful rallies 15,000 supporters at Lyon rally",
+    "country": "France",
+    "city": "Lyon",
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-14T15:05:35+00:00"
    }
   ],
   "North America": [
    {
-    "id": "77bb844d5ffe",
-    "title": "Trump urges ‘respect’ for Putin as UK vows to confront Russian leader at G20",
+    "id": "d33b4422ca8f",
+    "title": "Trump says ‘it takes two to tango’ as he defends Putin at G20 over Ukraine war",
     "country": "United States",
     "city": "Miami",
     "category": "conflict",
     "severity": 3,
     "confidence": "B3",
-    "time": "2026-12-14T00:20:38+00:00"
+    "time": "2026-12-14T16:21:06+00:00"
    },
    {
-    "id": "d0227d9fa8dc",
-    "title": "M5.2 earthquake, 5 km ESE of Santa Catarina Roatina, Mexico",
-    "country": "Mexico",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-13T22:09:50.202000+00:00"
-   },
-   {
-    "id": "72cef212a8cb",
-    "title": "Woman killed by off-duty US border patrol officer was a paraeducator and mother",
+    "id": "4766b2f49a2d",
+    "title": "US: 20,000 teddy bears symbolise Ukrainian children taken by Russia",
     "country": "United States",
-    "city": "San Francisco",
+    "city": "Miami",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-14T12:01:08+00:00"
+   },
+   {
+    "id": "4f093951cfb5",
+    "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
+    "country": "United States",
+    "city": "New York",
     "category": "crime",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-13T19:17:55+00:00"
+    "time": "2026-12-14T22:25:15+00:00"
    },
    {
-    "id": "678589c985b6",
-    "title": "US: Killing of Chinese chef sparks nationwide protests",
+    "id": "81d5081d4890",
+    "title": "US: Oxfam activists mock world leaders ahead of Miami G20 summit",
     "country": "United States",
-    "city": "New York",
+    "city": "Miami",
     "category": "unrest",
     "severity": 2,
     "confidence": "C4",
-    "time": "2026-12-13T13:49:43+00:00"
-   },
-   {
-    "id": "0ec1e523e024",
-    "title": "The rise and fall of Uncle Nearest: inside the alleged fraud of the billion-dollar whiskey brand",
-    "country": "United States",
-    "city": "Minneapolis",
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-13T12:00:05+00:00"
-   },
-   {
-    "id": "297192fa2066",
-    "title": "M4.5 earthquake, 110 km SW of Brisas Barra de Suchiate, Mexico",
-    "country": "Mexico",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-13T10:34:46.535000+00:00"
+    "time": "2026-12-14T09:21:30+00:00"
    }
   ],
-  "Latin America & Caribbean": [
+  "South Asia": [
    {
-    "id": "3635215d9870",
-    "title": "Guatemala: Measles outbreak - DREF Final Report (MDRGT027)",
-    "country": "El Salvador",
-    "city": null,
-    "category": "health",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-14T04:00:33+00:00"
-   },
-   {
-    "id": "b81a60a934db",
-    "title": "Green forest fire notification in Brazil",
-    "country": "Brazil",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-14T01:03:07+00:00"
-   },
-   {
-    "id": "700ba65e98af",
-    "title": "A return to Haiti's Hotel Oloffson",
-    "country": "Haiti",
-    "city": null,
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-13T22:01:53+00:00"
-   },
-   {
-    "id": "29c0e4f7bbaf",
-    "title": "M4.6 earthquake, 24 km WSW of Ovalle, Chile",
-    "country": "Chile",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-13T12:41:11.745000+00:00"
-   },
-   {
-    "id": "f8773c859b9a",
-    "title": "The week in pictures: Hezbollah supporters protest, new Israeli PM, blast rips Serbian factory",
-    "country": "Ecuador",
+    "id": "6c489b891c41",
+    "title": "How India became the world's 'protest capital'",
+    "country": "India",
     "city": null,
     "category": "unrest",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-13T11:15:34+00:00"
+    "time": "2026-12-15T00:31:52+00:00"
+   },
+   {
+    "id": "15eddac63ef3",
+    "title": "Bangladesh",
+    "country": "Bangladesh",
+    "city": null,
+    "category": "advisory",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-14T15:42:13+00:00"
    }
   ]
  }
