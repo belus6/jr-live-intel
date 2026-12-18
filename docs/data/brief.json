@@ -1,17 +1,27 @@
 {
- "generated": "2026-12-17T22:57:40.432094+00:00",
+ "generated": "2026-12-18T02:02:04.938565+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 34,
-  "3": 30,
+  "2": 29,
+  "3": 29,
   "4": 4,
   "5": 0
  },
  "watch_hits": [],
  "regions": {
   "Western Europe": [
+   {
+    "id": "73d76e41c6b1",
+    "title": "‘No reasonable basis’ to suggest intelligence failings led to Bondi beach terror attack, royal commission finds",
+    "country": "United Kingdom",
+    "city": null,
+    "category": "terrorism",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-18T01:50:02+00:00"
+   },
    {
     "id": "e3674c5d800c",
     "title": "UK mosques warned to stay vigilant after emailed bomb threats",
@@ -81,16 +91,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-17T05:00:06+00:00"
-   },
-   {
-    "id": "ed41d227cd19",
-    "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
-    "country": "Germany",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-17T05:00:05+00:00"
    }
   ],
   "Sub-Saharan Africa": [
@@ -257,58 +257,6 @@
     "time": "2026-12-17T11:28:01+00:00"
    }
   ],
-  "Oceania": [
-   {
-    "id": "85becc77f321",
-    "title": "Tonga | NEOC Situation Report 12: National Drought Response 2026",
-    "country": "Tonga",
-    "city": null,
-    "category": "political",
-    "severity": 4,
-    "confidence": "A1",
-    "time": "2026-12-16T23:55:29+00:00"
-   },
-   {
-    "id": "a584f4bd8dc5",
-    "title": "One Nation candidate donated $400,000 to his own Victorian election campaign but failed to win a seat",
-    "country": "Australia",
-    "city": null,
-    "category": "political",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-17T14:00:40+00:00"
-   },
-   {
-    "id": "7c717b30f56d",
-    "title": "Former marine extradited to US over China pilot training allegations",
-    "country": "Australia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-17T04:47:38+00:00"
-   },
-   {
-    "id": "64ca0e58cd59",
-    "title": "Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages – as it happened",
-    "country": "Australia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-17T05:51:47+00:00"
-   },
-   {
-    "id": "b4ab7cfabdd7",
-    "title": "Australia cyber-attack live updates: Labor tells Australians to ‘shop normally’ as Woolworths CEO hopes online shopping back ‘well before Easter’",
-    "country": "Australia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-17T00:59:29+00:00"
-   }
-  ],
   "East & SE Asia": [
    {
     "id": "eb318629f9eb",
@@ -373,6 +321,16 @@
   ],
   "Middle East & N. Africa": [
    {
+    "id": "0895703dd759",
+    "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+    "country": "Syria",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-17T20:39:15+00:00"
+   },
+   {
     "id": "cc71bf1e1cc6",
     "title": "Israel-Syria security deal in high demand, but details still unclear",
     "country": "Israel",
@@ -433,24 +391,14 @@
     "time": "2026-12-17T10:00:10+00:00"
    },
    {
-    "id": "921a6b36b90f",
-    "title": "Israeli attack on UN troops raises questions over Syria mission",
-    "country": "Syria",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-17T00:24:27+00:00"
-   },
-   {
-    "id": "50a1e10c822a",
-    "title": "Gaza: Displaced families struggle to keep their belongings dry",
-    "country": "Palestine",
-    "city": null,
-    "category": "hazard",
+    "id": "ff0162965590",
+    "title": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
+    "country": "Tunisia",
+    "city": "Tunis",
+    "category": "unrest",
     "severity": 2,
-    "confidence": "C4",
-    "time": "2026-12-17T17:38:29+00:00"
+    "confidence": "B3",
+    "time": "2026-12-17T22:40:03+00:00"
    }
   ],
   "Latin America & Caribbean": [
@@ -485,16 +433,58 @@
     "time": "2026-12-17T05:06:08+00:00"
    }
   ],
+  "Oceania": [
+   {
+    "id": "a584f4bd8dc5",
+    "title": "One Nation candidate donated $400,000 to his own Victorian election campaign but failed to win a seat",
+    "country": "Australia",
+    "city": null,
+    "category": "political",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-17T14:00:40+00:00"
+   },
+   {
+    "id": "7c717b30f56d",
+    "title": "Former marine extradited to US over China pilot training allegations",
+    "country": "Australia",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-17T04:47:38+00:00"
+   },
+   {
+    "id": "64ca0e58cd59",
+    "title": "Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages – as it happened",
+    "country": "Australia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-17T05:51:47+00:00"
+   }
+  ],
   "North America": [
    {
-    "id": "c05fc0bd9daf",
-    "title": "Family of Olivia Kim Quinn says she had ‘psychological’ issues and agent who killed her should have ‘de-escalated’",
-    "country": "United States",
-    "city": "San Francisco",
+    "id": "227329c1feb7",
+    "title": "Canada suggests Iran link to Toronto shootings, offers few details",
+    "country": "Canada",
+    "city": "Toronto",
     "category": "crime",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-16T23:44:59+00:00"
+    "time": "2026-12-18T01:28:51+00:00"
+   },
+   {
+    "id": "ab36aeb6f5a6",
+    "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+    "country": "Canada",
+    "city": null,
+    "category": "cyber",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-17T23:28:08+00:00"
    }
   ]
  }
