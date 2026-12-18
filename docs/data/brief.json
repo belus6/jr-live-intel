@@ -1,15 +1,16 @@
 {
- "generated": "2026-12-18T19:47:44.237974+00:00",
+ "generated": "2026-12-18T23:23:15.948713+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 70,
+  "2": 75,
   "3": 24,
-  "4": 6,
+  "4": 4,
   "5": 3
  },
  "watch_hits": [
+  "5af3ce44a58f",
   "a975122678d3"
  ],
  "regions": {
@@ -23,6 +24,26 @@
     "severity": 5,
     "confidence": "B3",
     "time": "2026-12-18T19:15:12+00:00"
+   },
+   {
+    "id": "841a120ad3a0",
+    "title": "M5.0 earthquake, 57 km WSW of Puerto Madero, Mexico",
+    "country": "Mexico",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-18T22:11:23.794000+00:00"
+   },
+   {
+    "id": "7d09786d1c07",
+    "title": "Luigi Mangione sentenced to 35 years in prison in killing of UnitedHealthcare CEO",
+    "country": "United States",
+    "city": "New York",
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-18T21:45:18+00:00"
    },
    {
     "id": "23917ccfa5e7",
@@ -73,16 +94,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-18T01:28:51+00:00"
-   },
-   {
-    "id": "ab36aeb6f5a6",
-    "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
-    "country": "Canada",
-    "city": null,
-    "category": "cyber",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-17T23:28:08+00:00"
    }
   ],
   "Latin America & Caribbean": [
@@ -95,6 +106,16 @@
     "severity": 5,
     "confidence": "A1",
     "time": "2026-12-18T18:08:02+00:00"
+   },
+   {
+    "id": "0b3e750e8ead",
+    "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+    "country": "Cuba",
+    "city": null,
+    "category": "political",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-18T22:43:57+00:00"
    },
    {
     "id": "8ab34f8709c8",
@@ -117,8 +138,28 @@
     "time": "2026-12-18T09:59:36+00:00"
    },
    {
+    "id": "459ac4e5bfd3",
+    "title": "M5.1 earthquake, 100 km W of El Aguilar, Argentina",
+    "country": "Argentina",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-18T22:38:17.823000+00:00"
+   },
+   {
     "id": "e297a48f67e8",
     "title": "Landslide kills 20 in Peru as El Niño continues to devastate Latin America",
+    "country": "Peru",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-18T19:23:13+00:00"
+   },
+   {
+    "id": "998e81359b48",
+    "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
     "country": "Peru",
     "city": null,
     "category": "hazard",
@@ -135,36 +176,6 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-18T17:57:45+00:00"
-   },
-   {
-    "id": "461a78bb9d31",
-    "title": "Paraguay | Recent floods - DG ECHO Daily Map | 18/12/2026",
-    "country": "Paraguay",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-18T15:17:26+00:00"
-   },
-   {
-    "id": "63559342ded8",
-    "title": "Haiti: 30,000 flee homes in 2 days as violence spreads beyond Port-au-Prince",
-    "country": "Haiti",
-    "city": "Port-au-Prince",
-    "category": "crime",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-18T14:03:06+00:00"
-   },
-   {
-    "id": "c38e3a8c37c4",
-    "title": "Green flood alert in Peru",
-    "country": "Peru",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-18T11:36:17+00:00"
    }
   ],
   "East & SE Asia": [
@@ -251,16 +262,6 @@
     "time": "2026-12-18T18:38:15+00:00"
    },
    {
-    "id": "cb9d6de70bf3",
-    "title": "Gunmen in southern Ethiopia abduct 22 women for ransom",
-    "country": "Ethiopia",
-    "city": null,
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "C4",
-    "time": "2026-12-17T20:00:34+00:00"
-   },
-   {
     "id": "de357e078cf6",
     "title": "DR Congo: Crisis Analysis Team - Monthly Displacement Report - Eastern DRC | November 2026",
     "country": "DRC",
@@ -279,6 +280,26 @@
     "severity": 3,
     "confidence": "C4",
     "time": "2026-12-18T08:35:30+00:00"
+   },
+   {
+    "id": "58a52fbd7818",
+    "title": "Green forest fire notification in Benin",
+    "country": "Benin",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-18T20:06:49+00:00"
+   },
+   {
+    "id": "c937ac1c4ba7",
+    "title": "Green forest fire notification in Senegal",
+    "country": "Senegal",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-18T20:00:56+00:00"
    },
    {
     "id": "344cf0bf92b8",
@@ -309,16 +330,6 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-18T14:32:14+00:00"
-   },
-   {
-    "id": "a1b610c175d9",
-    "title": "UNHCR calls for urgent aid and investment as Chad continues welcoming Sudanese refugees",
-    "country": "Senegal",
-    "city": "Dakar",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-18T13:33:16+00:00"
    }
   ],
   "Western Europe": [
@@ -341,16 +352,6 @@
     "severity": 4,
     "confidence": "B3",
     "time": "2026-12-18T01:50:02+00:00"
-   },
-   {
-    "id": "e3674c5d800c",
-    "title": "UK mosques warned to stay vigilant after emailed bomb threats",
-    "country": "United Kingdom",
-    "city": null,
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-17T20:01:31+00:00"
    },
    {
     "id": "d07631c9d195",
@@ -401,6 +402,16 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-18T16:29:34+00:00"
+   },
+   {
+    "id": "4f700bcabc61",
+    "title": "Greece",
+    "country": "Greece",
+    "city": null,
+    "category": "advisory",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-18T16:29:08+00:00"
    }
   ],
   "Middle East & N. Africa": [
@@ -413,6 +424,26 @@
     "severity": 4,
     "confidence": "A1",
     "time": "2026-12-18T05:45:47+00:00"
+   },
+   {
+    "id": "9de7fc356de6",
+    "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
+    "country": "Palestine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-18T20:06:49+00:00"
+   },
+   {
+    "id": "5af3ce44a58f",
+    "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
+    "country": "Lebanon",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-18T20:06:01+00:00"
    },
    {
     "id": "2daf16d3f59b",
@@ -445,16 +476,6 @@
     "time": "2026-12-18T13:56:26+00:00"
    },
    {
-    "id": "0895703dd759",
-    "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
-    "country": "Syria",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-17T20:39:15+00:00"
-   },
-   {
     "id": "d9de6236f535",
     "title": "Returning refugee doctor shocked by impact of aid cuts on Kenyan camp",
     "country": "Sudan",
@@ -473,16 +494,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-18T17:00:44+00:00"
-   },
-   {
-    "id": "3f32e6270410",
-    "title": "Green flood alert in Israel",
-    "country": "Israel",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-18T15:23:01+00:00"
    }
   ],
   "Eastern Europe": [
@@ -577,6 +588,16 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-18T18:46:43+00:00"
+   },
+   {
+    "id": "85b703ba66f1",
+    "title": "M4.5 earthquake, 11 km SW of Ha, Bhutan",
+    "country": "Bhutan",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-18T14:20:33.848000+00:00"
    },
    {
     "id": "7daa7108ca53",
