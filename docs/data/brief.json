@@ -1,16 +1,90 @@
 {
- "generated": "2026-12-18T08:15:24.460512+00:00",
+ "generated": "2026-12-18T15:12:32.444118+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 38,
-  "3": 29,
-  "4": 5,
-  "5": 0
+  "2": 61,
+  "3": 20,
+  "4": 4,
+  "5": 1
  },
- "watch_hits": [],
+ "watch_hits": [
+  "a975122678d3"
+ ],
  "regions": {
+  "East & SE Asia": [
+   {
+    "id": "c7de40cdac63",
+    "title": "M7.1 earthquake, East of Hokkaido, Japan",
+    "country": "Japan",
+    "city": null,
+    "category": "hazard",
+    "severity": 5,
+    "confidence": "A1",
+    "time": "2026-12-18T12:54:45.853000+00:00"
+   },
+   {
+    "id": "1d81c47f06a0",
+    "title": "M5.9 earthquake, 76 km SSW of Ende, Indonesia",
+    "country": "Indonesia",
+    "city": null,
+    "category": "hazard",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-18T07:06:48.168000+00:00"
+   },
+   {
+    "id": "dbe486f5d402",
+    "title": "M4.9 earthquake, 100 km SSE of Lorengau, Papua New Guinea",
+    "country": "Papua New Guinea",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-18T13:23:51.558000+00:00"
+   },
+   {
+    "id": "92d4097beeac",
+    "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
+    "country": "China",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-18T11:17:06+00:00"
+   },
+   {
+    "id": "2f9535b92cdc",
+    "title": "Green earthquake (Magnitude 5.9M, Depth:104.467km) in Indonesia 18/12/2026 07:06 UTC, 510 thousand in MMI IV.",
+    "country": "Indonesia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-18T07:26:33+00:00"
+   },
+   {
+    "id": "9476fbd9297e",
+    "title": "M4.5 earthquake, Bonin Islands, Japan region",
+    "country": "Japan",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-17T16:53:14.201000+00:00"
+   },
+   {
+    "id": "d137c2c8da97",
+    "title": "M4.8 earthquake, 94 km N of Ruteng, Indonesia",
+    "country": "Indonesia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-17T15:42:26.109000+00:00"
+   }
+  ],
   "Middle East & N. Africa": [
    {
     "id": "2f9c0ba7470b",
@@ -21,6 +95,26 @@
     "severity": 4,
     "confidence": "A1",
     "time": "2026-12-18T05:45:47+00:00"
+   },
+   {
+    "id": "b4a39ec74f78",
+    "title": "Nearly 400,000 people displaced as Yemen crisis deepens, with families sleeping in the open and children going hungry, warns action for humanity",
+    "country": "Yemen",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-18T14:43:17+00:00"
+   },
+   {
+    "id": "8f16dd0eda90",
+    "title": "World: Attacks on Health Care Bi-Monthly News Brief, 16 - 30 November 2026",
+    "country": "Sudan",
+    "city": null,
+    "category": "health",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-18T13:56:26+00:00"
    },
    {
     "id": "0895703dd759",
@@ -43,54 +137,34 @@
     "time": "2026-12-17T19:32:00+00:00"
    },
    {
-    "id": "8f86f6376a2a",
-    "title": "oPt: Palestine, conflict - Global LTC - Telecoms Partners Teleconference #50 | Date: 10/12/2026 Time: 13:00 UTC [Meeting Minutes]",
-    "country": "Palestine",
+    "id": "03b4a6268844",
+    "title": "South Sudan: Multi-cluster advocacy: Saving lives in 2027 means doing things differently",
+    "country": "Sudan",
     "city": null,
-    "category": "conflict",
-    "severity": 3,
+    "category": "health",
+    "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-17T14:03:04+00:00"
+    "time": "2026-12-18T14:44:23+00:00"
    },
    {
-    "id": "8d4218b4c350",
-    "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
-    "country": "Palestine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
+    "id": "a975122678d3",
+    "title": "Garbage piles up in Beirut amid Hezbollah protests",
+    "country": "Lebanon",
+    "city": "Beirut",
+    "category": "unrest",
+    "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-17T12:00:00+00:00"
+    "time": "2026-12-18T14:22:23+00:00"
    },
    {
-    "id": "6523fe23d1d9",
-    "title": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
-    "country": "Saudi Arabia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-17T10:20:38+00:00"
-   },
-   {
-    "id": "7ccc95a0a0f5",
-    "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-    "country": "Syria",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-17T10:07:29+00:00"
-   },
-   {
-    "id": "c164b90665d8",
-    "title": "Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001, files reveal",
-    "country": "Iraq",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-17T10:00:10+00:00"
+    "id": "5fb043caf9b3",
+    "title": "Protest takes place in Jerusalem against the Israeli government",
+    "country": "Israel",
+    "city": "Jerusalem",
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "C4",
+    "time": "2026-12-18T12:06:31+00:00"
    }
   ],
   "Western Europe": [
@@ -115,34 +189,24 @@
     "time": "2026-12-17T20:01:31+00:00"
    },
    {
-    "id": "b1ee9380562b",
-    "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
-    "country": "Belgium",
-    "city": "Brussels",
-    "category": "political",
-    "severity": 3,
+    "id": "2b5b089151c1",
+    "title": "Britain can’t be a ‘museum state’, says PM as he denies rift with king over Lords reform – UK politics live",
+    "country": "United Kingdom",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-17T14:54:44+00:00"
+    "time": "2026-12-18T14:58:37+00:00"
    },
    {
-    "id": "403480c4d902",
-    "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – Europe live",
-    "country": "Belgium",
-    "city": "Brussels",
-    "category": "political",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-17T14:32:56+00:00"
-   },
-   {
-    "id": "af925560bb5a",
-    "title": "LIVE: Coffin of holocaust survivor Ginette Kolinka arrives at Les Invalides for national tribute",
+    "id": "deb76c27f931",
+    "title": "France braces for fresh cost-of-living protests last weekend ​before ‌Christmas",
     "country": "France",
-    "city": "Paris",
-    "category": "conflict",
-    "severity": 3,
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-17T11:30:14+00:00"
+    "time": "2026-12-18T11:11:27+00:00"
    },
    {
     "id": "41a2559be8be",
@@ -163,16 +227,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-17T16:09:50+00:00"
-   },
-   {
-    "id": "10926faba180",
-    "title": "France’s far-right to attend Auschwitz survivor tribute despite family’s objection",
-    "country": "France",
-    "city": "Paris",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-17T10:55:41+00:00"
    }
   ],
   "Sub-Saharan Africa": [
@@ -185,6 +239,16 @@
     "severity": 4,
     "confidence": "C4",
     "time": "2026-12-17T20:00:34+00:00"
+   },
+   {
+    "id": "ae36390f6b49",
+    "title": "Opposition condemns election violence ahead of Nigeria polls",
+    "country": "Nigeria",
+    "city": null,
+    "category": "political",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-18T08:35:30+00:00"
    },
    {
     "id": "ce8db577ddcc",
@@ -207,66 +271,86 @@
     "time": "2026-12-17T18:36:17+00:00"
    },
    {
-    "id": "b89d275ebbdb",
-    "title": "DR Congo: République démocratique du Congo : Personnes déplacées internes dans les zones affectées par la maladie à virus Ebola (Au 13 décembre 2026)",
+    "id": "04e102dc218a",
+    "title": "DR Congo: Crisis Analysis Team - Rapport mensuel sur les déplacements – Est de la RDC | Novembre 2026",
     "country": "DRC",
     "city": null,
     "category": "health",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-18T07:20:40+00:00"
+    "time": "2026-12-18T14:53:50+00:00"
    },
    {
-    "id": "98cdbe05caba",
-    "title": "Heavy rains kill people in Tanzania’s largest city and force highway closure",
-    "country": "Tanzania",
-    "city": "Dar es Salaam",
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "C4",
-    "time": "2026-12-18T06:47:12+00:00"
-   },
-   {
-    "id": "378996840abe",
-    "title": "Burundi: Humanitarian Action for Children 2027 - Protecting children amid overlapping crises in the Great Lakes",
-    "country": "DRC",
+    "id": "fb45fc1edfb1",
+    "title": "Johanniter launch humanitarian assistance project in Mozambique’s Cabo Delgado as El Niño intensifies risks",
+    "country": "Mozambique",
     "city": null,
     "category": "health",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-18T06:30:04+00:00"
+    "time": "2026-12-18T14:32:14+00:00"
    },
    {
-    "id": "7831f01a86a3",
-    "title": "DR Congo: Le Directeur général de l’OMS de retour en République démocratique du Congo pour souligner la nécessité de la paix dans la lutte contre Ebola",
-    "country": "DRC",
-    "city": null,
-    "category": "health",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-18T04:09:48+00:00"
-   },
-   {
-    "id": "95ffccf14e25",
-    "title": "Tunisians mark uprising's anniversary with protests over deteriorating conditions",
-    "country": "Nigeria",
-    "city": null,
+    "id": "a1b610c175d9",
+    "title": "UNHCR calls for urgent aid and investment as Chad continues welcoming Sudanese refugees",
+    "country": "Senegal",
+    "city": "Dakar",
     "category": "unrest",
     "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-18T13:33:16+00:00"
+   },
+   {
+    "id": "da29ae5229b8",
+    "title": "Eight people die as floods hit Tanzania's main city",
+    "country": "Tanzania",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-17T21:24:19+00:00"
+    "time": "2026-12-18T12:34:50+00:00"
    }
   ],
   "Eastern Europe": [
    {
-    "id": "1f3e822a4768",
-    "title": "Ukraine: Escalating fighting in the Donbas leads to a 'wave of evacuations'",
+    "id": "bd99d437745f",
+    "title": "WFP Ukraine Country Brief, December 2026 [EN/UK]",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-18T12:56:40+00:00"
+   },
+   {
+    "id": "02a7d64e2d96",
+    "title": "Dobropillia in Donetsk Oblast cleared of Russian troops despite being outnumbered 4 to 1, Ukrainian military says",
+    "country": "Russia",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-18T12:48:52+00:00"
+   },
+   {
+    "id": "b3a8ce5469dd",
+    "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
     "country": "Ukraine",
     "city": null,
     "category": "conflict",
-    "severity": 4,
+    "severity": 3,
     "confidence": "B3",
-    "time": "2026-12-17T10:54:03+00:00"
+    "time": "2026-12-18T12:30:46+00:00"
+   },
+   {
+    "id": "5007b525ae66",
+    "title": "Ukraine: Raving in the face of war",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "unrest",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-18T09:26:18+00:00"
    },
    {
     "id": "0c4d6893bfbd",
@@ -307,108 +391,6 @@
     "severity": 3,
     "confidence": "C4",
     "time": "2026-12-17T20:03:53+00:00"
-   },
-   {
-    "id": "f105c0cbaa47",
-    "title": "Ukrainian strike disrupts Russian defense order for 250 Iskander missiles, all Yars missiles, General Staff says",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-17T18:21:42+00:00"
-   },
-   {
-    "id": "bcf51009e682",
-    "title": "EU passes new Russia sanctions package, but the system is showing signs of fatigue",
-    "country": "Russia",
-    "city": "Moscow",
-    "category": "political",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-17T17:47:55+00:00"
-   },
-   {
-    "id": "50a0ac653abd",
-    "title": "EU court backs sanctions against Russian oligarchs, overturning earlier ruling",
-    "country": "Ukraine",
-    "city": null,
-    "category": "political",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-17T17:41:13+00:00"
-   }
-  ],
-  "East & SE Asia": [
-   {
-    "id": "eb318629f9eb",
-    "title": "Philippines votes to impeach Vice President Sara Duterte",
-    "country": "Philippines",
-    "city": null,
-    "category": "political",
-    "severity": 3,
-    "confidence": "B2",
-    "time": "2026-12-17T09:35:43+00:00"
-   },
-   {
-    "id": "1d81c47f06a0",
-    "title": "M5.9 earthquake, 76 km SSW of Ende, Indonesia",
-    "country": "Indonesia",
-    "city": null,
-    "category": "hazard",
-    "severity": 3,
-    "confidence": "A1",
-    "time": "2026-12-18T07:06:48.168000+00:00"
-   },
-   {
-    "id": "d8098d072ee4",
-    "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-    "country": "Philippines",
-    "city": null,
-    "category": "political",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-17T11:20:14+00:00"
-   },
-   {
-    "id": "5f94b58a8d60",
-    "title": "Filipino senator casts decisive vote in Sara Duterte impeachment",
-    "country": "Philippines",
-    "city": null,
-    "category": "political",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-17T10:20:52+00:00"
-   },
-   {
-    "id": "2f9535b92cdc",
-    "title": "Green earthquake (Magnitude 5.9M, Depth:104.467km) in Indonesia 18/12/2026 07:06 UTC, 510 thousand in MMI IV.",
-    "country": "Indonesia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-18T07:26:33+00:00"
-   },
-   {
-    "id": "9476fbd9297e",
-    "title": "M4.5 earthquake, Bonin Islands, Japan region",
-    "country": "Japan",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-17T16:53:14.201000+00:00"
-   },
-   {
-    "id": "0d7aa54ff115",
-    "title": "M5.1 earthquake, 80 km N of Ruteng, Indonesia",
-    "country": "Indonesia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-17T14:36:57.427000+00:00"
    }
   ],
   "Latin America & Caribbean": [
@@ -433,36 +415,128 @@
     "time": "2026-12-17T19:21:42+00:00"
    },
    {
-    "id": "d8115c94ad15",
-    "title": "Haiti - Key Message Update: Food insecurity persists despite improvements in insecurity, November 2026 - May 2027",
+    "id": "63559342ded8",
+    "title": "Haiti: 30,000 flee homes in 2 days as violence spreads beyond Port-au-Prince",
     "country": "Haiti",
     "city": "Port-au-Prince",
-    "category": "unrest",
+    "category": "crime",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-18T04:19:37+00:00"
+    "time": "2026-12-18T14:03:06+00:00"
    },
    {
-    "id": "c9c3c31a9afd",
-    "title": "Landslide in Peru’s Andean region kills at least 13",
+    "id": "c38e3a8c37c4",
+    "title": "Green flood alert in Peru",
     "country": "Peru",
     "city": null,
     "category": "hazard",
     "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-18T11:36:17+00:00"
+   },
+   {
+    "id": "bd7e810985ca",
+    "title": "Green flood alert in Ecuador, Indonesia",
+    "country": "Ecuador",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-18T11:35:45+00:00"
+   },
+   {
+    "id": "bf3a7c3f6f0e",
+    "title": "Green flood alert in Bolivia",
+    "country": "Bolivia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-18T11:34:39+00:00"
+   },
+   {
+    "id": "55f4b9c858fd",
+    "title": "M4.5 earthquake, 48 km SE of San Pedro de Atacama, Chile",
+    "country": "Chile",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-18T10:29:22.052000+00:00"
+   },
+   {
+    "id": "dccc225acafd",
+    "title": "Haiti police says 'reasserting control' in battle against gangs",
+    "country": "Haiti",
+    "city": "Port-au-Prince",
+    "category": "crime",
+    "severity": 2,
+    "confidence": "C4",
+    "time": "2026-12-18T09:59:36+00:00"
+   }
+  ],
+  "North America": [
+   {
+    "id": "e0548982e68b",
+    "title": "Mangione faces sentencing over killing of US health care boss",
+    "country": "United States",
+    "city": "New York",
+    "category": "crime",
+    "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-17T16:43:08+00:00"
+    "time": "2026-12-18T11:12:37+00:00"
+   },
+   {
+    "id": "28dc393cf150",
+    "title": "Hockey spectators who halted mass shooting awarded Carnegie medal",
+    "country": "Canada",
+    "city": null,
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-18T11:00:05+00:00"
+   },
+   {
+    "id": "1b3ba8e671ef",
+    "title": "Woman accused of shooting at Rihanna’s home sought advice from ChatGPT, court records show",
+    "country": "United States",
+    "city": "Los Angeles",
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-18T02:19:12+00:00"
+   },
+   {
+    "id": "227329c1feb7",
+    "title": "Canada suggests Iran link to Toronto shootings, offers few details",
+    "country": "Canada",
+    "city": "Toronto",
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-18T01:28:51+00:00"
+   },
+   {
+    "id": "ab36aeb6f5a6",
+    "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+    "country": "Canada",
+    "city": null,
+    "category": "cyber",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-17T23:28:08+00:00"
    }
   ],
   "Oceania": [
    {
-    "id": "a584f4bd8dc5",
-    "title": "One Nation candidate donated $400,000 to his own Victorian election campaign but failed to win a seat",
+    "id": "22bee4fe3046",
+    "title": "Jewish Australians still at risk after Bondi attacks, inquiry finds",
     "country": "Australia",
-    "city": null,
-    "category": "political",
-    "severity": 3,
+    "city": "Sydney",
+    "category": "crime",
+    "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-17T14:00:40+00:00"
+    "time": "2026-12-18T11:08:17+00:00"
    },
    {
     "id": "62e1f10ce121",
@@ -515,38 +589,6 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-18T05:08:20+00:00"
-   }
-  ],
-  "North America": [
-   {
-    "id": "1b3ba8e671ef",
-    "title": "Woman accused of shooting at Rihanna’s home sought advice from ChatGPT, court records show",
-    "country": "United States",
-    "city": "Los Angeles",
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-18T02:19:12+00:00"
-   },
-   {
-    "id": "227329c1feb7",
-    "title": "Canada suggests Iran link to Toronto shootings, offers few details",
-    "country": "Canada",
-    "city": "Toronto",
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-18T01:28:51+00:00"
-   },
-   {
-    "id": "ab36aeb6f5a6",
-    "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
-    "country": "Canada",
-    "city": null,
-    "category": "cyber",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-17T23:28:08+00:00"
    }
   ]
  }
