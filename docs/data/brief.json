@@ -1,80 +1,16 @@
 {
- "generated": "2026-12-19T18:43:55.244679+00:00",
+ "generated": "2026-12-19T21:44:17.699621+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 34,
+  "2": 33,
   "3": 24,
-  "4": 4,
-  "5": 1
+  "4": 5,
+  "5": 0
  },
- "watch_hits": [
-  "5af3ce44a58f"
- ],
+ "watch_hits": [],
  "regions": {
-  "North America": [
-   {
-    "id": "e6d6b3557189",
-    "title": "US brands nihilist Manic Murder Cult as foreign terrorist organization",
-    "country": "United States",
-    "city": "New York",
-    "category": "terrorism",
-    "severity": 5,
-    "confidence": "B3",
-    "time": "2026-12-18T19:15:12+00:00"
-   },
-   {
-    "id": "8184a0e35691",
-    "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-    "country": "United States",
-    "city": null,
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-19T13:52:17+00:00"
-   },
-   {
-    "id": "841a120ad3a0",
-    "title": "M5.0 earthquake, 57 km WSW of Puerto Madero, Mexico",
-    "country": "Mexico",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-18T22:11:23.794000+00:00"
-   },
-   {
-    "id": "bd5dc0bf91ff",
-    "title": "M4.5 earthquake, 123 km SW of Puerto Madero, Mexico",
-    "country": "Mexico",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-18T22:05:27.314000+00:00"
-   },
-   {
-    "id": "7d09786d1c07",
-    "title": "Luigi Mangione sentenced to 35 years in prison in killing of UnitedHealthcare CEO",
-    "country": "United States",
-    "city": "New York",
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-18T21:45:18+00:00"
-   },
-   {
-    "id": "23917ccfa5e7",
-    "title": "Family of Olivia Kim Quinn call for charges against off-duty CBP officer who shot her",
-    "country": "United States",
-    "city": "San Francisco",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-18T19:10:37+00:00"
-   }
-  ],
   "Latin America & Caribbean": [
    {
     "id": "5bea27e7dfa2",
@@ -157,6 +93,88 @@
     "time": "2026-12-19T03:16:04+00:00"
    }
   ],
+  "Middle East & N. Africa": [
+   {
+    "id": "07b0a8a7ce7f",
+    "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+    "country": "Saudi Arabia",
+    "city": null,
+    "category": "conflict",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-19T20:02:06+00:00"
+   },
+   {
+    "id": "a9e60f67761f",
+    "title": "Israel imposes sweeping movement restrictions across West Bank",
+    "country": "Palestine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-19T20:52:16+00:00"
+   },
+   {
+    "id": "7dafa548b43b",
+    "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+    "country": "Yemen",
+    "city": "Sanaa",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-19T17:19:35+00:00"
+   },
+   {
+    "id": "84b315f9e95c",
+    "title": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
+    "country": "Israel",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-19T14:15:42+00:00"
+   },
+   {
+    "id": "524c2262bcc9",
+    "title": "Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire",
+    "country": "Israel",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-19T13:03:35+00:00"
+   },
+   {
+    "id": "e17d4913ead7",
+    "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
+    "country": "Israel",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-19T08:41:21+00:00"
+   },
+   {
+    "id": "fb419f1786ad",
+    "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+    "country": "Israel",
+    "city": "Tel Aviv",
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-19T20:17:34+00:00"
+   },
+   {
+    "id": "829efb28cf7d",
+    "title": "M4.5 earthquake, 45 km S of Jurm, Afghanistan",
+    "country": "Afghanistan",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-19T14:13:58.751000+00:00"
+   }
+  ],
   "Eastern Europe": [
    {
     "id": "8ee736a27206",
@@ -167,6 +185,16 @@
     "severity": 4,
     "confidence": "B3",
     "time": "2026-12-19T15:59:59+00:00"
+   },
+   {
+    "id": "e72ba8e95534",
+    "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-19T20:47:00+00:00"
    },
    {
     "id": "1c2d9a3bb0f7",
@@ -227,16 +255,6 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-19T08:33:13+00:00"
-   },
-   {
-    "id": "d4c47a33477e",
-    "title": "General Staff: Russia has lost 1,694,757 troops in Ukraine since Feb. 24, 2022",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-19T07:52:22+00:00"
    }
   ],
   "Sub-Saharan Africa": [
@@ -251,6 +269,16 @@
     "time": "2026-12-19T07:27:23+00:00"
    },
    {
+    "id": "4189edea28c3",
+    "title": "Green forest fire notification in Togo",
+    "country": "Togo",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-19T20:48:33+00:00"
+   },
+   {
     "id": "e0599fc18ebe",
     "title": "IMF unlocks 755 million dollars for DR Congo amid Ebola outbreak",
     "country": "DRC",
@@ -259,26 +287,6 @@
     "severity": 2,
     "confidence": "C4",
     "time": "2026-12-19T14:25:39+00:00"
-   },
-   {
-    "id": "58a52fbd7818",
-    "title": "Green forest fire notification in Benin",
-    "country": "Benin",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-18T20:06:49+00:00"
-   },
-   {
-    "id": "c937ac1c4ba7",
-    "title": "Green forest fire notification in Senegal",
-    "country": "Senegal",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-18T20:00:56+00:00"
    }
   ],
   "East & SE Asia": [
@@ -363,86 +371,16 @@
     "time": "2026-12-19T04:00:35.529000+00:00"
    }
   ],
-  "Middle East & N. Africa": [
+  "South Asia": [
    {
-    "id": "7dafa548b43b",
-    "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
-    "country": "Yemen",
-    "city": "Sanaa",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-19T17:19:35+00:00"
-   },
-   {
-    "id": "84b315f9e95c",
-    "title": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
-    "country": "Israel",
+    "id": "79815a4f0110",
+    "title": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
+    "country": "Nepal",
     "city": null,
     "category": "conflict",
     "severity": 3,
     "confidence": "B3",
-    "time": "2026-12-19T14:15:42+00:00"
-   },
-   {
-    "id": "524c2262bcc9",
-    "title": "Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire",
-    "country": "Israel",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-19T13:03:35+00:00"
-   },
-   {
-    "id": "e17d4913ead7",
-    "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
-    "country": "Israel",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-19T08:41:21+00:00"
-   },
-   {
-    "id": "9de7fc356de6",
-    "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
-    "country": "Palestine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-18T20:06:49+00:00"
-   },
-   {
-    "id": "5af3ce44a58f",
-    "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
-    "country": "Lebanon",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-18T20:06:01+00:00"
-   },
-   {
-    "id": "829efb28cf7d",
-    "title": "M4.5 earthquake, 45 km S of Jurm, Afghanistan",
-    "country": "Afghanistan",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-19T14:13:58.751000+00:00"
-   },
-   {
-    "id": "0dd81cee87d3",
-    "title": "War in Gaza: Displaced families face flooding and risk of disease",
-    "country": "Palestine",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-19T14:03:30+00:00"
+    "time": "2026-12-19T18:57:38+00:00"
    }
   ],
   "Western Europe": [
@@ -467,6 +405,26 @@
     "time": "2026-12-19T13:26:57+00:00"
    },
    {
+    "id": "effa0b4be917",
+    "title": "French protests: 70,000 officers deployed amid fears of violence",
+    "country": "France",
+    "city": "Paris",
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B2",
+    "time": "2026-12-19T11:44:13+00:00"
+   },
+   {
+    "id": "be8547baa3e0",
+    "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
+    "country": "Spain",
+    "city": null,
+    "category": "cyber",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-19T20:24:59+00:00"
+   },
+   {
     "id": "a2cb2d52fa09",
     "title": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
     "country": "United Kingdom",
@@ -477,14 +435,14 @@
     "time": "2026-12-19T16:46:55+00:00"
    },
    {
-    "id": "effa0b4be917",
-    "title": "French protests: 70,000 officers deployed amid fears of violence",
+    "id": "71ffcd968448",
+    "title": "France deploys police and imposes restrictions ahead of cost of living protests",
     "country": "France",
-    "city": "Paris",
+    "city": null,
     "category": "unrest",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-19T11:44:13+00:00"
+    "time": "2026-12-19T14:08:11+00:00"
    },
    {
     "id": "ab15237e80bd",
@@ -505,29 +463,19 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-19T08:32:07+00:00"
-   },
+   }
+  ],
+  "Oceania": [
    {
-    "id": "73fb3f5b5abc",
-    "title": "M4.6 earthquake, 43 km SE of Astypálaia, Greece",
-    "country": "Greece",
+    "id": "fb8bad079bd1",
+    "title": "M4.5 earthquake, Kermadec Islands, New Zealand",
+    "country": "New Zealand",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-19T08:30:45.439000+00:00"
+    "time": "2026-12-19T18:29:59.491000+00:00"
    },
-   {
-    "id": "19dd6e54572a",
-    "title": "Live: France deploys 70,000 police officers amid fears of repeat of October 17 unrest",
-    "country": "France",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-19T07:29:50+00:00"
-   }
-  ],
-  "Oceania": [
    {
     "id": "e04e619b29e0",
     "title": "M4.9 earthquake, 294 km E of Levuka, Fiji",
@@ -539,16 +487,46 @@
     "time": "2026-12-19T14:43:33.467000+00:00"
    }
   ],
-  "South Asia": [
+  "North America": [
    {
-    "id": "485eb352ab29",
-    "title": "Protesters rally outside Israeli Embassy in Kathmandu",
-    "country": "Nepal",
-    "city": "Kathmandu",
-    "category": "unrest",
+    "id": "8184a0e35691",
+    "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+    "country": "United States",
+    "city": null,
+    "category": "crime",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-18T18:46:43+00:00"
+    "time": "2026-12-19T13:52:17+00:00"
+   },
+   {
+    "id": "841a120ad3a0",
+    "title": "M5.0 earthquake, 57 km WSW of Puerto Madero, Mexico",
+    "country": "Mexico",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-18T22:11:23.794000+00:00"
+   },
+   {
+    "id": "bd5dc0bf91ff",
+    "title": "M4.5 earthquake, 123 km SW of Puerto Madero, Mexico",
+    "country": "Mexico",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-18T22:05:27.314000+00:00"
+   },
+   {
+    "id": "7d09786d1c07",
+    "title": "Luigi Mangione sentenced to 35 years in prison in killing of UnitedHealthcare CEO",
+    "country": "United States",
+    "city": "New York",
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-18T21:45:18+00:00"
    }
   ]
  }
