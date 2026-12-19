@@ -1,17 +1,16 @@
 {
- "generated": "2026-12-19T08:27:15.654008+00:00",
+ "generated": "2026-12-19T14:29:44.745482+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 70,
-  "3": 28,
-  "4": 2,
-  "5": 3
+  "2": 50,
+  "3": 26,
+  "4": 4,
+  "5": 2
  },
  "watch_hits": [
-  "5af3ce44a58f",
-  "a975122678d3"
+  "5af3ce44a58f"
  ],
  "regions": {
   "North America": [
@@ -24,6 +23,16 @@
     "severity": 5,
     "confidence": "B3",
     "time": "2026-12-18T19:15:12+00:00"
+   },
+   {
+    "id": "8184a0e35691",
+    "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+    "country": "United States",
+    "city": null,
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-19T13:52:17+00:00"
    },
    {
     "id": "841a120ad3a0",
@@ -64,26 +73,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-18T19:10:37+00:00"
-   },
-   {
-    "id": "e0548982e68b",
-    "title": "Mangione faces sentencing over killing of US health care boss",
-    "country": "United States",
-    "city": "New York",
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-18T11:12:37+00:00"
-   },
-   {
-    "id": "28dc393cf150",
-    "title": "Hockey spectators who halted mass shooting awarded Carnegie medal",
-    "country": "Canada",
-    "city": null,
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-18T11:00:05+00:00"
    }
   ],
   "Latin America & Caribbean": [
@@ -103,9 +92,19 @@
     "country": "Ecuador",
     "city": null,
     "category": "hazard",
-    "severity": 3,
-    "confidence": "B3",
+    "severity": 4,
+    "confidence": "B2",
     "time": "2026-12-19T05:58:46+00:00"
+   },
+   {
+    "id": "560eb5aed388",
+    "title": "Haiti violence drives thousands from their homes as school becomes emergency shelter",
+    "country": "Haiti",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-19T11:23:51+00:00"
    },
    {
     "id": "18ac50f4c5fb",
@@ -126,16 +125,6 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-18T22:43:57+00:00"
-   },
-   {
-    "id": "dccc225acafd",
-    "title": "Haiti police says 'reasserting control' in battle against gangs",
-    "country": "Haiti",
-    "city": "Port-au-Prince",
-    "category": "crime",
-    "severity": 2,
-    "confidence": "C2",
-    "time": "2026-12-18T09:59:36+00:00"
    },
    {
     "id": "c05f85dbf924",
@@ -168,89 +157,17 @@
     "time": "2026-12-19T00:43:17+00:00"
    }
   ],
-  "East & SE Asia": [
-   {
-    "id": "c7de40cdac63",
-    "title": "M7.1 earthquake, East of Hokkaido, Japan",
-    "country": "Japan",
-    "city": null,
-    "category": "hazard",
-    "severity": 5,
-    "confidence": "A1",
-    "time": "2026-12-18T12:54:45.853000+00:00"
-   },
-   {
-    "id": "64cbcbc909e2",
-    "title": "M5.7 earthquake, 252 km SE of Masohi, Indonesia",
-    "country": "Indonesia",
-    "city": null,
-    "category": "hazard",
-    "severity": 3,
-    "confidence": "A1",
-    "time": "2026-12-19T06:03:01.622000+00:00"
-   },
-   {
-    "id": "c57072183168",
-    "title": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
-    "country": "Philippines",
-    "city": null,
-    "category": "political",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-19T02:44:29+00:00"
-   },
-   {
-    "id": "2771251870b2",
-    "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-    "country": "South Korea",
-    "city": "Seoul",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-19T01:17:07+00:00"
-   },
-   {
-    "id": "aa5c9eecdd6b",
-    "title": "Trump threatens to pull US troops in meeting with South Korean leader",
-    "country": "South Korea",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-19T00:52:41+00:00"
-   },
-   {
-    "id": "362fd5b5fc86",
-    "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Indonesia 19/12/2026 06:03 UTC, 20 thousand in MMI IV.",
-    "country": "Indonesia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-19T06:19:00+00:00"
-   },
-   {
-    "id": "9ebbb79aa056",
-    "title": "M4.6 earthquake, 16 km S of Nyaungdon, Burma (Myanmar)",
-    "country": "Myanmar",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-19T04:00:35.529000+00:00"
-   },
-   {
-    "id": "c894c21c94aa",
-    "title": "M4.5 earthquake, 123 km WSW of Gorontalo, Indonesia",
-    "country": "Indonesia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-18T18:03:22.303000+00:00"
-   }
-  ],
   "Sub-Saharan Africa": [
+   {
+    "id": "1189355e294f",
+    "title": "US says thousands of Somali refugees could be deported",
+    "country": "Somalia",
+    "city": null,
+    "category": "terrorism",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-19T07:27:23+00:00"
+   },
    {
     "id": "69c25d1899f3",
     "title": "Suspect arrested for Odesa car bomb attack that injured 1, with 'easy money' the motive",
@@ -270,16 +187,6 @@
     "severity": 3,
     "confidence": "A1",
     "time": "2026-12-18T15:19:13+00:00"
-   },
-   {
-    "id": "ae36390f6b49",
-    "title": "Opposition condemns election violence ahead of Nigeria polls",
-    "country": "Nigeria",
-    "city": null,
-    "category": "political",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-18T08:35:30+00:00"
    },
    {
     "id": "58a52fbd7818",
@@ -344,6 +251,56 @@
     "time": "2026-12-18T16:34:30+00:00"
    },
    {
+    "id": "b2e4fc1bf711",
+    "title": "France deploys police nationwide ahead of cost-of-living protests",
+    "country": "France",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B2",
+    "time": "2026-12-19T13:26:57+00:00"
+   },
+   {
+    "id": "effa0b4be917",
+    "title": "French protests: 70,000 officers deployed amid fears of violence",
+    "country": "France",
+    "city": "Paris",
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-19T11:44:13+00:00"
+   },
+   {
+    "id": "ab15237e80bd",
+    "title": "France faces a new day of protests amid Christmas shopping rush",
+    "country": "France",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-19T10:18:49+00:00"
+   },
+   {
+    "id": "f15c7fc39276",
+    "title": "'Music can bring joy to the struggle': The Paris orchestra powering France’s student protests",
+    "country": "France",
+    "city": "Paris",
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-19T08:32:07+00:00"
+   },
+   {
+    "id": "73fb3f5b5abc",
+    "title": "M4.6 earthquake, 43 km SE of Astypálaia, Greece",
+    "country": "Greece",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-19T08:30:45.439000+00:00"
+   },
+   {
     "id": "19dd6e54572a",
     "title": "Live: France deploys 70,000 police officers amid fears of repeat of October 17 unrest",
     "country": "France",
@@ -354,67 +311,139 @@
     "time": "2026-12-19T07:29:50+00:00"
    },
    {
-    "id": "d07631c9d195",
-    "title": "UK politics: ‘I sent 10-year plan to the king in advance,’ says Burnham – as it happened",
-    "country": "United Kingdom",
-    "city": null,
+    "id": "b7849361e5dd",
+    "title": "Live: Police checks target French protest hotspots, gathering dispersed at Montmartre",
+    "country": "France",
+    "city": "Paris",
     "category": "unrest",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-18T17:56:38+00:00"
+    "time": "2026-12-19T07:29:50+00:00"
+   }
+  ],
+  "East & SE Asia": [
+   {
+    "id": "2771251870b2",
+    "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+    "country": "South Korea",
+    "city": "Seoul",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B2",
+    "time": "2026-12-19T01:17:07+00:00"
    },
    {
-    "id": "ebfd7b2f6ee2",
-    "title": "Belgium",
-    "country": "Belgium",
+    "id": "64cbcbc909e2",
+    "title": "M5.7 earthquake, 252 km SE of Masohi, Indonesia",
+    "country": "Indonesia",
     "city": null,
-    "category": "advisory",
-    "severity": 2,
+    "category": "hazard",
+    "severity": 3,
     "confidence": "A1",
-    "time": "2026-12-18T16:31:32+00:00"
+    "time": "2026-12-19T06:03:01.622000+00:00"
    },
    {
-    "id": "16e5322b27c8",
-    "title": "Austria",
-    "country": "Austria",
+    "id": "c57072183168",
+    "title": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
+    "country": "Philippines",
     "city": null,
-    "category": "advisory",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-18T16:31:04+00:00"
+    "category": "political",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-19T02:44:29+00:00"
    },
    {
-    "id": "4fa657d13562",
-    "title": "Italy",
-    "country": "Italy",
+    "id": "aa5c9eecdd6b",
+    "title": "Trump threatens to pull US troops in meeting with South Korean leader",
+    "country": "South Korea",
     "city": null,
-    "category": "advisory",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-18T16:29:45+00:00"
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-19T00:52:41+00:00"
    },
    {
-    "id": "32dcb2971890",
-    "title": "Iceland",
-    "country": "Iceland",
+    "id": "12b8254446e2",
+    "title": "Japan pledges $3.5 billion World Bank 2027 budget support to Ukraine, Zelensky says",
+    "country": "Japan",
     "city": null,
-    "category": "advisory",
+    "category": "unrest",
     "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-18T16:29:34+00:00"
+    "confidence": "C4",
+    "time": "2026-12-19T12:33:41+00:00"
    },
    {
-    "id": "4f700bcabc61",
-    "title": "Greece",
-    "country": "Greece",
+    "id": "1ebf6e27faf1",
+    "title": "M4.5 earthquake, 170 km ESE of Kimbe, Papua New Guinea",
+    "country": "Papua New Guinea",
     "city": null,
-    "category": "advisory",
+    "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-18T16:29:08+00:00"
+    "time": "2026-12-19T08:22:59.141000+00:00"
+   },
+   {
+    "id": "362fd5b5fc86",
+    "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Indonesia 19/12/2026 06:03 UTC, 20 thousand in MMI IV.",
+    "country": "Indonesia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-19T06:19:00+00:00"
+   },
+   {
+    "id": "9ebbb79aa056",
+    "title": "M4.6 earthquake, 16 km S of Nyaungdon, Burma (Myanmar)",
+    "country": "Myanmar",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-19T04:00:35.529000+00:00"
    }
   ],
   "Eastern Europe": [
+   {
+    "id": "e9a2dbb5f313",
+    "title": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters",
+    "country": "Romania",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-19T13:42:54+00:00"
+   },
+   {
+    "id": "a2bdc0c69901",
+    "title": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-19T13:21:25+00:00"
+   },
+   {
+    "id": "cdf4b944ee7a",
+    "title": "Foreign fighters in the Russia-Ukraine war: Colombian soldiers train in Ukraine",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-19T11:10:31+00:00"
+   },
+   {
+    "id": "b367480b5995",
+    "title": "'You have to keep dancing': In Ukraine, raving in the face of war",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "unrest",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-19T08:33:13+00:00"
+   },
    {
     "id": "d4c47a33477e",
     "title": "General Staff: Russia has lost 1,694,757 troops in Ukraine since Feb. 24, 2022",
@@ -454,49 +483,19 @@
     "severity": 3,
     "confidence": "C4",
     "time": "2026-12-18T18:48:24+00:00"
-   },
+   }
+  ],
+  "Middle East & N. Africa": [
    {
-    "id": "99abcf5aa8bf",
-    "title": "Ukraine's ambassador to UK Valerii Zaluzhnyi resigns",
-    "country": "Ukraine",
-    "city": "Kyiv",
-    "category": "political",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-18T18:07:00+00:00"
-   },
-   {
-    "id": "85cbbc1238d8",
-    "title": "EU forces board Russian shadow fleet tanker in Gulf of Aden",
-    "country": "Russia",
-    "city": null,
-    "category": "political",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-18T17:32:38+00:00"
-   },
-   {
-    "id": "b852d66ef264",
-    "title": "Southeast Asians 'tricked' into fighting for Russia in Ukraine",
-    "country": "Ukraine",
+    "id": "e17d4913ead7",
+    "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
+    "country": "Israel",
     "city": null,
     "category": "conflict",
     "severity": 3,
     "confidence": "B3",
-    "time": "2026-12-18T16:10:16+00:00"
+    "time": "2026-12-19T08:41:21+00:00"
    },
-   {
-    "id": "f57804ef973b",
-    "title": "Ukraine strikes Russian military airfield in Bryansk Oblast, troop concentrations in occupied territories, General Staff says",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-18T15:50:35+00:00"
-   }
-  ],
-  "Middle East & N. Africa": [
    {
     "id": "9de7fc356de6",
     "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
@@ -538,14 +537,14 @@
     "time": "2026-12-18T14:43:17+00:00"
    },
    {
-    "id": "8f16dd0eda90",
-    "title": "World: Attacks on Health Care Bi-Monthly News Brief, 16 - 30 November 2026",
-    "country": "Sudan",
+    "id": "0dd81cee87d3",
+    "title": "War in Gaza: Displaced families face flooding and risk of disease",
+    "country": "Palestine",
     "city": null,
-    "category": "health",
-    "severity": 3,
-    "confidence": "A1",
-    "time": "2026-12-18T13:56:26+00:00"
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-19T14:03:30+00:00"
    },
    {
     "id": "c652217d2d17",
@@ -566,16 +565,6 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-18T23:21:32.707000+00:00"
-   },
-   {
-    "id": "d9de6236f535",
-    "title": "Returning refugee doctor shocked by impact of aid cuts on Kenyan camp",
-    "country": "Sudan",
-    "city": null,
-    "category": "health",
-    "severity": 2,
-    "confidence": "C4",
-    "time": "2026-12-18T18:39:01+00:00"
    }
   ],
   "South Asia": [
@@ -588,16 +577,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-18T18:46:43+00:00"
-   },
-   {
-    "id": "85b703ba66f1",
-    "title": "M4.5 earthquake, 11 km SW of Ha, Bhutan",
-    "country": "Bhutan",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-18T14:20:33.848000+00:00"
    }
   ],
   "Oceania": [
@@ -610,36 +589,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-18T17:58:54+00:00"
-   },
-   {
-    "id": "22bee4fe3046",
-    "title": "Jewish Australians still at risk after Bondi attacks, inquiry finds",
-    "country": "Australia",
-    "city": "Sydney",
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-18T11:08:17+00:00"
-   },
-   {
-    "id": "95d783af91d1",
-    "title": "M4.8 earthquake, 296 km S of Sigatoka, Fiji",
-    "country": "Fiji",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-18T10:13:23.622000+00:00"
-   },
-   {
-    "id": "a324b0fe2dd8",
-    "title": "M4.9 earthquake, 180 km S of Lata, Solomon Islands",
-    "country": "Solomon Islands",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-18T08:57:58.713000+00:00"
    }
   ]
  }
