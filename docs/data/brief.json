@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-20T00:07:52.856142+00:00",
+ "generated": "2026-12-20T05:00:42.173919+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 32,
-  "3": 26,
+  "2": 39,
+  "3": 23,
   "4": 6,
   "5": 0
  },
@@ -53,14 +53,24 @@
     "time": "2026-12-19T11:23:51+00:00"
    },
    {
-    "id": "18ac50f4c5fb",
-    "title": "M5.3 earthquake, 45 km SSE of Champerico, Guatemala",
+    "id": "279ed6caeb4b",
+    "title": "M4.8 earthquake, 43 km S of Guisa, Cuba",
+    "country": "Cuba",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-20T00:32:44.682000+00:00"
+   },
+   {
+    "id": "f908bda56270",
+    "title": "M4.5 earthquake, 44 km SSE of Champerico, Guatemala",
     "country": "Guatemala",
     "city": null,
     "category": "hazard",
-    "severity": 3,
+    "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-19T04:12:31.922000+00:00"
+    "time": "2026-12-19T05:42:53.637000+00:00"
    },
    {
     "id": "c05f85dbf924",
@@ -71,26 +81,6 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-19T05:16:58+00:00"
-   },
-   {
-    "id": "a12730dd4dfc",
-    "title": "Bolivian teachers clash with police at rally against education reforms",
-    "country": "Bolivia",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-19T03:16:04+00:00"
-   },
-   {
-    "id": "fe40e58c487a",
-    "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
-    "country": "Chile",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-19T00:43:17+00:00"
    }
   ],
   "Middle East & N. Africa": [
@@ -187,6 +177,26 @@
     "time": "2026-12-19T15:59:59+00:00"
    },
    {
+    "id": "e8978e42f38b",
+    "title": "Russian airstrikes kill 3, injure 20 in Zaporizhzhia",
+    "country": "Russia",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-20T01:53:14+00:00"
+   },
+   {
+    "id": "89d12520fd49",
+    "title": "Raving in the face of war: Inside Ukraine’s wartime techno scene",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "unrest",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-19T22:56:56+00:00"
+   },
+   {
     "id": "e72ba8e95534",
     "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
     "country": "Ukraine",
@@ -235,26 +245,6 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-19T13:21:25+00:00"
-   },
-   {
-    "id": "cdf4b944ee7a",
-    "title": "Foreign fighters in the Russia-Ukraine war: Colombian soldiers train in Ukraine",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-19T11:10:31+00:00"
-   },
-   {
-    "id": "b367480b5995",
-    "title": "'You have to keep dancing': In Ukraine, raving in the face of war",
-    "country": "Ukraine",
-    "city": "Kyiv",
-    "category": "unrest",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-19T08:33:13+00:00"
    }
   ],
   "Sub-Saharan Africa": [
@@ -267,6 +257,16 @@
     "severity": 4,
     "confidence": "B3",
     "time": "2026-12-19T07:27:23+00:00"
+   },
+   {
+    "id": "f2adf0ba0f0e",
+    "title": "Green forest fire notification in Central African Republic, Sudan",
+    "country": "CAR",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-20T04:33:04+00:00"
    },
    {
     "id": "4189edea28c3",
@@ -289,17 +289,49 @@
     "time": "2026-12-19T14:25:39+00:00"
    }
   ],
-  "East & SE Asia": [
+  "South Asia": [
    {
-    "id": "2771251870b2",
-    "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-    "country": "South Korea",
-    "city": "Seoul",
+    "id": "bd4870b11f80",
+    "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+    "country": "Bangladesh",
+    "city": null,
+    "category": "unrest",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-19T23:46:30+00:00"
+   },
+   {
+    "id": "79815a4f0110",
+    "title": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
+    "country": "Nepal",
+    "city": null,
     "category": "conflict",
     "severity": 3,
-    "confidence": "B2",
-    "time": "2026-12-19T01:17:07+00:00"
+    "confidence": "B3",
+    "time": "2026-12-19T18:57:38+00:00"
    },
+   {
+    "id": "2634af676391",
+    "title": "M4.9 earthquake, Southwest Indian Ridge",
+    "country": "India",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-20T04:01:03.646000+00:00"
+   },
+   {
+    "id": "71826025fe6f",
+    "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+    "country": "Bangladesh",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-19T22:00:39+00:00"
+   }
+  ],
+  "East & SE Asia": [
    {
     "id": "64cbcbc909e2",
     "title": "M5.7 earthquake, 252 km SE of Masohi, Indonesia",
@@ -309,26 +341,6 @@
     "severity": 3,
     "confidence": "A1",
     "time": "2026-12-19T06:03:01.622000+00:00"
-   },
-   {
-    "id": "c57072183168",
-    "title": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
-    "country": "Philippines",
-    "city": null,
-    "category": "political",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-19T02:44:29+00:00"
-   },
-   {
-    "id": "aa5c9eecdd6b",
-    "title": "Trump threatens to pull US troops in meeting with South Korean leader",
-    "country": "South Korea",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-19T00:52:41+00:00"
    },
    {
     "id": "12b8254446e2",
@@ -359,48 +371,6 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-19T06:19:00+00:00"
-   },
-   {
-    "id": "9ebbb79aa056",
-    "title": "M4.6 earthquake, 16 km S of Nyaungdon, Burma (Myanmar)",
-    "country": "Myanmar",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-19T04:00:35.529000+00:00"
-   }
-  ],
-  "South Asia": [
-   {
-    "id": "bd4870b11f80",
-    "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
-    "country": "Bangladesh",
-    "city": null,
-    "category": "unrest",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-19T23:46:30+00:00"
-   },
-   {
-    "id": "79815a4f0110",
-    "title": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
-    "country": "Nepal",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-19T18:57:38+00:00"
-   },
-   {
-    "id": "71826025fe6f",
-    "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
-    "country": "Bangladesh",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-19T22:00:39+00:00"
    }
   ],
   "Western Europe": [
@@ -486,6 +456,26 @@
    }
   ],
   "Oceania": [
+   {
+    "id": "e2d1de6f6923",
+    "title": "Australia’s Department of Home Affairs hit by cyberattack",
+    "country": "Australia",
+    "city": null,
+    "category": "cyber",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-20T03:55:02+00:00"
+   },
+   {
+    "id": "32ce5e0ab493",
+    "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+    "country": "Australia",
+    "city": null,
+    "category": "cyber",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-20T02:27:23+00:00"
+   },
    {
     "id": "895f4121e895",
     "title": "M4.7 earthquake, 57 km SW of Port-Vila, Vanuatu",
