@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-19T21:44:17.699621+00:00",
+ "generated": "2026-12-20T00:07:52.856142+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 33,
-  "3": 24,
-  "4": 5,
+  "2": 32,
+  "3": 26,
+  "4": 6,
   "5": 0
  },
  "watch_hits": [],
@@ -63,16 +63,6 @@
     "time": "2026-12-19T04:12:31.922000+00:00"
    },
    {
-    "id": "0b3e750e8ead",
-    "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
-    "country": "Cuba",
-    "city": null,
-    "category": "political",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-18T22:43:57+00:00"
-   },
-   {
     "id": "c05f85dbf924",
     "title": "Green earthquake (Magnitude 5.5M, Depth:35km) in Guatemala 19/12/2026 04:56 UTC, 950 thousand in MMI IV.",
     "country": "Guatemala",
@@ -91,9 +81,29 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-19T03:16:04+00:00"
+   },
+   {
+    "id": "fe40e58c487a",
+    "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+    "country": "Chile",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-19T00:43:17+00:00"
    }
   ],
   "Middle East & N. Africa": [
+   {
+    "id": "f55a8d215855",
+    "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
+    "country": "Turkey",
+    "city": null,
+    "category": "hazard",
+    "severity": 4,
+    "confidence": "A1",
+    "time": "2026-12-19T21:57:25+00:00"
+   },
    {
     "id": "07b0a8a7ce7f",
     "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
@@ -103,6 +113,26 @@
     "severity": 4,
     "confidence": "B3",
     "time": "2026-12-19T20:02:06+00:00"
+   },
+   {
+    "id": "63591b642059",
+    "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+    "country": "Iran",
+    "city": "Tehran",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-20T00:00:26+00:00"
+   },
+   {
+    "id": "ac730996adf1",
+    "title": "M5.8 earthquake, 34 km ESE of Erciş, Turkey",
+    "country": "Turkey",
+    "city": null,
+    "category": "hazard",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-19T21:36:22.332000+00:00"
    },
    {
     "id": "a9e60f67761f",
@@ -143,36 +173,6 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-19T13:03:35+00:00"
-   },
-   {
-    "id": "e17d4913ead7",
-    "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
-    "country": "Israel",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-19T08:41:21+00:00"
-   },
-   {
-    "id": "fb419f1786ad",
-    "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
-    "country": "Israel",
-    "city": "Tel Aviv",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-19T20:17:34+00:00"
-   },
-   {
-    "id": "829efb28cf7d",
-    "title": "M4.5 earthquake, 45 km S of Jurm, Afghanistan",
-    "country": "Afghanistan",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-19T14:13:58.751000+00:00"
    }
   ],
   "Eastern Europe": [
@@ -373,6 +373,16 @@
   ],
   "South Asia": [
    {
+    "id": "bd4870b11f80",
+    "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+    "country": "Bangladesh",
+    "city": null,
+    "category": "unrest",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-19T23:46:30+00:00"
+   },
+   {
     "id": "79815a4f0110",
     "title": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
     "country": "Nepal",
@@ -381,6 +391,16 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-19T18:57:38+00:00"
+   },
+   {
+    "id": "71826025fe6f",
+    "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+    "country": "Bangladesh",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-19T22:00:39+00:00"
    }
   ],
   "Western Europe": [
@@ -413,6 +433,16 @@
     "severity": 2,
     "confidence": "B2",
     "time": "2026-12-19T11:44:13+00:00"
+   },
+   {
+    "id": "3257614c9c24",
+    "title": "Police fire tear gas as anti-government protests sweep France",
+    "country": "France",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-19T21:53:46+00:00"
    },
    {
     "id": "be8547baa3e0",
@@ -453,19 +483,29 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-19T10:18:49+00:00"
-   },
-   {
-    "id": "f15c7fc39276",
-    "title": "'Music can bring joy to the struggle': The Paris orchestra powering France’s student protests",
-    "country": "France",
-    "city": "Paris",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-19T08:32:07+00:00"
    }
   ],
   "Oceania": [
+   {
+    "id": "895f4121e895",
+    "title": "M4.7 earthquake, 57 km SW of Port-Vila, Vanuatu",
+    "country": "Vanuatu",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-19T22:17:53.262000+00:00"
+   },
+   {
+    "id": "232dae9c16c2",
+    "title": "M4.5 earthquake, 105 km SSE of Lata, Solomon Islands",
+    "country": "Solomon Islands",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-19T21:56:15.341000+00:00"
+   },
    {
     "id": "fb8bad079bd1",
     "title": "M4.5 earthquake, Kermadec Islands, New Zealand",
@@ -497,36 +537,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-19T13:52:17+00:00"
-   },
-   {
-    "id": "841a120ad3a0",
-    "title": "M5.0 earthquake, 57 km WSW of Puerto Madero, Mexico",
-    "country": "Mexico",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-18T22:11:23.794000+00:00"
-   },
-   {
-    "id": "bd5dc0bf91ff",
-    "title": "M4.5 earthquake, 123 km SW of Puerto Madero, Mexico",
-    "country": "Mexico",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-18T22:05:27.314000+00:00"
-   },
-   {
-    "id": "7d09786d1c07",
-    "title": "Luigi Mangione sentenced to 35 years in prison in killing of UnitedHealthcare CEO",
-    "country": "United States",
-    "city": "New York",
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-18T21:45:18+00:00"
    }
   ]
  }
