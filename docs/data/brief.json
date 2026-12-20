@@ -1,27 +1,205 @@
 {
- "generated": "2026-12-20T05:00:42.173919+00:00",
+ "generated": "2026-12-20T10:50:27.973924+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 39,
-  "3": 23,
+  "2": 46,
+  "3": 25,
   "4": 6,
   "5": 0
  },
- "watch_hits": [],
+ "watch_hits": [
+  "64e2edb63afb"
+ ],
  "regions": {
-  "Latin America & Caribbean": [
+  "Eastern Europe": [
    {
-    "id": "5bea27e7dfa2",
-    "title": "Several dead and many missing after floods in Ecuador",
-    "country": "Ecuador",
+    "id": "f057534c9d04",
+    "title": "Live: Russian strikes kill four in Ukraine's Zaporizhzhia, Zelensky says",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-20T06:45:19+00:00"
+   },
+   {
+    "id": "8ee736a27206",
+    "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "terrorism",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-19T15:59:59+00:00"
+   },
+   {
+    "id": "50870f06cd6e",
+    "title": "Russian attacks kill seven, injure at least 88 across Ukraine, with 65 wounded in Zaporizhzhia Oblast alone",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-20T10:13:04+00:00"
+   },
+   {
+    "id": "49548e32992c",
+    "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+    "country": "Russia",
+    "city": "Moscow",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-20T10:02:02+00:00"
+   },
+   {
+    "id": "22a085a3b198",
+    "title": "General Staff: Russia has lost 1,696,624 troops in Ukraine since Feb. 24, 2022",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-20T07:48:35+00:00"
+   },
+   {
+    "id": "e8978e42f38b",
+    "title": "Russian airstrikes kill 3, injure 20 in Zaporizhzhia",
+    "country": "Russia",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-20T01:53:14+00:00"
+   },
+   {
+    "id": "89d12520fd49",
+    "title": "Raving in the face of war: Inside Ukraine’s wartime techno scene",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "unrest",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-19T22:56:56+00:00"
+   },
+   {
+    "id": "e72ba8e95534",
+    "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-19T20:47:00+00:00"
+   }
+  ],
+  "North America": [
+   {
+    "id": "c93502c9b1f7",
+    "title": "US strikes on alleged drug boats kill four people in Caribbean while three survive in Pacific",
+    "country": "United States",
+    "city": null,
+    "category": "terrorism",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-19T22:47:05+00:00"
+   },
+   {
+    "id": "8184a0e35691",
+    "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+    "country": "United States",
+    "city": null,
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-19T13:52:17+00:00"
+   }
+  ],
+  "Middle East & N. Africa": [
+   {
+    "id": "f55a8d215855",
+    "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
+    "country": "Turkey",
     "city": null,
     "category": "hazard",
     "severity": 4,
-    "confidence": "B2",
-    "time": "2026-12-19T05:58:46+00:00"
+    "confidence": "A1",
+    "time": "2026-12-19T21:57:25+00:00"
    },
+   {
+    "id": "07b0a8a7ce7f",
+    "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+    "country": "Saudi Arabia",
+    "city": null,
+    "category": "conflict",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-19T20:02:06+00:00"
+   },
+   {
+    "id": "4858ceb5b50e",
+    "title": "Military reinforcement arrives in Sudan's Gedaref after reported RSF drone strike",
+    "country": "Sudan",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-20T09:25:33+00:00"
+   },
+   {
+    "id": "dc91bea862e6",
+    "title": "Rhetoric vs reality: Israel’s new PR offensive",
+    "country": "Israel",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-20T09:08:59+00:00"
+   },
+   {
+    "id": "cd4784f4ca88",
+    "title": "Statement by OCHA Sudan on deadly drone strikes in Nyala",
+    "country": "Sudan",
+    "city": "Khartoum",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-20T09:02:03+00:00"
+   },
+   {
+    "id": "63591b642059",
+    "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+    "country": "Iran",
+    "city": "Tehran",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-20T00:00:26+00:00"
+   },
+   {
+    "id": "ac730996adf1",
+    "title": "M5.8 earthquake, 34 km ESE of Erciş, Turkey",
+    "country": "Turkey",
+    "city": null,
+    "category": "hazard",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-19T21:36:22.332000+00:00"
+   },
+   {
+    "id": "a9e60f67761f",
+    "title": "Israel imposes sweeping movement restrictions across West Bank",
+    "country": "Palestine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-19T20:52:16+00:00"
+   }
+  ],
+  "Latin America & Caribbean": [
    {
     "id": "fb9683750a02",
     "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
@@ -53,6 +231,16 @@
     "time": "2026-12-19T11:23:51+00:00"
    },
    {
+    "id": "d316fdc909d9",
+    "title": "M4.9 earthquake, 6 km E of Corinto, Nicaragua",
+    "country": "Nicaragua",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-20T05:48:14.452000+00:00"
+   },
+   {
     "id": "279ed6caeb4b",
     "title": "M4.8 earthquake, 43 km S of Guisa, Cuba",
     "country": "Cuba",
@@ -61,235 +249,19 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-20T00:32:44.682000+00:00"
-   },
-   {
-    "id": "f908bda56270",
-    "title": "M4.5 earthquake, 44 km SSE of Champerico, Guatemala",
-    "country": "Guatemala",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-19T05:42:53.637000+00:00"
-   },
-   {
-    "id": "c05f85dbf924",
-    "title": "Green earthquake (Magnitude 5.5M, Depth:35km) in Guatemala 19/12/2026 04:56 UTC, 950 thousand in MMI IV.",
-    "country": "Guatemala",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-19T05:16:58+00:00"
-   }
-  ],
-  "Middle East & N. Africa": [
-   {
-    "id": "f55a8d215855",
-    "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
-    "country": "Turkey",
-    "city": null,
-    "category": "hazard",
-    "severity": 4,
-    "confidence": "A1",
-    "time": "2026-12-19T21:57:25+00:00"
-   },
-   {
-    "id": "07b0a8a7ce7f",
-    "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-    "country": "Saudi Arabia",
-    "city": null,
-    "category": "conflict",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-19T20:02:06+00:00"
-   },
-   {
-    "id": "63591b642059",
-    "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
-    "country": "Iran",
-    "city": "Tehran",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-20T00:00:26+00:00"
-   },
-   {
-    "id": "ac730996adf1",
-    "title": "M5.8 earthquake, 34 km ESE of Erciş, Turkey",
-    "country": "Turkey",
-    "city": null,
-    "category": "hazard",
-    "severity": 3,
-    "confidence": "A1",
-    "time": "2026-12-19T21:36:22.332000+00:00"
-   },
-   {
-    "id": "a9e60f67761f",
-    "title": "Israel imposes sweeping movement restrictions across West Bank",
-    "country": "Palestine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-19T20:52:16+00:00"
-   },
-   {
-    "id": "7dafa548b43b",
-    "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
-    "country": "Yemen",
-    "city": "Sanaa",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-19T17:19:35+00:00"
-   },
-   {
-    "id": "84b315f9e95c",
-    "title": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
-    "country": "Israel",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-19T14:15:42+00:00"
-   },
-   {
-    "id": "524c2262bcc9",
-    "title": "Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire",
-    "country": "Israel",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-19T13:03:35+00:00"
-   }
-  ],
-  "Eastern Europe": [
-   {
-    "id": "8ee736a27206",
-    "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-    "country": "Ukraine",
-    "city": "Kyiv",
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-19T15:59:59+00:00"
-   },
-   {
-    "id": "e8978e42f38b",
-    "title": "Russian airstrikes kill 3, injure 20 in Zaporizhzhia",
-    "country": "Russia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-20T01:53:14+00:00"
-   },
-   {
-    "id": "89d12520fd49",
-    "title": "Raving in the face of war: Inside Ukraine’s wartime techno scene",
-    "country": "Ukraine",
-    "city": "Kyiv",
-    "category": "unrest",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-19T22:56:56+00:00"
-   },
-   {
-    "id": "e72ba8e95534",
-    "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-19T20:47:00+00:00"
-   },
-   {
-    "id": "1c2d9a3bb0f7",
-    "title": "Romanian F-16 pilots shoot down drone over Black Sea",
-    "country": "Russia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-19T17:20:59+00:00"
-   },
-   {
-    "id": "45b92e673a9a",
-    "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
-    "country": "Ukraine",
-    "city": null,
-    "category": "political",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-19T15:44:06+00:00"
-   },
-   {
-    "id": "e9a2dbb5f313",
-    "title": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters",
-    "country": "Romania",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-19T13:42:54+00:00"
-   },
-   {
-    "id": "a2bdc0c69901",
-    "title": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-19T13:21:25+00:00"
-   }
-  ],
-  "Sub-Saharan Africa": [
-   {
-    "id": "1189355e294f",
-    "title": "US says thousands of Somali refugees could be deported",
-    "country": "Somalia",
-    "city": null,
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-19T07:27:23+00:00"
-   },
-   {
-    "id": "f2adf0ba0f0e",
-    "title": "Green forest fire notification in Central African Republic, Sudan",
-    "country": "CAR",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-20T04:33:04+00:00"
-   },
-   {
-    "id": "4189edea28c3",
-    "title": "Green forest fire notification in Togo",
-    "country": "Togo",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-19T20:48:33+00:00"
-   },
-   {
-    "id": "e0599fc18ebe",
-    "title": "IMF unlocks 755 million dollars for DR Congo amid Ebola outbreak",
-    "country": "DRC",
-    "city": null,
-    "category": "health",
-    "severity": 2,
-    "confidence": "C4",
-    "time": "2026-12-19T14:25:39+00:00"
    }
   ],
   "South Asia": [
+   {
+    "id": "4e9525479538",
+    "title": "Bangladesh deploys thousands of security personnel after protest deaths",
+    "country": "Bangladesh",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-20T10:28:20+00:00"
+   },
    {
     "id": "bd4870b11f80",
     "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
@@ -331,48 +303,6 @@
     "time": "2026-12-19T22:00:39+00:00"
    }
   ],
-  "East & SE Asia": [
-   {
-    "id": "64cbcbc909e2",
-    "title": "M5.7 earthquake, 252 km SE of Masohi, Indonesia",
-    "country": "Indonesia",
-    "city": null,
-    "category": "hazard",
-    "severity": 3,
-    "confidence": "A1",
-    "time": "2026-12-19T06:03:01.622000+00:00"
-   },
-   {
-    "id": "12b8254446e2",
-    "title": "Japan pledges $3.5 billion World Bank 2027 budget support to Ukraine, Zelensky says",
-    "country": "Japan",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "C4",
-    "time": "2026-12-19T12:33:41+00:00"
-   },
-   {
-    "id": "1ebf6e27faf1",
-    "title": "M4.5 earthquake, 170 km ESE of Kimbe, Papua New Guinea",
-    "country": "Papua New Guinea",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-19T08:22:59.141000+00:00"
-   },
-   {
-    "id": "362fd5b5fc86",
-    "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Indonesia 19/12/2026 06:03 UTC, 20 thousand in MMI IV.",
-    "country": "Indonesia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-19T06:19:00+00:00"
-   }
-  ],
   "Western Europe": [
    {
     "id": "b2e4fc1bf711",
@@ -405,6 +335,16 @@
     "time": "2026-12-19T11:44:13+00:00"
    },
    {
+    "id": "20a093e65172",
+    "title": "Green flood alert in Italy",
+    "country": "Italy",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-20T10:06:47+00:00"
+   },
+   {
     "id": "3257614c9c24",
     "title": "Police fire tear gas as anti-government protests sweep France",
     "country": "France",
@@ -425,6 +365,16 @@
     "time": "2026-12-19T20:24:59+00:00"
    },
    {
+    "id": "b2c55be67050",
+    "title": "Police and courts crack down on France’s pre-Christmas protests",
+    "country": "France",
+    "city": "Paris",
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-19T19:19:10+00:00"
+   },
+   {
     "id": "a2cb2d52fa09",
     "title": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
     "country": "United Kingdom",
@@ -433,26 +383,90 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-19T16:46:55+00:00"
+   }
+  ],
+  "East & SE Asia": [
+   {
+    "id": "7d1bc22be7c0",
+    "title": "M4.9 earthquake, 146 km WSW of Ternate, Indonesia",
+    "country": "Indonesia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-20T08:16:55.179000+00:00"
    },
    {
-    "id": "71ffcd968448",
-    "title": "France deploys police and imposes restrictions ahead of cost of living protests",
-    "country": "France",
+    "id": "3cedf8a59d82",
+    "title": "M4.6 earthquake, 264 km W of Tual, Indonesia",
+    "country": "Indonesia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-20T04:49:09.350000+00:00"
+   },
+   {
+    "id": "12b8254446e2",
+    "title": "Japan pledges $3.5 billion World Bank 2027 budget support to Ukraine, Zelensky says",
+    "country": "Japan",
     "city": null,
     "category": "unrest",
     "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-19T14:08:11+00:00"
+    "confidence": "C4",
+    "time": "2026-12-19T12:33:41+00:00"
+   }
+  ],
+  "Sub-Saharan Africa": [
+   {
+    "id": "3698eb10f693",
+    "title": "Violence and insecurity driving Ebola outbreak, WHO chief warns",
+    "country": "DRC",
+    "city": null,
+    "category": "health",
+    "severity": 2,
+    "confidence": "C4",
+    "time": "2026-12-20T07:27:37+00:00"
    },
    {
-    "id": "ab15237e80bd",
-    "title": "France faces a new day of protests amid Christmas shopping rush",
-    "country": "France",
+    "id": "457c8c1d057a",
+    "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+    "country": "Kenya",
     "city": null,
-    "category": "unrest",
+    "category": "crime",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-19T10:18:49+00:00"
+    "time": "2026-12-20T06:00:59+00:00"
+   },
+   {
+    "id": "f2adf0ba0f0e",
+    "title": "Green forest fire notification in Central African Republic, Sudan",
+    "country": "CAR",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-20T04:33:04+00:00"
+   },
+   {
+    "id": "4189edea28c3",
+    "title": "Green forest fire notification in Togo",
+    "country": "Togo",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-19T20:48:33+00:00"
+   },
+   {
+    "id": "e0599fc18ebe",
+    "title": "IMF unlocks 755 million dollars for DR Congo amid Ebola outbreak",
+    "country": "DRC",
+    "city": null,
+    "category": "health",
+    "severity": 2,
+    "confidence": "C4",
+    "time": "2026-12-19T14:25:39+00:00"
    }
   ],
   "Oceania": [
@@ -515,18 +529,6 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-19T14:43:33.467000+00:00"
-   }
-  ],
-  "North America": [
-   {
-    "id": "8184a0e35691",
-    "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-    "country": "United States",
-    "city": null,
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-19T13:52:17+00:00"
    }
   ]
  }
