@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-20T23:07:32.774502+00:00",
+ "generated": "2026-12-21T02:05:31.358905+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 43,
-  "3": 26,
+  "2": 47,
+  "3": 25,
   "4": 5,
-  "5": 0
+  "5": 2
  },
  "watch_hits": [
   "510c5b6fab39",
@@ -17,6 +17,110 @@
   "64e2edb63afb"
  ],
  "regions": {
+  "Sub-Saharan Africa": [
+   {
+    "id": "eff7c5ea750f",
+    "title": "WHO chief concludes DR Congo visit with urgent appeal for peace to stop Ebola",
+    "country": "DRC",
+    "city": "Kinshasa",
+    "category": "health",
+    "severity": 5,
+    "confidence": "A1",
+    "time": "2026-12-20T23:40:57+00:00"
+   },
+   {
+    "id": "fb3cf792af7d",
+    "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+    "country": "DRC",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-20T17:39:17+00:00"
+   },
+   {
+    "id": "d6ebde2c81f3",
+    "title": "Republic of the Congo - Floods 2026: Likouala, and Brazzaville - DREF Operational Update (MDRCG030)",
+    "country": "Congo Republic",
+    "city": "Brazzaville",
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-21T00:32:56+00:00"
+   },
+   {
+    "id": "310d9db52360",
+    "title": "Chad: The relocation of refugees puts pressure on essential services in Metché camp",
+    "country": "Chad",
+    "city": null,
+    "category": "health",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-21T00:31:50+00:00"
+   },
+   {
+    "id": "0271b9eecb03",
+    "title": "Benin: Key Message Update - Harvests improve market supply; insecurity in north, high fuel costs limit food access (November 2026 - May 2027)",
+    "country": "Benin",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-20T23:38:21+00:00"
+   },
+   {
+    "id": "6344b4818b15",
+    "title": "23 members of Gambia's opposition arrested at rally",
+    "country": "Gambia",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "C4",
+    "time": "2026-12-20T11:21:26+00:00"
+   },
+   {
+    "id": "3698eb10f693",
+    "title": "Violence and insecurity driving Ebola outbreak, WHO chief warns",
+    "country": "DRC",
+    "city": null,
+    "category": "health",
+    "severity": 2,
+    "confidence": "C4",
+    "time": "2026-12-20T07:27:37+00:00"
+   },
+   {
+    "id": "457c8c1d057a",
+    "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+    "country": "Kenya",
+    "city": null,
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-20T06:00:59+00:00"
+   }
+  ],
+  "Central Asia": [
+   {
+    "id": "3ebc429223d7",
+    "title": "Disease Outbreak News: Middle East respiratory syndrome (MERS) – China",
+    "country": "Kazakhstan",
+    "city": null,
+    "category": "health",
+    "severity": 5,
+    "confidence": "A1",
+    "time": "2026-12-20T18:03:04+00:00"
+   },
+   {
+    "id": "3e92bf7750cd",
+    "title": "Kyrgyzstan bows to EU's crypto sanctions pressure, Ukraine says",
+    "country": "Kyrgyzstan",
+    "city": null,
+    "category": "political",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-20T12:20:02+00:00"
+   }
+  ],
   "Middle East & N. Africa": [
    {
     "id": "61aef6a28aa4",
@@ -49,6 +153,36 @@
     "time": "2026-12-20T10:17:00+00:00"
    },
    {
+    "id": "7f7d7816a731",
+    "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+    "country": "Iran",
+    "city": null,
+    "category": "political",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-21T00:00:00+00:00"
+   },
+   {
+    "id": "a8604c24b4ea",
+    "title": "oPt: Situational Analysis of Patients with Amputation in the Gaza Strip (December 2026)",
+    "country": "Israel",
+    "city": "Jerusalem",
+    "category": "hazard",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-20T23:45:26+00:00"
+   },
+   {
+    "id": "b62714f66dc3",
+    "title": "Response To Evacuated Families in Tripoli, Lebanon - DREF Final Report (MDRLB020)",
+    "country": "Libya",
+    "city": "Tripoli",
+    "category": "unrest",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-20T23:33:28+00:00"
+   },
+   {
     "id": "18d6447f473c",
     "title": "Who is Iran’s new oil minister, Hamid Bovard?",
     "country": "Iran",
@@ -67,36 +201,6 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-20T17:53:47+00:00"
-   },
-   {
-    "id": "510c5b6fab39",
-    "title": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
-    "country": "Lebanon",
-    "city": "Beirut",
-    "category": "unrest",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-20T15:37:00+00:00"
-   },
-   {
-    "id": "dd4de98b46fb",
-    "title": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
-    "country": "Palestine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-20T12:46:41+00:00"
-   },
-   {
-    "id": "927f7c848522",
-    "title": "Drone attack in Sudan kills 13 civilians, rights group says",
-    "country": "Sudan",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-20T12:33:11+00:00"
    }
   ],
   "Western Europe": [
@@ -265,6 +369,26 @@
     "time": "2026-12-20T15:29:28+00:00"
    },
    {
+    "id": "e2bb96a3a4ad",
+    "title": "Dominican Rep.: DOM: Epidemia - 12-2026 - Brote de dengue #2 (2026-12-20)",
+    "country": "Dominican Republic",
+    "city": "Santo Domingo",
+    "category": "health",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-21T00:36:20+00:00"
+   },
+   {
+    "id": "7efc79c5ade4",
+    "title": "M4.8 earthquake, 149 km NW of Puerto Villamil, Ecuador",
+    "country": "Ecuador",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-21T00:06:19.993000+00:00"
+   },
+   {
     "id": "d189bc417771",
     "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
     "country": "Haiti",
@@ -293,68 +417,6 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-20T05:48:14.452000+00:00"
-   },
-   {
-    "id": "279ed6caeb4b",
-    "title": "M4.8 earthquake, 43 km S of Guisa, Cuba",
-    "country": "Cuba",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-20T00:32:44.682000+00:00"
-   }
-  ],
-  "Sub-Saharan Africa": [
-   {
-    "id": "fb3cf792af7d",
-    "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
-    "country": "DRC",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-20T17:39:17+00:00"
-   },
-   {
-    "id": "6344b4818b15",
-    "title": "23 members of Gambia's opposition arrested at rally",
-    "country": "Gambia",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "C4",
-    "time": "2026-12-20T11:21:26+00:00"
-   },
-   {
-    "id": "3698eb10f693",
-    "title": "Violence and insecurity driving Ebola outbreak, WHO chief warns",
-    "country": "DRC",
-    "city": null,
-    "category": "health",
-    "severity": 2,
-    "confidence": "C4",
-    "time": "2026-12-20T07:27:37+00:00"
-   },
-   {
-    "id": "457c8c1d057a",
-    "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
-    "country": "Kenya",
-    "city": null,
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-20T06:00:59+00:00"
-   },
-   {
-    "id": "f2adf0ba0f0e",
-    "title": "Green forest fire notification in Central African Republic, Sudan",
-    "country": "CAR",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-20T04:33:04+00:00"
    }
   ],
   "East & SE Asia": [
@@ -399,18 +461,6 @@
     "time": "2026-12-20T04:49:09.350000+00:00"
    }
   ],
-  "Central Asia": [
-   {
-    "id": "3e92bf7750cd",
-    "title": "Kyrgyzstan bows to EU's crypto sanctions pressure, Ukraine says",
-    "country": "Kyrgyzstan",
-    "city": null,
-    "category": "political",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-20T12:20:02+00:00"
-   }
-  ],
   "South Asia": [
    {
     "id": "4e9525479538",
@@ -421,16 +471,6 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-20T10:28:20+00:00"
-   },
-   {
-    "id": "bd4870b11f80",
-    "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
-    "country": "Bangladesh",
-    "city": null,
-    "category": "unrest",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-19T23:46:30+00:00"
    },
    {
     "id": "6696423a6397",
@@ -453,19 +493,17 @@
     "time": "2026-12-20T04:01:03.646000+00:00"
    }
   ],
-  "North America": [
+  "Oceania": [
    {
-    "id": "d950b27da36c",
-    "title": "Four arrested in connection with fatal shooting of teen camping in Florida",
-    "country": "United States",
-    "city": null,
-    "category": "crime",
+    "id": "c6c54fb6d06b",
+    "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+    "country": "Australia",
+    "city": "Melbourne",
+    "category": "unrest",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-20T17:23:26+00:00"
-   }
-  ],
-  "Oceania": [
+    "time": "2026-12-21T01:18:53+00:00"
+   },
    {
     "id": "e4615c2ef361",
     "title": "M5.2 earthquake, 185 km NE of Neiafu, Tonga",
@@ -495,6 +533,18 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-20T02:27:23+00:00"
+   }
+  ],
+  "North America": [
+   {
+    "id": "d950b27da36c",
+    "title": "Four arrested in connection with fatal shooting of teen camping in Florida",
+    "country": "United States",
+    "city": null,
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-20T17:23:26+00:00"
    }
   ]
  }
