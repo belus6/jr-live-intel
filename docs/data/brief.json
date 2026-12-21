@@ -1,25 +1,54 @@
 {
- "generated": "2026-12-21T08:54:51.846216+00:00",
+ "generated": "2026-12-21T18:40:14.804668+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 50,
-  "3": 36,
-  "4": 5,
+  "2": 46,
+  "3": 26,
+  "4": 3,
   "5": 2
  },
  "watch_hits": [
   "92ea3a970672",
-  "510c5b6fab39",
-  "3d8ad3ad6f6e",
-  "694d952694b7",
+  "6452f9372f08",
   "dd56105ff172",
   "1e8c59bca234",
-  "c29c1090ff17",
-  "59e735ceea0e"
+  "c29c1090ff17"
  ],
  "regions": {
+  "North America": [
+   {
+    "id": "6e31faace287",
+    "title": "World: Three ways the strongest El Niño on record will threaten children in 2027",
+    "country": "United States",
+    "city": null,
+    "category": "health",
+    "severity": 5,
+    "confidence": "A1",
+    "time": "2026-12-21T13:03:04+00:00"
+   },
+   {
+    "id": "e2a148f3e76e",
+    "title": "3 people survive U.S. strike on boat in Eastern Pacific",
+    "country": "United States",
+    "city": null,
+    "category": "terrorism",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-21T09:51:22+00:00"
+   },
+   {
+    "id": "adb9684cd538",
+    "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+    "country": "Canada",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-21T00:28:22+00:00"
+   }
+  ],
   "Sub-Saharan Africa": [
    {
     "id": "eff7c5ea750f",
@@ -30,6 +59,16 @@
     "severity": 5,
     "confidence": "A1",
     "time": "2026-12-20T23:40:57+00:00"
+   },
+   {
+    "id": "09a723030c34",
+    "title": "Bee invasion brings Benin football match to a dramatic halt",
+    "country": "Benin",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-21T15:59:19+00:00"
    },
    {
     "id": "5d36361efbc2",
@@ -52,14 +91,34 @@
     "time": "2026-12-21T03:43:23+00:00"
    },
    {
-    "id": "fb3cf792af7d",
-    "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+    "id": "271f22a37624",
+    "title": "M4.9 earthquake, 28 km W of Liuli, Tanzania",
+    "country": "Tanzania",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-21T16:53:05.186000+00:00"
+   },
+   {
+    "id": "9ab802d0a2ce",
+    "title": "WHO chief warns DR Congo armed violence makes Ebola fight 'nearly impossible'",
     "country": "DRC",
     "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-20T17:39:17+00:00"
+    "category": "health",
+    "severity": 2,
+    "confidence": "C4",
+    "time": "2026-12-21T16:07:53+00:00"
+   },
+   {
+    "id": "e35627b20efc",
+    "title": "World: ICRC and Africa CDC highlight widening gap between law and reality for healthcare in conflict",
+    "country": "Ethiopia",
+    "city": "Addis Ababa",
+    "category": "health",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-21T13:54:00+00:00"
    },
    {
     "id": "1f0cc2779833",
@@ -70,58 +129,6 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-21T06:47:45+00:00"
-   },
-   {
-    "id": "f2bfe475822a",
-    "title": "Ebola treatment centres in DR Congo face increasing violence, workers warn",
-    "country": "DRC",
-    "city": null,
-    "category": "health",
-    "severity": 2,
-    "confidence": "C4",
-    "time": "2026-12-21T06:00:48+00:00"
-   },
-   {
-    "id": "3a226f632c2b",
-    "title": "NRC Somalia: Monthly Programme Update (November 2026)",
-    "country": "Somalia",
-    "city": null,
-    "category": "health",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-21T03:05:57+00:00"
-   },
-   {
-    "id": "a22ea7883f5c",
-    "title": "DR Congo: End-of-year mobility in the health zones affected by Ebola: What the last two end-of-year periods show, as a guide for this year - Based on privacy-secure analysis of mobile operator data from Vodacom Congo (DRC) (December 2026)",
-    "country": "DRC",
-    "city": "Kinshasa",
-    "category": "health",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-21T03:00:35+00:00"
-   }
-  ],
-  "Central Asia": [
-   {
-    "id": "3ebc429223d7",
-    "title": "Disease Outbreak News: Middle East respiratory syndrome (MERS) – China",
-    "country": "Kazakhstan",
-    "city": null,
-    "category": "health",
-    "severity": 5,
-    "confidence": "A1",
-    "time": "2026-12-20T18:03:04+00:00"
-   },
-   {
-    "id": "3e92bf7750cd",
-    "title": "Kyrgyzstan bows to EU's crypto sanctions pressure, Ukraine says",
-    "country": "Kyrgyzstan",
-    "city": null,
-    "category": "political",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-20T12:20:02+00:00"
    }
   ],
   "Middle East & N. Africa": [
@@ -136,44 +143,54 @@
     "time": "2026-12-21T07:41:45+00:00"
    },
    {
-    "id": "61aef6a28aa4",
-    "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
-    "country": "Israel",
+    "id": "6703a81a678c",
+    "title": "United Arab Emirates - Level 3: Reconsider Travel",
+    "country": "UAE",
     "city": null,
-    "category": "terrorism",
+    "category": "advisory",
     "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-20T18:37:44+00:00"
+    "confidence": "A1",
+    "time": "2026-12-21T00:00:00+00:00"
    },
    {
-    "id": "c3cc8892953d",
-    "title": "Jordan executes nine convicted of ‘terrorist’ crimes",
-    "country": "Jordan",
+    "id": "82cb67178220",
+    "title": "Sudan drone attack kills more than 40 civilians, says MSF",
+    "country": "Sudan",
     "city": null,
-    "category": "terrorism",
-    "severity": 4,
+    "category": "conflict",
+    "severity": 3,
     "confidence": "B3",
-    "time": "2026-12-20T16:39:47+00:00"
+    "time": "2026-12-21T15:48:12+00:00"
    },
    {
-    "id": "3d8ad3ad6f6e",
-    "title": "Hezbollah supporters set for show of force in major Beirut rally",
-    "country": "Lebanon",
-    "city": "Beirut",
-    "category": "unrest",
+    "id": "fb418c554fa2",
+    "title": "Iranian teen becomes symbol of defiance after pitch invasion",
+    "country": "Iran",
+    "city": null,
+    "category": "conflict",
     "severity": 3,
-    "confidence": "B1",
-    "time": "2026-12-20T10:35:48+00:00"
+    "confidence": "B3",
+    "time": "2026-12-21T13:31:00+00:00"
    },
    {
-    "id": "694d952694b7",
-    "title": "Hezbollah holds major rally in Beirut amid tensions with Lebanese government",
-    "country": "Lebanon",
-    "city": "Beirut",
-    "category": "unrest",
+    "id": "f05a2b0beca1",
+    "title": "Sudan: MSF condemns drone attack in Nyala that killed at least 43 people",
+    "country": "Sudan",
+    "city": null,
+    "category": "conflict",
     "severity": 3,
-    "confidence": "B1",
-    "time": "2026-12-20T10:17:00+00:00"
+    "confidence": "A1",
+    "time": "2026-12-21T13:24:30+00:00"
+   },
+   {
+    "id": "40b1fc0e05c5",
+    "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
+    "country": "Sudan",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-21T12:00:00+00:00"
    },
    {
     "id": "92ea3a970672",
@@ -194,81 +211,49 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-21T03:15:25+00:00"
-   },
-   {
-    "id": "7f7d7816a731",
-    "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
-    "country": "Iran",
-    "city": null,
-    "category": "political",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-21T00:00:00+00:00"
-   }
-  ],
-  "Western Europe": [
-   {
-    "id": "3408cf20a8d0",
-    "title": "France holds teens on terror charges over suspected plot against hard-left",
-    "country": "France",
-    "city": null,
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-20T15:35:27+00:00"
-   },
-   {
-    "id": "6891a1bba6c5",
-    "title": "Foiled attack targeted political figures and media outlets, French interior minister Nuñez says",
-    "country": "France",
-    "city": null,
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-20T13:32:18+00:00"
-   },
-   {
-    "id": "8b14123d4ad0",
-    "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
-    "country": "United Kingdom",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-20T19:53:55+00:00"
-   },
-   {
-    "id": "73401a901cf4",
-    "title": "Le Pen says she wouldn't cut all Ukraine aid if elected, but rules out new financial commitments",
-    "country": "France",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "C4",
-    "time": "2026-12-20T15:52:59+00:00"
-   },
-   {
-    "id": "5665c4fdadc0",
-    "title": "73,000 people rallied across France amid heavy police presence",
-    "country": "France",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-20T11:11:09+00:00"
-   },
-   {
-    "id": "20a093e65172",
-    "title": "Green flood alert in Italy",
-    "country": "Italy",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-20T10:06:47+00:00"
    }
   ],
   "Eastern Europe": [
+   {
+    "id": "97689239e083",
+    "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-21T13:49:18+00:00"
+   },
+   {
+    "id": "76f5ecc041e6",
+    "title": "Ukraine retakes another 100 square kilometers in Donbas, eliminates over 5,000 Russian troops in Operation Vivaldi, military says",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-21T10:28:31+00:00"
+   },
+   {
+    "id": "d838ee9d3584",
+    "title": "Ukraine's veterans affairs minister announces decision to join military amid calls for his resignation",
+    "country": "Ukraine",
+    "city": null,
+    "category": "political",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-21T09:42:48+00:00"
+   },
+   {
+    "id": "72d448820058",
+    "title": "Ukraine strikes Crimea bridge again",
+    "country": "Russia",
+    "city": "Moscow",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-21T09:26:57+00:00"
+   },
    {
     "id": "d6c48f642f8d",
     "title": "General Staff: Russia has lost 1,698,574 troops in Ukraine since Feb. 24, 2022",
@@ -308,91 +293,19 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-21T05:14:59+00:00"
-   },
-   {
-    "id": "8772b1bf230c",
-    "title": "Pope Leo XIV urges Russia, Ukraine to honor holiday ceasefires",
-    "country": "Russia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-21T02:25:42+00:00"
-   },
-   {
-    "id": "3ae59ecdbf19",
-    "title": "New German IRIS-T air defense system arrives in Ukraine, Zelensky says",
-    "country": "Ukraine",
-    "city": "Kyiv",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-20T17:31:06+00:00"
-   },
-   {
-    "id": "e82a225d6aee",
-    "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-20T14:12:40+00:00"
-   },
-   {
-    "id": "153ae7f558de",
-    "title": "'We need to hope for the best' — As Russian troops approach, Sloviansk residents cling to Christmas celebrations",
-    "country": "Russia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-20T11:29:32+00:00"
-   }
-  ],
-  "Oceania": [
-   {
-    "id": "abb9cf99e541",
-    "title": "Catastrophic bushfire conditions for parts of Australia with temperatures set to climb past 40C",
-    "country": "Australia",
-    "city": "Melbourne",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-21T06:12:59+00:00"
-   },
-   {
-    "id": "54bf0a234088",
-    "title": "M4.9 earthquake, 132 km NW of Neiafu, Tonga",
-    "country": "Tonga",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-21T01:48:45.915000+00:00"
-   },
-   {
-    "id": "c6c54fb6d06b",
-    "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
-    "country": "Australia",
-    "city": "Melbourne",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-21T01:18:53+00:00"
-   },
-   {
-    "id": "e4615c2ef361",
-    "title": "M5.2 earthquake, 185 km NE of Neiafu, Tonga",
-    "country": "Tonga",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-20T13:09:25.881000+00:00"
    }
   ],
   "East & SE Asia": [
+   {
+    "id": "6c6780789135",
+    "title": "North Korea’s growing nuclear and missile arsenal, visualised",
+    "country": "North Korea",
+    "city": "Pyongyang",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-21T12:12:28+00:00"
+   },
    {
     "id": "56a9c8cb4592",
     "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
@@ -404,14 +317,34 @@
     "time": "2026-12-21T04:34:18+00:00"
    },
    {
-    "id": "82e06276e72b",
-    "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
-    "country": "South Korea",
-    "city": "Seoul",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-20T15:55:49+00:00"
+    "id": "09fbe6429a20",
+    "title": "Philippines",
+    "country": "Philippines",
+    "city": null,
+    "category": "advisory",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-21T16:40:34+00:00"
+   },
+   {
+    "id": "d88c82a652f8",
+    "title": "Indonesia: ASEAN Weekly Disaster Update Week 51 | 14 - 20 December 2026",
+    "country": "Indonesia",
+    "city": "Jakarta",
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-21T12:37:15+00:00"
+   },
+   {
+    "id": "9d6f0cda970e",
+    "title": "M4.6 earthquake, 15 km S of Ōarai, Japan",
+    "country": "Japan",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-21T06:54:06.166000+00:00"
    },
    {
     "id": "475be96bcedf",
@@ -422,38 +355,38 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-21T04:11:00.728000+00:00"
-   },
-   {
-    "id": "57833e70dc26",
-    "title": "M4.7 earthquake, 60 km E of Madang, Papua New Guinea",
-    "country": "Papua New Guinea",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-20T10:40:22.785000+00:00"
    }
   ],
   "Latin America & Caribbean": [
    {
-    "id": "cac3665c5f05",
-    "title": "Cuba ‘ready for dialogue’, ambassador to UN says",
-    "country": "Cuba",
+    "id": "5d509f7d400b",
+    "title": "Escalating US threats against Cuba raise fears of surprise attack",
+    "country": "Venezuela",
     "city": null,
     "category": "conflict",
     "severity": 3,
     "confidence": "B3",
-    "time": "2026-12-20T17:46:07+00:00"
+    "time": "2026-12-21T10:00:31+00:00"
    },
    {
-    "id": "20d250b1382d",
-    "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
-    "country": "Cuba",
+    "id": "8e63d2791712",
+    "title": "The humanitarian response to the June 2026 earthquakes in Venezuela - Lessons for the current phase, the transition and the design of 2027 projects (November 2026)",
+    "country": "Venezuela",
+    "city": "Caracas",
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-21T13:47:46+00:00"
+   },
+   {
+    "id": "f38c81d60a99",
+    "title": "Deadly flooding in Ecuador",
+    "country": "Ecuador",
     "city": null,
-    "category": "conflict",
-    "severity": 3,
+    "category": "hazard",
+    "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-20T15:29:28+00:00"
+    "time": "2026-12-21T13:06:11+00:00"
    },
    {
     "id": "50e2f67333be",
@@ -504,28 +437,60 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-21T00:36:20+00:00"
+   }
+  ],
+  "Oceania": [
+   {
+    "id": "abb9cf99e541",
+    "title": "Catastrophic bushfire conditions for parts of Australia with temperatures set to climb past 40C",
+    "country": "Australia",
+    "city": "Melbourne",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-21T06:12:59+00:00"
    },
    {
-    "id": "7efc79c5ade4",
-    "title": "M4.8 earthquake, 149 km NW of Puerto Villamil, Ecuador",
-    "country": "Ecuador",
+    "id": "a3bab66e81ff",
+    "title": "Australia’s third major summer heatwave brings catastrophic bushfire conditions not seen since black summer of 2019-20",
+    "country": "Australia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-21T14:00:39+00:00"
+   },
+   {
+    "id": "54bf0a234088",
+    "title": "M4.9 earthquake, 132 km NW of Neiafu, Tonga",
+    "country": "Tonga",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-21T00:06:19.993000+00:00"
+    "time": "2026-12-21T01:48:45.915000+00:00"
+   },
+   {
+    "id": "c6c54fb6d06b",
+    "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+    "country": "Australia",
+    "city": "Melbourne",
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-21T01:18:53+00:00"
    }
   ],
   "South Asia": [
    {
-    "id": "4e9525479538",
-    "title": "Bangladesh deploys thousands of security personnel after protest deaths",
-    "country": "Bangladesh",
+    "id": "ff305f36684f",
+    "title": "Nepal: Rasuwa Flood Situation Report No. 14 (As of 16 December 2026)",
+    "country": "Nepal",
     "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-20T10:28:20+00:00"
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-21T11:45:30+00:00"
    },
    {
     "id": "2b189971d290",
@@ -556,28 +521,18 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-21T03:30:45+00:00"
-   },
-   {
-    "id": "6696423a6397",
-    "title": "India cricket board says funds recovered after bank cyberattack",
-    "country": "India",
-    "city": null,
-    "category": "cyber",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-20T13:01:20+00:00"
    }
   ],
-  "North America": [
+  "Western Europe": [
    {
-    "id": "d950b27da36c",
-    "title": "Four arrested in connection with fatal shooting of teen camping in Florida",
-    "country": "United States",
+    "id": "8b14123d4ad0",
+    "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
+    "country": "United Kingdom",
     "city": null,
-    "category": "crime",
+    "category": "hazard",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-20T17:23:26+00:00"
+    "time": "2026-12-20T19:53:55+00:00"
    }
   ]
  }
