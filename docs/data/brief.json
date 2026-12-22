@@ -1,20 +1,19 @@
 {
- "generated": "2026-12-21T18:40:14.804668+00:00",
+ "generated": "2026-12-22T01:01:49.399553+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 46,
-  "3": 26,
-  "4": 3,
-  "5": 2
+  "2": 41,
+  "3": 32,
+  "4": 5,
+  "5": 1
  },
  "watch_hits": [
+  "52f21afa6e34",
   "92ea3a970672",
   "6452f9372f08",
-  "dd56105ff172",
-  "1e8c59bca234",
-  "c29c1090ff17"
+  "dd56105ff172"
  ],
  "regions": {
   "North America": [
@@ -37,28 +36,132 @@
     "severity": 4,
     "confidence": "B3",
     "time": "2026-12-21T09:51:22+00:00"
+   }
+  ],
+  "Western Europe": [
+   {
+    "id": "5f0a462a8498",
+    "title": "French hard left, far right protest at being kept in the dark about alleged terror plot",
+    "country": "France",
+    "city": null,
+    "category": "terrorism",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-21T21:46:20+00:00"
    },
    {
-    "id": "adb9684cd538",
-    "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
-    "country": "Canada",
+    "id": "8381f341691a",
+    "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
+    "country": "Spain",
     "city": null,
-    "category": "unrest",
+    "category": "cyber",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-21T00:28:22+00:00"
+    "time": "2026-12-21T20:27:31+00:00"
+   },
+   {
+    "id": "844378fd42e9",
+    "title": "Firefighters rescue 20 migrants trapped beneath bridge as floodwaters rise in northern Italy",
+    "country": "Italy",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "C4",
+    "time": "2026-12-21T19:25:32+00:00"
+   }
+  ],
+  "Middle East & N. Africa": [
+   {
+    "id": "9c26de640ed0",
+    "title": "Four people killed in drone attack on Iraq highway",
+    "country": "Iraq",
+    "city": null,
+    "category": "conflict",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-21T21:05:29+00:00"
+   },
+   {
+    "id": "6717ac9d4620",
+    "title": "Jordan executes nine convicted of terrorism offences",
+    "country": "Jordan",
+    "city": null,
+    "category": "terrorism",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-21T07:41:45+00:00"
+   },
+   {
+    "id": "331421c44806",
+    "title": "Sirens sound as Kuwait comes under Iranian attack",
+    "country": "Kuwait",
+    "city": "Kuwait City",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-22T00:20:07+00:00"
+   },
+   {
+    "id": "1047961d0cce",
+    "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+    "country": "Iraq",
+    "city": "Baghdad",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-22T00:00:00+00:00"
+   },
+   {
+    "id": "47c8d0757841",
+    "title": "Iraq condemns drone strike amid suspicion of assassination",
+    "country": "Iraq",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-21T23:38:01+00:00"
+   },
+   {
+    "id": "5e06a5d97894",
+    "title": "Iraq orders probe after ‘flagrant violation’ drone strike kills four",
+    "country": "Iraq",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-21T23:35:31+00:00"
+   },
+   {
+    "id": "b464ce6c2d2b",
+    "title": "Libya's Haftar steps aside for son, WHO chief urges ebola ceasefire [Africanews Today]",
+    "country": "Libya",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-21T18:01:24+00:00"
+   },
+   {
+    "id": "52f21afa6e34",
+    "title": "Macron calls for new force, Israeli withdrawal from Lebanon during UN peacekeeper visit",
+    "country": "Lebanon",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-21T16:13:33+00:00"
    }
   ],
   "Sub-Saharan Africa": [
    {
-    "id": "eff7c5ea750f",
-    "title": "WHO chief concludes DR Congo visit with urgent appeal for peace to stop Ebola",
-    "country": "DRC",
-    "city": "Kinshasa",
-    "category": "health",
-    "severity": 5,
-    "confidence": "A1",
-    "time": "2026-12-20T23:40:57+00:00"
+    "id": "e62c94155fd2",
+    "title": "Somalia accuses foreign powers of trying to undermine national security",
+    "country": "Somalia",
+    "city": null,
+    "category": "terrorism",
+    "severity": 4,
+    "confidence": "C4",
+    "time": "2026-12-21T19:23:21+00:00"
    },
    {
     "id": "09a723030c34",
@@ -91,6 +194,16 @@
     "time": "2026-12-21T03:43:23+00:00"
    },
    {
+    "id": "4b3a07613dd8",
+    "title": "Togo opposition calls nationwide protests over Bolloré corruption case",
+    "country": "Togo",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "C4",
+    "time": "2026-12-21T18:56:47+00:00"
+   },
+   {
     "id": "271f22a37624",
     "title": "M4.9 earthquake, 28 km W of Liuli, Tanzania",
     "country": "Tanzania",
@@ -119,101 +232,29 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-21T13:54:00+00:00"
-   },
-   {
-    "id": "1f0cc2779833",
-    "title": "Benin: Humanitarian Action for Children 2027 - West and Central Africa Region",
-    "country": "Benin",
-    "city": null,
-    "category": "health",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-21T06:47:45+00:00"
-   }
-  ],
-  "Middle East & N. Africa": [
-   {
-    "id": "6717ac9d4620",
-    "title": "Jordan executes nine convicted of terrorism offences",
-    "country": "Jordan",
-    "city": null,
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-21T07:41:45+00:00"
-   },
-   {
-    "id": "6703a81a678c",
-    "title": "United Arab Emirates - Level 3: Reconsider Travel",
-    "country": "UAE",
-    "city": null,
-    "category": "advisory",
-    "severity": 4,
-    "confidence": "A1",
-    "time": "2026-12-21T00:00:00+00:00"
-   },
-   {
-    "id": "82cb67178220",
-    "title": "Sudan drone attack kills more than 40 civilians, says MSF",
-    "country": "Sudan",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-21T15:48:12+00:00"
-   },
-   {
-    "id": "fb418c554fa2",
-    "title": "Iranian teen becomes symbol of defiance after pitch invasion",
-    "country": "Iran",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-21T13:31:00+00:00"
-   },
-   {
-    "id": "f05a2b0beca1",
-    "title": "Sudan: MSF condemns drone attack in Nyala that killed at least 43 people",
-    "country": "Sudan",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "A1",
-    "time": "2026-12-21T13:24:30+00:00"
-   },
-   {
-    "id": "40b1fc0e05c5",
-    "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
-    "country": "Sudan",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-21T12:00:00+00:00"
-   },
-   {
-    "id": "92ea3a970672",
-    "title": "Lebanon: Six months into ceasefire, 115,000 children still displaced as Israeli attacks continue",
-    "country": "Lebanon",
-    "city": "Beirut",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "A1",
-    "time": "2026-12-21T03:20:43+00:00"
-   },
-   {
-    "id": "06018396bfbd",
-    "title": "Live: France's Barrot enters Gaza briefly in a first for a foreign minister since war",
-    "country": "Israel",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-21T03:15:25+00:00"
    }
   ],
   "Eastern Europe": [
+   {
+    "id": "768639495e1e",
+    "title": "Zelensky approves new long-range strikes against Russia",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-21T19:43:47+00:00"
+   },
+   {
+    "id": "1a429d5a56f1",
+    "title": "Ukraine war latest: Ukraine's veterans affairs minister announces decision to join military amid calls for his resignation",
+    "country": "Poland",
+    "city": null,
+    "category": "political",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-21T18:56:54+00:00"
+   },
    {
     "id": "97689239e083",
     "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
@@ -273,91 +314,19 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-21T06:00:26+00:00"
-   },
-   {
-    "id": "21c0b646231e",
-    "title": "Drone attacks reported across southern Russia, Krasnodar advises children to stay home from school",
-    "country": "Russia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-21T05:45:28+00:00"
-   },
-   {
-    "id": "d2d6246e1914",
-    "title": "European investigators to help Serbia establish cause of deadly explosion",
-    "country": "Serbia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-21T05:14:59+00:00"
-   }
-  ],
-  "East & SE Asia": [
-   {
-    "id": "6c6780789135",
-    "title": "North Korea’s growing nuclear and missile arsenal, visualised",
-    "country": "North Korea",
-    "city": "Pyongyang",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-21T12:12:28+00:00"
-   },
-   {
-    "id": "56a9c8cb4592",
-    "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
-    "country": "Malaysia",
-    "city": null,
-    "category": "political",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-21T04:34:18+00:00"
-   },
-   {
-    "id": "09fbe6429a20",
-    "title": "Philippines",
-    "country": "Philippines",
-    "city": null,
-    "category": "advisory",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-21T16:40:34+00:00"
-   },
-   {
-    "id": "d88c82a652f8",
-    "title": "Indonesia: ASEAN Weekly Disaster Update Week 51 | 14 - 20 December 2026",
-    "country": "Indonesia",
-    "city": "Jakarta",
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-21T12:37:15+00:00"
-   },
-   {
-    "id": "9d6f0cda970e",
-    "title": "M4.6 earthquake, 15 km S of Ōarai, Japan",
-    "country": "Japan",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-21T06:54:06.166000+00:00"
-   },
-   {
-    "id": "475be96bcedf",
-    "title": "M4.5 earthquake, 85 km SSW of Finschhafen, Papua New Guinea",
-    "country": "Papua New Guinea",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-21T04:11:00.728000+00:00"
    }
   ],
   "Latin America & Caribbean": [
+   {
+    "id": "dc5cfe346c1f",
+    "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+    "country": "Chile",
+    "city": "Santiago",
+    "category": "political",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-21T16:32:03+00:00"
+   },
    {
     "id": "5d509f7d400b",
     "title": "Escalating US threats against Cuba raise fears of surprise attack",
@@ -427,16 +396,88 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-21T03:25:56+00:00"
+   }
+  ],
+  "East & SE Asia": [
+   {
+    "id": "6c6780789135",
+    "title": "North Korea’s growing nuclear and missile arsenal, visualised",
+    "country": "North Korea",
+    "city": "Pyongyang",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-21T12:12:28+00:00"
    },
    {
-    "id": "e2bb96a3a4ad",
-    "title": "Dominican Rep.: DOM: Epidemia - 12-2026 - Brote de dengue #2 (2026-12-20)",
-    "country": "Dominican Republic",
-    "city": "Santo Domingo",
-    "category": "health",
+    "id": "186c3f4606b5",
+    "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
+    "country": "China",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-21T12:00:00+00:00"
+   },
+   {
+    "id": "56a9c8cb4592",
+    "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
+    "country": "Malaysia",
+    "city": null,
+    "category": "political",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-21T04:34:18+00:00"
+   },
+   {
+    "id": "3495030861ae",
+    "title": "M5.1 earthquake, Izu Islands, Japan region",
+    "country": "Japan",
+    "city": null,
+    "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-21T00:36:20+00:00"
+    "time": "2026-12-21T18:55:31.717000+00:00"
+   },
+   {
+    "id": "50beb125b001",
+    "title": "M4.6 earthquake, 136 km S of Dampit, Indonesia",
+    "country": "Indonesia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-21T16:56:42.307000+00:00"
+   },
+   {
+    "id": "09fbe6429a20",
+    "title": "Philippines",
+    "country": "Philippines",
+    "city": null,
+    "category": "advisory",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-21T16:40:34+00:00"
+   },
+   {
+    "id": "d88c82a652f8",
+    "title": "Indonesia: ASEAN Weekly Disaster Update Week 51 | 14 - 20 December 2026",
+    "country": "Indonesia",
+    "city": "Jakarta",
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-21T12:37:15+00:00"
+   },
+   {
+    "id": "9d6f0cda970e",
+    "title": "M4.6 earthquake, 15 km S of Ōarai, Japan",
+    "country": "Japan",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-21T06:54:06.166000+00:00"
    }
   ],
   "Oceania": [
@@ -449,6 +490,16 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-21T06:12:59+00:00"
+   },
+   {
+    "id": "6d328125861b",
+    "title": "Sydney woman charged with domestic violence murder over death of one-year-old",
+    "country": "Australia",
+    "city": "Sydney",
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-21T20:43:50+00:00"
    },
    {
     "id": "a3bab66e81ff",
@@ -521,18 +572,6 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-21T03:30:45+00:00"
-   }
-  ],
-  "Western Europe": [
-   {
-    "id": "8b14123d4ad0",
-    "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
-    "country": "United Kingdom",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-20T19:53:55+00:00"
    }
   ]
  }
