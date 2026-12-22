@@ -1,18 +1,19 @@
 {
- "generated": "2026-12-22T15:19:00.020808+00:00",
+ "generated": "2026-12-22T20:58:32.675172+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 50,
-  "3": 40,
+  "2": 48,
+  "3": 45,
   "4": 4,
   "5": 2
  },
  "watch_hits": [
+  "53e454e3b6a1",
   "d8c01c12f1ec",
   "80d64011a975",
-  "52f21afa6e34"
+  "63a73636fcba"
  ],
  "regions": {
   "Sub-Saharan Africa": [
@@ -37,16 +38,6 @@
     "time": "2026-12-22T05:34:58+00:00"
    },
    {
-    "id": "e62c94155fd2",
-    "title": "Somalia accuses foreign powers of trying to undermine national security",
-    "country": "Somalia",
-    "city": null,
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "C4",
-    "time": "2026-12-21T19:23:21+00:00"
-   },
-   {
     "id": "d8e4af7c344c",
     "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
     "country": "Kenya",
@@ -67,14 +58,14 @@
     "time": "2026-12-22T02:17:27+00:00"
    },
    {
-    "id": "09a723030c34",
-    "title": "Bee invasion brings Benin football match to a dramatic halt",
-    "country": "Benin",
+    "id": "c3b39abe8a08",
+    "title": "Madagascar Drought Assessment: DREF Operational (MDRMG028), 22 December 2026",
+    "country": "Madagascar",
     "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-21T15:59:19+00:00"
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-22T13:59:28+00:00"
    },
    {
     "id": "468cb8c3be5c",
@@ -95,431 +86,29 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-22T11:40:09+00:00"
-   }
-  ],
-  "Middle East & N. Africa": [
-   {
-    "id": "4cabbb45f0c4",
-    "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
-    "country": "Kuwait",
-    "city": null,
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-22T13:27:25+00:00"
    },
    {
-    "id": "9c26de640ed0",
-    "title": "Four people killed in drone attack on Iraq highway",
-    "country": "Iraq",
-    "city": null,
-    "category": "conflict",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-21T21:05:29+00:00"
-   },
-   {
-    "id": "acf23e1aede1",
-    "title": "Eisenkot inherits a consensus on Israel’s enemies, not its friends",
-    "country": "Israel",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-22T14:37:56+00:00"
-   },
-   {
-    "id": "b96f80d8f7c0",
-    "title": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
-    "country": "Palestine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-22T13:58:00+00:00"
-   },
-   {
-    "id": "e0d0fbf0e62d",
-    "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
-    "country": "Iran",
-    "city": null,
-    "category": "political",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-22T13:45:41+00:00"
-   },
-   {
-    "id": "6a831125cca3",
-    "title": "Israeli drone strike kills three in central Gaza",
-    "country": "Palestine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-22T13:36:01+00:00"
-   },
-   {
-    "id": "223feaf1be71",
-    "title": "Iran's Guards claim missile strike on US military base in Kuwait",
-    "country": "Kuwait",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-22T12:56:27+00:00"
-   },
-   {
-    "id": "cb740d4f6c05",
-    "title": "Iran blames US for deadly drone strike in Iraq",
-    "country": "Iraq",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-22T12:47:13+00:00"
-   }
-  ],
-  "Western Europe": [
-   {
-    "id": "5f0a462a8498",
-    "title": "French hard left, far right protest at being kept in the dark about alleged terror plot",
-    "country": "France",
-    "city": null,
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-21T21:46:20+00:00"
-   },
-   {
-    "id": "6c1a037508c9",
-    "title": "Yemen: ICRC calls for protection of medical facilities as hostilities put strain on hospitals",
-    "country": "Switzerland",
-    "city": "Geneva",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "A1",
-    "time": "2026-12-22T13:46:41+00:00"
-   },
-   {
-    "id": "c7ff459acf58",
-    "title": "Yemen: NGOs call for urgent action to protect civilians as casualties reach highest levels in 9 years [EN/AR]",
-    "country": "Switzerland",
-    "city": "Geneva",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "A1",
-    "time": "2026-12-22T06:18:10+00:00"
-   },
-   {
-    "id": "2d4bd620f9c3",
-    "title": "Increasing data breaches in France",
-    "country": "France",
-    "city": null,
-    "category": "cyber",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-22T13:02:20+00:00"
-   },
-   {
-    "id": "7e81e35e68cb",
-    "title": "Green notification for tropical cyclone EIGHT-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0 (0 in Tropical Storm).",
-    "country": "France",
+    "id": "c76fc6d07e41",
+    "title": "Green flood alert in Democratic Republic of Congo",
+    "country": "DRC",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-22T08:20:34+00:00"
-   },
-   {
-    "id": "8381f341691a",
-    "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
-    "country": "Spain",
-    "city": null,
-    "category": "cyber",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-21T20:27:31+00:00"
-   },
-   {
-    "id": "844378fd42e9",
-    "title": "Firefighters rescue 20 migrants trapped beneath bridge as floodwaters rise in northern Italy",
-    "country": "Italy",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "C4",
-    "time": "2026-12-21T19:25:32+00:00"
-   }
-  ],
-  "Eastern Europe": [
-   {
-    "id": "3bce034a8938",
-    "title": "Ukraine's veterans affairs minister to resign after announcing plans to join the military, PM says",
-    "country": "Ukraine",
-    "city": null,
-    "category": "political",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-22T13:21:04+00:00"
-   },
-   {
-    "id": "f5da70316f01",
-    "title": "Ukraine's parliament clears central bank chief's resignation",
-    "country": "Ukraine",
-    "city": null,
-    "category": "political",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-22T13:06:16+00:00"
-   },
-   {
-    "id": "a449e6d30f83",
-    "title": "Ukraine more than doubles drone procurement over 2026",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-22T11:22:22+00:00"
-   },
-   {
-    "id": "5a7e4bbd86c6",
-    "title": "Ukraine successfully uses domestically produced ballistic missile against Russian military target for 1st time, Zelensky says",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-22T09:04:33+00:00"
-   },
-   {
-    "id": "b31d2e946cc2",
-    "title": "Russian attacks kill 7, injure 71 across Ukraine over past day as Russian forces launch 6 missile strikes on Zaporizhzhia Oblast",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-22T06:54:38+00:00"
-   },
-   {
-    "id": "a70e8a35f4a7",
-    "title": "‘We joke about dying while dancing’: How Kyiv’s techno scene helps Daryna live with war",
-    "country": "Ukraine",
-    "city": "Kyiv",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-22T06:16:48+00:00"
-   },
-   {
-    "id": "f7ef1d716f83",
-    "title": "General Staff: Russia has lost 1,700,473 troops in Ukraine since Feb. 24, 2022",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-22T06:13:44+00:00"
-   },
-   {
-    "id": "4c8bfa52ece7",
-    "title": "Humanitarian Action for Children 2027 - Ukraine",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "A1",
-    "time": "2026-12-22T05:24:54+00:00"
-   }
-  ],
-  "East & SE Asia": [
-   {
-    "id": "417c26ce9b32",
-    "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
-    "country": "South Korea",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-22T13:13:23+00:00"
-   },
-   {
-    "id": "9289bb2cc591",
-    "title": "Can West fend off North Korea's cryptocurrency hackers?",
-    "country": "North Korea",
-    "city": "Pyongyang",
-    "category": "cyber",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-22T14:39:00+00:00"
-   },
-   {
-    "id": "e8e5ec48e160",
-    "title": "Migrant recounts ordeal at traffickers’ detention camp on Thai island",
-    "country": "Thailand",
-    "city": null,
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-22T12:15:54+00:00"
-   },
-   {
-    "id": "b7bf30d6e705",
-    "title": "M5.0 earthquake, 111 km SW of Bandar Lampung, Indonesia",
-    "country": "Indonesia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-22T09:30:13.456000+00:00"
-   },
-   {
-    "id": "a6d106884a13",
-    "title": "Thailand",
-    "country": "Thailand",
-    "city": null,
-    "category": "advisory",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-22T09:22:57+00:00"
-   },
-   {
-    "id": "3495030861ae",
-    "title": "M5.1 earthquake, Izu Islands, Japan region",
-    "country": "Japan",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-21T18:55:31.717000+00:00"
-   },
-   {
-    "id": "50beb125b001",
-    "title": "M4.6 earthquake, 136 km S of Dampit, Indonesia",
-    "country": "Indonesia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-21T16:56:42.307000+00:00"
-   },
-   {
-    "id": "09fbe6429a20",
-    "title": "Philippines",
-    "country": "Philippines",
-    "city": null,
-    "category": "advisory",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-21T16:40:34+00:00"
-   }
-  ],
-  "North America": [
-   {
-    "id": "12193fb1772f",
-    "title": "Zelensky plans to call Trump about air defenses on Dec. 23",
-    "country": "United States",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-22T11:47:44+00:00"
-   },
-   {
-    "id": "a1e5878d4b71",
-    "title": "US pacific northwest hit by snowstorm",
-    "country": "United States",
-    "city": "Seattle",
-    "category": "transport",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-22T13:18:12+00:00"
-   },
-   {
-    "id": "36b5739de11e",
-    "title": "Green earthquake (Magnitude 5.5M, Depth:118.503km) in United States 21/12/2026 20:47 UTC, Few people affected in MMI III.",
-    "country": "United States",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-21T20:53:31+00:00"
-   }
-  ],
-  "Oceania": [
-   {
-    "id": "ab06366cc23c",
-    "title": "Emergency bushfire warning near Ballarat as fire flares again on Flinders Island and bushwalkers rescued",
-    "country": "Australia",
-    "city": null,
-    "category": "hazard",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-22T10:19:12+00:00"
-   },
-   {
-    "id": "f9b173b932f4",
-    "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
-    "country": "Australia",
-    "city": null,
-    "category": "cyber",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-22T13:10:33+00:00"
-   },
-   {
-    "id": "52f8227a9315",
-    "title": "Emergency bushfire warning near Ballarat as fire flares again on Flinders Island amid catastrophic conditions",
-    "country": "Australia",
-    "city": "Melbourne",
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-22T07:26:22+00:00"
-   },
-   {
-    "id": "b5203320bda5",
-    "title": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
-    "country": "Australia",
-    "city": null,
-    "category": "cyber",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-22T04:15:33+00:00"
-   },
-   {
-    "id": "3ff5e50ba3e1",
-    "title": "M4.7 earthquake, 56 km ESE of Neiafu, Tonga",
-    "country": "Tonga",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-22T03:46:50.062000+00:00"
-   },
-   {
-    "id": "ef8a73fcca7e",
-    "title": "Australia warns of growing cyberattack threat and increasingly sophisticated tactics",
-    "country": "Australia",
-    "city": null,
-    "category": "cyber",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-22T03:29:42+00:00"
-   },
-   {
-    "id": "6d328125861b",
-    "title": "Sydney woman charged with domestic violence murder over death of one-year-old",
-    "country": "Australia",
-    "city": "Sydney",
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-21T20:43:50+00:00"
+    "time": "2026-12-22T10:04:30+00:00"
    }
   ],
   "Latin America & Caribbean": [
+   {
+    "id": "a23cf9801c0f",
+    "title": "At least 23 killed in Peru landslide",
+    "country": "Peru",
+    "city": null,
+    "category": "hazard",
+    "severity": 4,
+    "confidence": "B2",
+    "time": "2026-12-22T18:15:00+00:00"
+   },
    {
     "id": "e4d3b8cfcf07",
     "title": "Afghanistan: La situación en el Afganistán y sus consecuencias para la paz y la seguridad internacionales - Informe del Secretario General (A/81/521–S/2026/960)",
@@ -531,14 +120,24 @@
     "time": "2026-12-22T04:03:49+00:00"
    },
    {
-    "id": "dc5cfe346c1f",
-    "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
-    "country": "Chile",
-    "city": "Santiago",
-    "category": "political",
-    "severity": 3,
+    "id": "21bba8285129",
+    "title": "IASC Gender Reference Group Advocacy Brief: Drawing on the Locally Led Earthquake Response in Venezuela",
+    "country": "Venezuela",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-22T20:44:15+00:00"
+   },
+   {
+    "id": "d53687390755",
+    "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+    "country": "Argentina",
+    "city": null,
+    "category": "crime",
+    "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-21T16:32:03+00:00"
+    "time": "2026-12-22T15:57:53+00:00"
    },
    {
     "id": "8b94d3efa9d2",
@@ -579,26 +178,428 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-22T04:45:11+00:00"
+   }
+  ],
+  "Middle East & N. Africa": [
+   {
+    "id": "4cabbb45f0c4",
+    "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
+    "country": "Kuwait",
+    "city": null,
+    "category": "terrorism",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-22T13:27:25+00:00"
    },
    {
-    "id": "d0b9d901e4d5",
-    "title": "M4.5 earthquake, 53 km WSW of Carahue, Chile",
-    "country": "Chile",
+    "id": "9c26de640ed0",
+    "title": "Four people killed in drone attack on Iraq highway",
+    "country": "Iraq",
+    "city": null,
+    "category": "conflict",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-21T21:05:29+00:00"
+   },
+   {
+    "id": "ef771cd09229",
+    "title": "Can the war in Sudan widen into a regional conflict?",
+    "country": "Sudan",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-22T19:40:30+00:00"
+   },
+   {
+    "id": "db0dabad91c8",
+    "title": "Israeli attacks kill five Palestinians across Gaza",
+    "country": "Palestine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-22T17:15:14+00:00"
+   },
+   {
+    "id": "53e454e3b6a1",
+    "title": "Lebanon: French president has vowed to support government",
+    "country": "Lebanon",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-22T17:12:37+00:00"
+   },
+   {
+    "id": "3d259237aa45",
+    "title": "Houthis and Yemen government trade blame after strike kills 17",
+    "country": "Yemen",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-22T17:11:51+00:00"
+   },
+   {
+    "id": "d20417bee664",
+    "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+    "country": "Iran",
+    "city": "Tehran",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-22T16:35:18+00:00"
+   },
+   {
+    "id": "acf23e1aede1",
+    "title": "Eisenkot inherits a consensus on Israel’s enemies, not its friends",
+    "country": "Israel",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-22T14:37:56+00:00"
+   }
+  ],
+  "Western Europe": [
+   {
+    "id": "5f0a462a8498",
+    "title": "French hard left, far right protest at being kept in the dark about alleged terror plot",
+    "country": "France",
+    "city": null,
+    "category": "terrorism",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-21T21:46:20+00:00"
+   },
+   {
+    "id": "6c1a037508c9",
+    "title": "Yemen: ICRC calls for protection of medical facilities as hostilities put strain on hospitals",
+    "country": "Switzerland",
+    "city": "Geneva",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-22T13:46:41+00:00"
+   },
+   {
+    "id": "c7ff459acf58",
+    "title": "Yemen: NGOs call for urgent action to protect civilians as casualties reach highest levels in 9 years [EN/AR]",
+    "country": "Switzerland",
+    "city": "Geneva",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-22T06:18:10+00:00"
+   },
+   {
+    "id": "783ce23ce077",
+    "title": "Met launches murder inquiry after 17-year-old found with stab wounds after car crash",
+    "country": "United Kingdom",
+    "city": "London",
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-22T18:28:05+00:00"
+   },
+   {
+    "id": "3579fdd61d42",
+    "title": "M5.4 earthquake, 120 km S of Akureyri, Iceland",
+    "country": "Iceland",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-22T02:20:41.181000+00:00"
+    "time": "2026-12-22T17:43:31.332000+00:00"
    },
    {
-    "id": "b81a60a934db",
-    "title": "Green forest fire notification in Brazil",
-    "country": "Brazil",
+    "id": "e4eb35708c2e",
+    "title": "M4.8 earthquake, 2 km WNW of Agrón, Spain",
+    "country": "Spain",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-22T00:13:32+00:00"
+    "time": "2026-12-22T16:32:35.699000+00:00"
+   },
+   {
+    "id": "2d4bd620f9c3",
+    "title": "Increasing data breaches in France",
+    "country": "France",
+    "city": null,
+    "category": "cyber",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-22T13:02:20+00:00"
+   },
+   {
+    "id": "7e81e35e68cb",
+    "title": "Green notification for tropical cyclone EIGHT-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0 (0 in Tropical Storm).",
+    "country": "France",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-22T08:20:34+00:00"
+   }
+  ],
+  "Eastern Europe": [
+   {
+    "id": "2f78147132fa",
+    "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+    "country": "Russia",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B2",
+    "time": "2026-12-22T15:18:27+00:00"
+   },
+   {
+    "id": "a0cd37899238",
+    "title": "What we know about Ukraine's new ballistic missile",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-22T20:04:03+00:00"
+   },
+   {
+    "id": "2e230a6dcd1a",
+    "title": "Trump's peace push is giving Putin more reasons to keep fighting",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-22T19:10:16+00:00"
+   },
+   {
+    "id": "b2ffa6e70dc6",
+    "title": "Ukraine war latest: Zaporizhzhia attacks intensify as Zelensky calls Trump for more air defense",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-22T19:08:18+00:00"
+   },
+   {
+    "id": "4b4925726529",
+    "title": "Russian evening drone attack on Kyiv injures 3, residents rescued from building",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-22T18:23:29+00:00"
+   },
+   {
+    "id": "45ada9604a5e",
+    "title": "‘They want to destroy our memory’: Russia bombs 18th-century ships in Ukraine",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-22T15:48:05+00:00"
+   },
+   {
+    "id": "3bce034a8938",
+    "title": "Ukraine's veterans affairs minister to resign after announcing plans to join the military, PM says",
+    "country": "Ukraine",
+    "city": null,
+    "category": "political",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-22T13:21:04+00:00"
+   },
+   {
+    "id": "f5da70316f01",
+    "title": "Ukraine's parliament clears central bank chief's resignation",
+    "country": "Ukraine",
+    "city": null,
+    "category": "political",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-22T13:06:16+00:00"
+   }
+  ],
+  "Oceania": [
+   {
+    "id": "ff7433cd4fa0",
+    "title": "Emergency bushfire warning near Ballarat as bushwalkers rescued from Tasman national park",
+    "country": "Australia",
+    "city": null,
+    "category": "hazard",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-22T15:19:34+00:00"
+   },
+   {
+    "id": "ab06366cc23c",
+    "title": "Emergency bushfire warning near Ballarat as fire flares again on Flinders Island and bushwalkers rescued",
+    "country": "Australia",
+    "city": null,
+    "category": "hazard",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-22T10:19:12+00:00"
+   },
+   {
+    "id": "31337640437e",
+    "title": "M5.2 earthquake, 229 km SE of Hihifo, Tonga",
+    "country": "Tonga",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-22T20:21:08.767000+00:00"
+   },
+   {
+    "id": "e857b8c12dc9",
+    "title": "Cool change brings some relief as Australia’s Christmas Day weather forecast comes into focus",
+    "country": "Australia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-22T19:59:35+00:00"
+   },
+   {
+    "id": "f9b173b932f4",
+    "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+    "country": "Australia",
+    "city": null,
+    "category": "cyber",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-22T13:10:33+00:00"
+   },
+   {
+    "id": "52f8227a9315",
+    "title": "Emergency bushfire warning near Ballarat as fire flares again on Flinders Island amid catastrophic conditions",
+    "country": "Australia",
+    "city": "Melbourne",
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-22T07:26:22+00:00"
+   },
+   {
+    "id": "b5203320bda5",
+    "title": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
+    "country": "Australia",
+    "city": null,
+    "category": "cyber",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-22T04:15:33+00:00"
+   },
+   {
+    "id": "3ff5e50ba3e1",
+    "title": "M4.7 earthquake, 56 km ESE of Neiafu, Tonga",
+    "country": "Tonga",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-22T03:46:50.062000+00:00"
+   }
+  ],
+  "East & SE Asia": [
+   {
+    "id": "417c26ce9b32",
+    "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+    "country": "South Korea",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-22T13:13:23+00:00"
+   },
+   {
+    "id": "7090ea79d114",
+    "title": "M4.5 earthquake, 46 km SW of Kandrian, Papua New Guinea",
+    "country": "Papua New Guinea",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-22T15:00:29.682000+00:00"
+   },
+   {
+    "id": "9289bb2cc591",
+    "title": "Can West fend off North Korea's cryptocurrency hackers?",
+    "country": "North Korea",
+    "city": "Pyongyang",
+    "category": "cyber",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-22T14:39:00+00:00"
+   },
+   {
+    "id": "e8e5ec48e160",
+    "title": "Migrant recounts ordeal at traffickers’ detention camp on Thai island",
+    "country": "Thailand",
+    "city": null,
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-22T12:15:54+00:00"
+   },
+   {
+    "id": "b7bf30d6e705",
+    "title": "M5.0 earthquake, 111 km SW of Bandar Lampung, Indonesia",
+    "country": "Indonesia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-22T09:30:13.456000+00:00"
+   },
+   {
+    "id": "a6d106884a13",
+    "title": "Thailand",
+    "country": "Thailand",
+    "city": null,
+    "category": "advisory",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-22T09:22:57+00:00"
+   }
+  ],
+  "North America": [
+   {
+    "id": "12193fb1772f",
+    "title": "Zelensky plans to call Trump about air defenses on Dec. 23",
+    "country": "United States",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-22T11:47:44+00:00"
+   },
+   {
+    "id": "c684258afe7b",
+    "title": "Millions of people in the US under risk of severe weather amid Christmas travel",
+    "country": "United States",
+    "city": "Seattle",
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-22T18:43:32+00:00"
+   },
+   {
+    "id": "a1e5878d4b71",
+    "title": "US pacific northwest hit by snowstorm",
+    "country": "United States",
+    "city": "Seattle",
+    "category": "transport",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-22T13:18:12+00:00"
    }
   ],
   "South Asia": [
