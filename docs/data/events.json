@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-23T07:18:38.645526+00:00",
+ "generated": "2026-12-23T15:04:22.925206+00:00",
  "sample": false,
- "count": 485,
+ "count": 477,
  "events": [
   {
    "title": "UNICEF Cameroon Humanitarian Flash Update No. 6 (Cholera Outbreak), 23 October to 18 December 2026",
@@ -200,34 +200,6 @@
    "watch": []
   },
   {
-   "title": "M7.1 earthquake, East of Hokkaido, Japan",
-   "summary": "Depth 80 km. Alert: yellow.",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
-   "time": "2026-12-18T12:54:45.853000+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Japan",
-   "city": null,
-   "lat": 44.0264,
-   "lon": 147.6085,
-   "severity": 5,
-   "sources": [
-    {
-     "name": "USGS earthquakes M4.5+",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-18T15:12:32.444118+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "c7de40cdac63",
-   "flag": "🇯🇵",
-   "region": "East & SE Asia",
-   "baseline": 1.07,
-   "watch": []
-  },
-  {
    "title": "Democratic Republic of the Congo | Kenya | Nigeria Weekly External Situation Report 30, Data as of 6 December 2026",
    "summary": "Countries: Democratic Republic of the Congo, Kenya, Nigeria Source: World Health Organization Please refer to the attached file. Event description The Bundibugyo virus disease (BVD) outbreak in the Democratic Republic of the Congo continues at a high and sustained level of transmission. During epidemiological week 49 (30 November – 6 December 2026), 474 confirmed cases and 302 confirmed deaths wer",
    "url": "https://reliefweb.int/report/democratic-republic-congo/democratic-republic-congo-kenya-nigeria-weekly-external-situation-report-30-data-6-december-2026",
@@ -365,6 +337,62 @@
    "flag": "🇦🇫",
    "region": "Middle East & N. Africa",
    "baseline": 4.8,
+   "watch": []
+  },
+  {
+   "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+   "summary": "",
+   "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
+   "time": "2026-12-23T13:35:13+00:00",
+   "tier": "B",
+   "category": "terrorism",
+   "country": "United States",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 4,
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "228de93eaaf0",
+   "flag": "🇺🇸",
+   "region": "North America",
+   "baseline": 1.97,
+   "watch": []
+  },
+  {
+   "title": "Dozens killed in second deadly mudslide in Peru in a week",
+   "summary": "",
+   "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+   "time": "2026-12-23T10:18:51+00:00",
+   "tier": "B",
+   "category": "hazard",
+   "country": "Peru",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 4,
+   "sources": [
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "38796d213bab",
+   "flag": "🇵🇪",
+   "region": "Latin America & Caribbean",
+   "baseline": 2.89,
    "watch": []
   },
   {
@@ -961,34 +989,6 @@
    "watch": []
   },
   {
-   "title": "US says thousands of Somali refugees could be deported",
-   "summary": "",
-   "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-   "time": "2026-12-19T07:27:23+00:00",
-   "tier": "B",
-   "category": "terrorism",
-   "country": "Somalia",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 4,
-   "sources": [
-    {
-     "name": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-19T14:29:44.745482+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "1189355e294f",
-   "flag": "🇸🇴",
-   "region": "Sub-Saharan Africa",
-   "baseline": 4.77,
-   "watch": []
-  },
-  {
    "title": "Several dead and many missing after floods in Ecuador",
    "summary": "",
    "url": "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador",
@@ -1192,31 +1192,242 @@
    "watch": []
   },
   {
-   "title": "Colombia",
-   "summary": "Removal of information about the the temporary deployment of security forces in the city of Cucuta (‘Warnings and Insurance’ page).",
-   "url": "https://www.gov.uk/foreign-travel-advice/colombia",
-   "time": "2026-11-23T10:55:23+00:00",
-   "tier": "A",
-   "category": "advisory",
-   "country": "Colombia",
-   "city": null,
+   "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+   "summary": "",
+   "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+   "time": "2026-12-23T14:08:12+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Ukraine",
+   "city": "Kyiv",
    "lat": null,
    "lon": null,
-   "severity": 4,
+   "severity": 3,
    "sources": [
     {
-     "name": "UK FCDO travel advice updates",
-     "url": "https://www.gov.uk/foreign-travel-advice/colombia",
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "fffb77f3659c",
+   "flag": "🇺🇦",
+   "region": "Eastern Europe",
+   "baseline": 3.63,
+   "watch": []
+  },
+  {
+   "title": "Massive Attacks Cut Heat, Power and Water Across Ukraine Before Christmas, Putting Children at Greater Risk",
+   "summary": "Country: Ukraine Source: World Vision KYIV, 23 December 2026 – Large-scale missile and drone attacks across Ukraine, just two days before Christmas, have disrupted electricity, heating and water supplies, further increasing the risks facing children during the winter. The strikes began overnight and continued into the day, hitting Kyiv and the Zaporizhzhia, Dnipropetrovsk, Odesa, Kharkiv, Poltava,",
+   "url": "https://reliefweb.int/report/ukraine/massive-attacks-cut-heat-power-and-water-across-ukraine-christmas-putting-children-greater-risk",
+   "time": "2026-12-23T13:44:35+00:00",
+   "tier": "A",
+   "category": "conflict",
+   "country": "Ukraine",
+   "city": "Kyiv",
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "ReliefWeb updates",
+     "url": "https://reliefweb.int/report/ukraine/massive-attacks-cut-heat-power-and-water-across-ukraine-christmas-putting-children-greater-risk",
      "tier": "A"
     }
    ],
-   "first_seen": "2026-11-29T09:28:36.967847+00:00",
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
    "confidence": "A1",
    "corroboration": 1,
-   "id": "43a87e4d4772",
-   "flag": "🇨🇴",
-   "region": "Latin America & Caribbean",
-   "baseline": 3.26,
+   "id": "add14005977f",
+   "flag": "🇺🇦",
+   "region": "Eastern Europe",
+   "baseline": 3.63,
+   "watch": []
+  },
+  {
+   "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
+   "summary": "",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169061",
+   "time": "2026-12-23T12:00:00+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Sudan",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169061",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "aff70afaae5f",
+   "flag": "🇸🇩",
+   "region": "Middle East & N. Africa",
+   "baseline": 4.76,
+   "watch": []
+  },
+  {
+   "title": "Russian attacks kill at least 15, injure 66 across Ukraine as mass attack continues ahead of Christmas ceasefire",
+   "summary": "",
+   "url": "https://kyivindependent.com/russian-attacks-kill-at-least-15-injure-66-across-ukraine-as-mass-attack-continues-ahead-of-christmas-ceasefire/",
+   "time": "2026-12-23T11:33:24+00:00",
+   "tier": "C",
+   "category": "conflict",
+   "country": "Ukraine",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russian-attacks-kill-at-least-15-injure-66-across-ukraine-as-mass-attack-continues-ahead-of-christmas-ceasefire/",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "4100ed1182bd",
+   "flag": "🇺🇦",
+   "region": "Eastern Europe",
+   "baseline": 3.63,
+   "watch": []
+  },
+  {
+   "title": "DR Congo: Forum des ONGI RDC: Humanitarian access and civilian protection must be guaranteed in South Kivu (December 18th 2026)",
+   "summary": "Country: Democratic Republic of the Congo Source: Forum des ONGI en RDC Please refer to the attached file. The International NGO Forum in the DRC (FONGI) is deeply concerned by the escalation of hostilities in South Kivu Province, in the eastern Democratic Republic of the Congo. According to OCHA, at least 156,000 people have been forcibly displaced by the fighting since 20 November 1 . With viole",
+   "url": "https://reliefweb.int/report/democratic-republic-congo/forum-des-ongi-rdc-humanitarian-access-and-civilian-protection-must-be-guaranteed-south-kivu-december-18th-2026",
+   "time": "2026-12-23T11:20:44+00:00",
+   "tier": "A",
+   "category": "conflict",
+   "country": "DRC",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "ReliefWeb updates",
+     "url": "https://reliefweb.int/report/democratic-republic-congo/forum-des-ongi-rdc-humanitarian-access-and-civilian-protection-must-be-guaranteed-south-kivu-december-18th-2026",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "17c6fcd27b4f",
+   "flag": "🇨🇩",
+   "region": "Sub-Saharan Africa",
+   "baseline": 4.69,
+   "watch": []
+  },
+  {
+   "title": "Are the US and Israel shifting strategy in the war on Iran?",
+   "summary": "",
+   "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
+   "time": "2026-12-23T10:07:28+00:00",
+   "tier": "B",
+   "category": "political",
+   "country": "Iran",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "cbd826a50282",
+   "flag": "🇮🇷",
+   "region": "Middle East & N. Africa",
+   "baseline": 4.58,
+   "watch": []
+  },
+  {
+   "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
+   "summary": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+   "time": "2026-12-23T09:22:23+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Ukraine",
+   "city": "Kyiv",
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+     "tier": "B"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce",
+     "tier": "B"
+    },
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+     "tier": "B"
+    },
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "B1",
+   "corroboration": 4,
+   "id": "9f8ef4d39246",
+   "flag": "🇺🇦",
+   "region": "Eastern Europe",
+   "baseline": 3.63,
+   "watch": []
+  },
+  {
+   "title": "General Staff: Russia has lost 1,702,011 troops in Ukraine since Feb. 24, 2022",
+   "summary": "",
+   "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-702-011-troops-in-ukraine-since-feb-24-2022/",
+   "time": "2026-12-23T07:47:32+00:00",
+   "tier": "C",
+   "category": "conflict",
+   "country": "Ukraine",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-702-011-troops-in-ukraine-since-feb-24-2022/",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "040ba0a19e17",
+   "flag": "🇺🇦",
+   "region": "Eastern Europe",
+   "baseline": 3.63,
    "watch": []
   },
   {
@@ -1301,6 +1512,34 @@
    "flag": "🇨🇺",
    "region": "Latin America & Caribbean",
    "baseline": 3.14,
+   "watch": []
+  },
+  {
+   "title": "Live: Zelensky blasts Russia's 'asinine evil', 'desire to destroy lives' after pre-ceasefire barrage",
+   "summary": "",
+   "url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
+   "time": "2026-12-23T00:52:58+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Russia",
+   "city": "Moscow",
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "590586ef8889",
+   "flag": "🇷🇺",
+   "region": "Eastern Europe",
+   "baseline": 4.39,
    "watch": []
   },
   {
@@ -3821,90 +4060,6 @@
    "watch": []
   },
   {
-   "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-   "summary": "",
-   "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-   "time": "2026-12-20T14:12:40+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "Ukraine",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "NPR World",
-     "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-20T15:57:31.886859+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "e82a225d6aee",
-   "flag": "🇺🇦",
-   "region": "Eastern Europe",
-   "baseline": 3.63,
-   "watch": []
-  },
-  {
-   "title": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
-   "summary": "",
-   "url": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss",
-   "time": "2026-12-20T12:46:41+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "Palestine",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-20T15:57:31.886859+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "dd4de98b46fb",
-   "flag": "🇵🇸",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.42,
-   "watch": []
-  },
-  {
-   "title": "Drone attack in Sudan kills 13 civilians, rights group says",
-   "summary": "",
-   "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
-   "time": "2026-12-20T12:33:11+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "Sudan",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-20T15:57:31.886859+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "927f7c848522",
-   "flag": "🇸🇩",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.76,
-   "watch": []
-  },
-  {
    "title": "Kyrgyzstan bows to EU's crypto sanctions pressure, Ukraine says",
    "summary": "",
    "url": "https://kyivindependent.com/kyrgyzstan-bows-to-eus-crypto-sanctions-pressure-ukraine-says/",
@@ -3930,258 +4085,6 @@
    "flag": "🇰🇬",
    "region": "Central Asia",
    "baseline": 3.0,
-   "watch": []
-  },
-  {
-   "title": "'We need to hope for the best' — As Russian troops approach, Sloviansk residents cling to Christmas celebrations",
-   "summary": "",
-   "url": "https://kyivindependent.com/we-need-to-hope-for-the-best-as-russian-troops-approach-sloviansk-residents-cling-to-christmas-celebrations/",
-   "time": "2026-12-20T11:29:32+00:00",
-   "tier": "C",
-   "category": "conflict",
-   "country": "Russia",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/we-need-to-hope-for-the-best-as-russian-troops-approach-sloviansk-residents-cling-to-christmas-celebrations/",
-     "tier": "C"
-    }
-   ],
-   "first_seen": "2026-12-20T15:57:31.886859+00:00",
-   "confidence": "C4",
-   "corroboration": 1,
-   "id": "153ae7f558de",
-   "flag": "🇷🇺",
-   "region": "Eastern Europe",
-   "baseline": 4.39,
-   "watch": []
-  },
-  {
-   "title": "Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires",
-   "summary": "",
-   "url": "https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge",
-   "time": "2026-12-20T10:45:35+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "Ukraine",
-   "city": "Kyiv",
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-20T15:57:31.886859+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "f05954ac9b7a",
-   "flag": "🇺🇦",
-   "region": "Eastern Europe",
-   "baseline": 3.63,
-   "watch": []
-  },
-  {
-   "title": "Bangladesh deploys thousands of security personnel after protest deaths",
-   "summary": "",
-   "url": "https://www.france24.com/en/bangladesh-deploys-thousands-of-security-personnel-after-protest-deaths",
-   "time": "2026-12-20T10:28:20+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "Bangladesh",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/bangladesh-deploys-thousands-of-security-personnel-after-protest-deaths",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-20T10:50:27.973924+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "4e9525479538",
-   "flag": "🇧🇩",
-   "region": "South Asia",
-   "baseline": 3.12,
-   "watch": []
-  },
-  {
-   "title": "Russian attacks kill seven, injure at least 88 across Ukraine, with 65 wounded in Zaporizhzhia Oblast alone",
-   "summary": "",
-   "url": "https://kyivindependent.com/russian-attacks-kill-seven-injure-at-least-88-across-ukraine-with-65-wounded-in-zaporizhzhia-oblast-alone/",
-   "time": "2026-12-20T10:13:04+00:00",
-   "tier": "C",
-   "category": "conflict",
-   "country": "Ukraine",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russian-attacks-kill-seven-injure-at-least-88-across-ukraine-with-65-wounded-in-zaporizhzhia-oblast-alone/",
-     "tier": "C"
-    }
-   ],
-   "first_seen": "2026-12-20T10:50:27.973924+00:00",
-   "confidence": "C4",
-   "corroboration": 1,
-   "id": "50870f06cd6e",
-   "flag": "🇺🇦",
-   "region": "Eastern Europe",
-   "baseline": 3.63,
-   "watch": []
-  },
-  {
-   "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
-   "summary": "",
-   "url": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea",
-   "time": "2026-12-20T10:02:02+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "Russia",
-   "city": "Moscow",
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-20T10:50:27.973924+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "49548e32992c",
-   "flag": "🇷🇺",
-   "region": "Eastern Europe",
-   "baseline": 4.39,
-   "watch": []
-  },
-  {
-   "title": "Military reinforcement arrives in Sudan's Gedaref after reported RSF drone strike",
-   "summary": "",
-   "url": "http://www.africanews.com/2026/12/20/military-reinforcement-arrives-in-sudans-gedaref-after-reported-rsf-drone-strike/",
-   "time": "2026-12-20T09:25:33+00:00",
-   "tier": "C",
-   "category": "conflict",
-   "country": "Sudan",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Africanews",
-     "url": "http://www.africanews.com/2026/12/20/military-reinforcement-arrives-in-sudans-gedaref-after-reported-rsf-drone-strike/",
-     "tier": "C"
-    }
-   ],
-   "first_seen": "2026-12-20T10:50:27.973924+00:00",
-   "confidence": "C4",
-   "corroboration": 1,
-   "id": "4858ceb5b50e",
-   "flag": "🇸🇩",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.76,
-   "watch": []
-  },
-  {
-   "title": "Rhetoric vs reality: Israel’s new PR offensive",
-   "summary": "",
-   "url": "https://www.aljazeera.com/video/the-listening-post/2026/12/20/rhetoric-vs-reality-israels-new-pr-offensive?traffic_source=rss",
-   "time": "2026-12-20T09:08:59+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "Israel",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/the-listening-post/2026/12/20/rhetoric-vs-reality-israels-new-pr-offensive?traffic_source=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-20T10:50:27.973924+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "dc91bea862e6",
-   "flag": "🇮🇱",
-   "region": "Middle East & N. Africa",
-   "baseline": 2.89,
-   "watch": []
-  },
-  {
-   "title": "Statement by OCHA Sudan on deadly drone strikes in Nyala",
-   "summary": "Country: Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. (Khartoum, 20 December 2026) OCHA is deeply alarmed by reports of deadly drone strikes on 19 December in Nyala, South Darfur State, that reportedly killed dozens of civilians and injured hundreds more. A drone strike hit a market in Derig displacement camp, while another reportedly kill",
-   "url": "https://reliefweb.int/report/sudan/statement-ocha-sudan-deadly-drone-strikes-nyala",
-   "time": "2026-12-20T09:02:03+00:00",
-   "tier": "A",
-   "category": "conflict",
-   "country": "Sudan",
-   "city": "Khartoum",
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "ReliefWeb updates",
-     "url": "https://reliefweb.int/report/sudan/statement-ocha-sudan-deadly-drone-strikes-nyala",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-20T10:50:27.973924+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "cd4784f4ca88",
-   "flag": "🇸🇩",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.76,
-   "watch": []
-  },
-  {
-   "title": "General Staff: Russia has lost 1,696,624 troops in Ukraine since Feb. 24, 2022",
-   "summary": "",
-   "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-696-624-troops-in-ukraine-since-feb-24-2022/",
-   "time": "2026-12-20T07:48:35+00:00",
-   "tier": "C",
-   "category": "conflict",
-   "country": "Ukraine",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-696-624-troops-in-ukraine-since-feb-24-2022/",
-     "tier": "C"
-    }
-   ],
-   "first_seen": "2026-12-20T10:50:27.973924+00:00",
-   "confidence": "C4",
-   "corroboration": 1,
-   "id": "22a085a3b198",
-   "flag": "🇺🇦",
-   "region": "Eastern Europe",
-   "baseline": 3.63,
    "watch": []
   },
   {
@@ -4750,87 +4653,771 @@
    "watch": []
   },
   {
-   "title": "Niger: Lawyers urge EU, ECOWAS to demand Bazoum’s release",
-   "summary": "",
-   "url": "http://www.africanews.com/2026/12/16/niger-lawyers-urge-eu-ecowas-to-demand-bazoums-release/",
-   "time": "2026-12-16T12:04:50+00:00",
-   "tier": "C",
-   "category": "political",
-   "country": "Niger",
+   "title": "DR Congo: République Démocratique du Congo - Épidémie de maladie à virus Ebola - Aperçu de la situation, semaine 51 - à la date du 20 décembre 2026",
+   "summary": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file.",
+   "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-epidemie-de-maladie-virus-ebola-apercu-de-la-situation-semaine-51-la-date-du-20-decembre-2026",
+   "time": "2026-12-23T14:56:02+00:00",
+   "tier": "A",
+   "category": "health",
+   "country": "DRC",
    "city": null,
    "lat": null,
    "lon": null,
-   "severity": 3,
+   "severity": 2,
    "sources": [
     {
-     "name": "Africanews",
-     "url": "http://www.africanews.com/2026/12/16/niger-lawyers-urge-eu-ecowas-to-demand-bazoums-release/",
-     "tier": "C"
+     "name": "ReliefWeb updates",
+     "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-epidemie-de-maladie-virus-ebola-apercu-de-la-situation-semaine-51-la-date-du-20-decembre-2026",
+     "tier": "A"
     }
    ],
-   "first_seen": "2026-12-16T19:51:39.844500+00:00",
-   "confidence": "C4",
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "A1",
    "corroboration": 1,
-   "id": "f3b22a760e4d",
-   "flag": "🇳🇪",
+   "id": "88fe6b0270a0",
+   "flag": "🇨🇩",
    "region": "Sub-Saharan Africa",
-   "baseline": 4.62,
+   "baseline": 4.69,
    "watch": []
   },
   {
-   "title": "Why have sanctions failed to make Iran and Russia back down?",
+   "title": "Different type of mpox on the rise in US, warns CDC",
    "summary": "",
-   "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/16/why-have-sanctions-failed-to-make-iran-and-russia-back-down?traffic_source=rss",
-   "time": "2026-12-16T09:43:27+00:00",
+   "url": "https://www.theguardian.com/us-news/2026/dec/23/new-mpox-strain-spreading-cdc",
+   "time": "2026-12-23T14:43:13+00:00",
    "tier": "B",
-   "category": "political",
+   "category": "health",
+   "country": "United States",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/us-news/2026/dec/23/new-mpox-strain-spreading-cdc",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "a9aeca71b6cf",
+   "flag": "🇺🇸",
+   "region": "North America",
+   "baseline": 1.97,
+   "watch": []
+  },
+  {
+   "title": "M5.0 earthquake, Southwest Indian Ridge",
+   "summary": "Depth 10 km. Alert: none.",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u837",
+   "time": "2026-12-23T14:38:22.906000+00:00",
+   "tier": "A",
+   "category": "hazard",
+   "country": "India",
+   "city": null,
+   "lat": -31.2604,
+   "lon": 58.4561,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "USGS earthquakes M4.5+",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u837",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "7a82af148aa5",
+   "flag": "🇮🇳",
+   "region": "South Asia",
+   "baseline": 2.54,
+   "watch": []
+  },
+  {
+   "title": "AfD ‘appoints convicted criminal as head of office’ in Saxony-Anhalt",
+   "summary": "",
+   "url": "https://www.theguardian.com/world/2026/dec/23/afd-saxony-anhalt-germany-bennet-bramer-felix-cassel-far-right",
+   "time": "2026-12-23T14:33:16+00:00",
+   "tier": "B",
+   "category": "unrest",
+   "country": "Germany",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/world/2026/dec/23/afd-saxony-anhalt-germany-bennet-bramer-felix-cassel-far-right",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "3533ab798e92",
+   "flag": "🇩🇪",
+   "region": "Western Europe",
+   "baseline": 1.07,
+   "watch": []
+  },
+  {
+   "title": "Drought is on going in Algeria",
+   "summary": "The Drought notification level is Green.",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1028333",
+   "time": "2026-12-23T14:18:29+00:00",
+   "tier": "A",
+   "category": "hazard",
+   "country": "Algeria",
+   "city": null,
+   "lat": 36.416,
+   "lon": 4.478,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "GDACS disaster alerts",
+     "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1028333",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "d40d1056b5e4",
+   "flag": "🇩🇿",
+   "region": "Middle East & N. Africa",
+   "baseline": 2.67,
+   "watch": []
+  },
+  {
+   "title": "Uganda",
+   "summary": "Updated link to Ugandan Ministry of Health guidance on information about precautionary measures in response to the Ebola outbreak in the region (‘Health’ page).",
+   "url": "https://www.gov.uk/foreign-travel-advice/uganda",
+   "time": "2026-12-23T13:56:57+00:00",
+   "tier": "A",
+   "category": "advisory",
+   "country": "Uganda",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "UK FCDO travel advice updates",
+     "url": "https://www.gov.uk/foreign-travel-advice/uganda",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "5730df7a0552",
+   "flag": "🇺🇬",
+   "region": "Sub-Saharan Africa",
+   "baseline": 3.45,
+   "watch": []
+  },
+  {
+   "title": "UNICEF Democratic Republic of the Congo Humanitarian Situation Report No. 6 – Ebola Outbreak (Bundibugyo Virus), 30 November 2026",
+   "summary": "Country: Democratic Republic of the Congo Source: UN Children's Fund Please refer to the attached file. Highlights Amid increasing insecurity, population displacement and restricted humanitarian access in several Ebola-affected provinces, UNICEF maintained an operational presence across 59 affected health zones, sustaining essential response activities through strengthened coordination, community-",
+   "url": "https://reliefweb.int/report/democratic-republic-congo/unicef-democratic-republic-congo-humanitarian-situation-report-no-6-ebola-outbreak-bundibugyo-virus-30-november-2026",
+   "time": "2026-12-23T13:51:26+00:00",
+   "tier": "A",
+   "category": "health",
+   "country": "DRC",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "ReliefWeb updates",
+     "url": "https://reliefweb.int/report/democratic-republic-congo/unicef-democratic-republic-congo-humanitarian-situation-report-no-6-ebola-outbreak-bundibugyo-virus-30-november-2026",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "1a16f9699876",
+   "flag": "🇨🇩",
+   "region": "Sub-Saharan Africa",
+   "baseline": 4.69,
+   "watch": []
+  },
+  {
+   "title": "DR Congo: Fighting threatens efforts to contain Ebola",
+   "summary": "",
+   "url": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-world-4025-rdf",
+   "time": "2026-12-23T13:41:00+00:00",
+   "tier": "B",
+   "category": "health",
+   "country": "DRC",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "Deutsche Welle",
+     "url": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-world-4025-rdf",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "ec2e4e864291",
+   "flag": "🇨🇩",
+   "region": "Sub-Saharan Africa",
+   "baseline": 4.69,
+   "watch": []
+  },
+  {
+   "title": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
+   "summary": "",
+   "url": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic",
+   "time": "2026-12-23T13:32:58+00:00",
+   "tier": "B",
+   "category": "hazard",
+   "country": "Serbia",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "fcf3dc5d6430",
+   "flag": "🇷🇸",
+   "region": "Eastern Europe",
+   "baseline": 2.13,
+   "watch": []
+  },
+  {
+   "title": "DR Congo: RD Congo : Situation humanitaire dans la province du Nord-Kivu – rapport de situation #12, 30 novembre 2026",
+   "summary": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Faits saillants Dans le territoire de Beni, les attaques contre les civils ont fait au moins 44 morts, et plus de 17 000 personnes déplacées ont été signalées dans la zone de santé de Mabalako ; Dans le territoire de Lubero, les affrontements ont contraint plu",
+   "url": "https://reliefweb.int/report/democratic-republic-congo/rd-congo-situation-humanitaire-dans-la-province-du-nord-kivu-rapport-de-situation-12-30-novembre-2026",
+   "time": "2026-12-23T13:14:06+00:00",
+   "tier": "A",
+   "category": "health",
+   "country": "DRC",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "ReliefWeb updates",
+     "url": "https://reliefweb.int/report/democratic-republic-congo/rd-congo-situation-humanitaire-dans-la-province-du-nord-kivu-rapport-de-situation-12-30-novembre-2026",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "b8be92fb2c38",
+   "flag": "🇨🇩",
+   "region": "Sub-Saharan Africa",
+   "baseline": 4.69,
+   "watch": []
+  },
+  {
+   "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
+   "summary": "",
+   "url": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
+   "time": "2026-12-23T12:48:31+00:00",
+   "tier": "B",
+   "category": "cyber",
+   "country": "United Kingdom",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "b124910ab4d7",
+   "flag": "🇬🇧",
+   "region": "Western Europe",
+   "baseline": 1.29,
+   "watch": []
+  },
+  {
+   "title": "Outcry as Mexican vampire author charged with inciting real-life murder",
+   "summary": "",
+   "url": "https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico",
+   "time": "2026-12-23T12:38:02+00:00",
+   "tier": "B",
+   "category": "crime",
+   "country": "Mexico",
+   "city": "Guadalajara",
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "f936c91aab1f",
+   "flag": "🇲🇽",
+   "region": "North America",
+   "baseline": 3.32,
+   "watch": []
+  },
+  {
+   "title": "Dozens of miners trapped in Bolivia after flash floods linked to El Niño",
+   "summary": "",
+   "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+   "time": "2026-12-23T12:33:43+00:00",
+   "tier": "B",
+   "category": "hazard",
+   "country": "Bolivia",
+   "city": "La Paz",
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "874b43edda57",
+   "flag": "🇧🇴",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.09,
+   "watch": []
+  },
+  {
+   "title": "Spain boycotts 2027 Eurovision song contest over Israel’s participation",
+   "summary": "",
+   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/23/spain-boycotts-2027-eurovision-song-contest-over-israel-participation",
+   "time": "2026-12-23T12:28:34+00:00",
+   "tier": "B",
+   "category": "unrest",
+   "country": "Spain",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/23/spain-boycotts-2027-eurovision-song-contest-over-israel-participation",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "4cddecb44f84",
+   "flag": "🇪🇸",
+   "region": "Western Europe",
+   "baseline": 1.39,
+   "watch": []
+  },
+  {
+   "title": "M4.5 earthquake, 33 km NE of Okhotsk, Russia",
+   "summary": "Depth 10 km. Alert: none.",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u82k",
+   "time": "2026-12-23T12:02:52.275000+00:00",
+   "tier": "A",
+   "category": "hazard",
+   "country": "Russia",
+   "city": null,
+   "lat": 59.5424,
+   "lon": 143.6868,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "USGS earthquakes M4.5+",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u82k",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "e57647cce53c",
+   "flag": "🇷🇺",
+   "region": "Eastern Europe",
+   "baseline": 4.39,
+   "watch": []
+  },
+  {
+   "title": "Green forest fire notification in Central African Republic, Chad",
+   "summary": "On 19/12/2026, a forest fire started in Central African Republic, Chad, until 22/12/2026.",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034717",
+   "time": "2026-12-23T12:01:26+00:00",
+   "tier": "A",
+   "category": "hazard",
+   "country": "CAR",
+   "city": null,
+   "lat": 8.135490454911812,
+   "lon": 18.18452212330186,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "GDACS disaster alerts",
+     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034717",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "aa5765c60608",
+   "flag": "🇨🇫",
+   "region": "Sub-Saharan Africa",
+   "baseline": 4.61,
+   "watch": []
+  },
+  {
+   "title": "Iran: Repression intensifies a year after protest crackdown",
+   "summary": "",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169062",
+   "time": "2026-12-23T12:00:00+00:00",
+   "tier": "B",
+   "category": "unrest",
    "country": "Iran",
    "city": null,
    "lat": null,
    "lon": null,
-   "severity": 3,
+   "severity": 2,
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/16/why-have-sanctions-failed-to-make-iran-and-russia-back-down?traffic_source=rss",
+     "name": "UN News",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169062",
      "tier": "B"
     }
    ],
-   "first_seen": "2026-12-16T09:58:15.921568+00:00",
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
    "confidence": "B3",
    "corroboration": 1,
-   "id": "ce93cf64ff60",
+   "id": "5515c8e0135e",
    "flag": "🇮🇷",
    "region": "Middle East & N. Africa",
    "baseline": 4.58,
    "watch": []
   },
   {
-   "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+   "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
    "summary": "",
-   "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
-   "time": "2026-12-16T07:38:40+00:00",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
+   "time": "2026-12-23T12:00:00+00:00",
    "tier": "B",
-   "category": "political",
-   "country": "Rwanda",
+   "category": "health",
+   "country": "Kenya",
    "city": null,
    "lat": null,
    "lon": null,
-   "severity": 3,
+   "severity": 2,
    "sources": [
     {
-     "name": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
+     "name": "UN News",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
      "tier": "B"
     }
    ],
-   "first_seen": "2026-12-16T19:51:39.844500+00:00",
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
    "confidence": "B3",
    "corroboration": 1,
-   "id": "0f1cd2d676ef",
-   "flag": "🇷🇼",
+   "id": "4b4a50c5ae9d",
+   "flag": "🇰🇪",
    "region": "Sub-Saharan Africa",
-   "baseline": 2.72,
+   "baseline": 2.97,
+   "watch": []
+  },
+  {
+   "title": "World: Help shape what works at scale: An open call for solutions to persistent humanitarian problems",
+   "summary": "Country: World Sources: ELRHA, International Rescue Committee Knowing what works is not always enough. Promising solutions often fail to reach people affected by crisis – not because they don't work, but because too many barriers stand between demonstrated potential and impact at scale. That is the challenge at the heart of HELIX, the Humanitarian What Works Centre. Jointly led by the Internationa",
+   "url": "https://reliefweb.int/report/world/help-shape-what-works-scale-open-call-solutions-persistent-humanitarian-problems",
+   "time": "2026-12-23T11:50:04+00:00",
+   "tier": "A",
+   "category": "health",
+   "country": "United Kingdom",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "ReliefWeb updates",
+     "url": "https://reliefweb.int/report/world/help-shape-what-works-scale-open-call-solutions-persistent-humanitarian-problems",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "907c0f0d374f",
+   "flag": "🇬🇧",
+   "region": "Western Europe",
+   "baseline": 1.29,
+   "watch": []
+  },
+  {
+   "title": "Bringing disease prevention closer to people: WHO’s 2026 community engagement achievements in Afghanistan",
+   "summary": "Country: Afghanistan Source: World Health Organization 22 December 2026, Kabul, Afghanistan – More than 146 000 people, nearly half of them women, received essential health information through WHO-supported community engagement activities in Afghanistan in 2026, while online awareness campaigns reached half a million people. In a country facing recurrent disease outbreaks, humanitarian emergencies",
+   "url": "https://reliefweb.int/report/afghanistan/bringing-disease-prevention-closer-people-whos-2026-community-engagement-achievements-afghanistan",
+   "time": "2026-12-23T11:44:04+00:00",
+   "tier": "A",
+   "category": "health",
+   "country": "Afghanistan",
+   "city": "Kabul",
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "ReliefWeb updates",
+     "url": "https://reliefweb.int/report/afghanistan/bringing-disease-prevention-closer-people-whos-2026-community-engagement-achievements-afghanistan",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "667947c1a87d",
+   "flag": "🇦🇫",
+   "region": "Middle East & N. Africa",
+   "baseline": 4.8,
+   "watch": []
+  },
+  {
+   "title": "GIEWS Country Brief: Democratic Republic of the Congo 23-December-2026",
+   "summary": "Country: Democratic Republic of the Congo Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. FOOD SECURITY SNAPSHOT • Cereal production affected by ongoing conflict and population displacements • Prices of maize and imported rice at high levels in 2026 • About 29 million people estimated to face acute food insecurity in late 2026 Cereal production af",
+   "url": "https://reliefweb.int/report/democratic-republic-congo/giews-country-brief-democratic-republic-congo-23-december-2026",
+   "time": "2026-12-23T11:33:50+00:00",
+   "tier": "A",
+   "category": "health",
+   "country": "DRC",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "ReliefWeb updates",
+     "url": "https://reliefweb.int/report/democratic-republic-congo/giews-country-brief-democratic-republic-congo-23-december-2026",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "680007e66ca0",
+   "flag": "🇨🇩",
+   "region": "Sub-Saharan Africa",
+   "baseline": 4.69,
+   "watch": []
+  },
+  {
+   "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+   "summary": "",
+   "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+   "time": "2026-12-23T11:09:01+00:00",
+   "tier": "B",
+   "category": "health",
+   "country": "Kenya",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+     "tier": "B"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "B2",
+   "corroboration": 2,
+   "id": "fb24ba07cc1b",
+   "flag": "🇰🇪",
+   "region": "Sub-Saharan Africa",
+   "baseline": 2.97,
+   "watch": []
+  },
+  {
+   "title": "World Bank Helps Bangladesh Improve Health Emergency Preparedness and Digital Connectivity",
+   "summary": "Country: Bangladesh Source: World Bank WASHINGTON, December 22, 2026 — The World Bank Group’s Board of Executive Directors today approved two projects totaling $378 million to help Bangladesh strengthen its capacity to detect and respond to health emergencies and improve broadband connectivity and access to digital public services. Both projects will create jobs. \"Stronger health systems and relia",
+   "url": "https://reliefweb.int/report/bangladesh/world-bank-helps-bangladesh-improve-health-emergency-preparedness-and-digital-connectivity",
+   "time": "2026-12-23T11:06:58+00:00",
+   "tier": "A",
+   "category": "health",
+   "country": "Bangladesh",
+   "city": "Dhaka",
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "ReliefWeb updates",
+     "url": "https://reliefweb.int/report/bangladesh/world-bank-helps-bangladesh-improve-health-emergency-preparedness-and-digital-connectivity",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "eacfd4844fea",
+   "flag": "🇧🇩",
+   "region": "South Asia",
+   "baseline": 3.12,
+   "watch": []
+  },
+  {
+   "title": "Sri Lanka",
+   "summary": "This travel advice has been reviewed for accuracy with changes made throughout, including Detention and prison sentences, Using cameras, binoculars and drones in secure areas, Religion, Road travel and Taxis and Tuk Tuks ('Safety and security' page).",
+   "url": "https://www.gov.uk/foreign-travel-advice/sri-lanka",
+   "time": "2026-12-23T10:26:40+00:00",
+   "tier": "A",
+   "category": "advisory",
+   "country": "Sri Lanka",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "UK FCDO travel advice updates",
+     "url": "https://www.gov.uk/foreign-travel-advice/sri-lanka",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "59a8c2706581",
+   "flag": "🇱🇰",
+   "region": "South Asia",
+   "baseline": 2.81,
+   "watch": []
+  },
+  {
+   "title": "M4.6 earthquake, 99 km E of La Tirana, Chile",
+   "summary": "Depth 123 km. Alert: none.",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u820",
+   "time": "2026-12-23T09:11:12.351000+00:00",
+   "tier": "A",
+   "category": "hazard",
+   "country": "Albania",
+   "city": null,
+   "lat": -20.3034,
+   "lon": -68.7062,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "USGS earthquakes M4.5+",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u820",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "d0fe05f06a74",
+   "flag": "🇦🇱",
+   "region": "Eastern Europe",
+   "baseline": 2.14,
+   "watch": []
+  },
+  {
+   "title": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
+   "summary": "",
+   "url": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
+   "time": "2026-12-23T08:10:13+00:00",
+   "tier": "B",
+   "category": "unrest",
+   "country": "Lebanon",
+   "city": "Beirut",
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
+     "tier": "B"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "B2",
+   "corroboration": 2,
+   "id": "d8b291870002",
+   "flag": "🇱🇧",
+   "region": "Middle East & N. Africa",
+   "baseline": 4.29,
+   "watch": [
+    "Field staff, Lebanon"
+   ]
+  },
+  {
+   "title": "M4.9 earthquake, south of the Fiji Islands",
+   "summary": "Depth 522 km. Alert: none.",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u81e",
+   "time": "2026-12-23T07:10:52.179000+00:00",
+   "tier": "A",
+   "category": "hazard",
+   "country": "Fiji",
+   "city": null,
+   "lat": -23.7772,
+   "lon": 179.9064,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "USGS earthquakes M4.5+",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u81e",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-23T15:04:22.925206+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "2a07afa35197",
+   "flag": "🇫🇯",
+   "region": "Oceania",
+   "baseline": 2.12,
    "watch": []
   },
   {
@@ -7426,34 +8013,6 @@
    "watch": []
   },
   {
-   "title": "More Food, More Jobs, More Hope: World Bank Expands Support for Sudanese Families",
-   "summary": "Country: Sudan Source: World Bank US$240 million in new and additional financing will help families meet urgent needs, support young people to earn a living, and help farmers restore food production. WASHINGTON, December 21, 2026 – For millions of families in Sudan, the ongoing conflict has made everyday life a struggle. Putting food on the table, caring for a young child, or earning enough to sup",
-   "url": "https://reliefweb.int/report/sudan/more-food-more-jobs-more-hope-world-bank-expands-support-sudanese-families",
-   "time": "2026-12-21T13:43:34+00:00",
-   "tier": "A",
-   "category": "unrest",
-   "country": "Sudan",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "ReliefWeb updates",
-     "url": "https://reliefweb.int/report/sudan/more-food-more-jobs-more-hope-world-bank-expands-support-sudanese-families",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-21T18:40:14.804668+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "a9a889d9f63f",
-   "flag": "🇸🇩",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.76,
-   "watch": []
-  },
-  {
    "title": "oPt: Gaza: Where winter flooding turns wastewater into a serious public health hazard",
    "summary": "Country: occupied Palestinian territory Source: International Committee of the Red Cross Palestinians in Gaza live surrounded by wastewater. It makes people ill. Heavy rains and winter flooding only make it worse. For communities to live in health and with dignity, they need more than temporary fixes – they need sustainable solutions. Dr Nesma Kuhail is speaking from Gaza City’s Sheikh Radwan Clin",
    "url": "https://reliefweb.int/report/occupied-palestinian-territory/gaza-where-winter-flooding-turns-wastewater-serious-public-health-hazard",
@@ -7479,34 +8038,6 @@
    "flag": "🇵🇸",
    "region": "Middle East & N. Africa",
    "baseline": 4.42,
-   "watch": []
-  },
-  {
-   "title": "Afghanistan: Taliban must halt forced evictions in Kabul’s predominantly Shia-Hazara neighbourhood",
-   "summary": "Country: Afghanistan Source: Amnesty International The Taliban must immediately halt the ongoing forced eviction of residents of a predominantly Shia-Hazara neighbourhood in Afghanistan’s capital Kabul and end the arbitrary arrest and detention of those resisting eviction, Amnesty International said today. The neighbourhood, known as the Omid-e Sabz residential township, has been targeted by the T",
-   "url": "https://reliefweb.int/report/afghanistan/afghanistan-taliban-must-halt-forced-evictions-kabuls-predominantly-shia-hazara-neighbourhood",
-   "time": "2026-12-21T13:28:15+00:00",
-   "tier": "A",
-   "category": "unrest",
-   "country": "Afghanistan",
-   "city": "Kabul",
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "ReliefWeb updates",
-     "url": "https://reliefweb.int/report/afghanistan/afghanistan-taliban-must-halt-forced-evictions-kabuls-predominantly-shia-hazara-neighbourhood",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-21T18:40:14.804668+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "40d3cd17cd2f",
-   "flag": "🇦🇫",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.8,
    "watch": []
   },
   {
@@ -7620,36 +8151,6 @@
    "region": "East & SE Asia",
    "baseline": 2.51,
    "watch": []
-  },
-  {
-   "title": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
-   "summary": "",
-   "url": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss",
-   "time": "2026-12-21T11:59:08+00:00",
-   "tier": "B",
-   "category": "unrest",
-   "country": "Lebanon",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-21T18:40:14.804668+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "6452f9372f08",
-   "flag": "🇱🇧",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.29,
-   "watch": [
-    "Field staff, Lebanon"
-   ]
   },
   {
    "title": "Nepal: Rasuwa Flood Situation Report No. 14 (As of 16 December 2026)",
@@ -8433,34 +8934,6 @@
    "flag": "🇹🇴",
    "region": "Oceania",
    "baseline": 1.93,
-   "watch": []
-  },
-  {
-   "title": "India cricket board says funds recovered after bank cyberattack",
-   "summary": "",
-   "url": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack?traffic_source=rss",
-   "time": "2026-12-20T13:01:20+00:00",
-   "tier": "B",
-   "category": "cyber",
-   "country": "India",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack?traffic_source=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-20T15:57:31.886859+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "6696423a6397",
-   "flag": "🇮🇳",
-   "region": "South Asia",
-   "baseline": 2.54,
    "watch": []
   },
   {
@@ -10235,538 +10708,6 @@
    "watch": []
   },
   {
-   "title": "M4.5 earthquake, 90 km WNW of San Antonio de los Cobres, Argentina",
-   "summary": "Depth 179 km. Alert: none.",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72r",
-   "time": "2026-12-18T14:24:18.411000+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Argentina",
-   "city": null,
-   "lat": -23.8365,
-   "lon": -67.1044,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "USGS earthquakes M4.5+",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72r",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-18T23:23:15.948713+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "716c641c5797",
-   "flag": "🇦🇷",
-   "region": "Latin America & Caribbean",
-   "baseline": 2.14,
-   "watch": []
-  },
-  {
-   "title": "M4.5 earthquake, 11 km SW of Ha, Bhutan",
-   "summary": "Depth 10 km. Alert: none.",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72q",
-   "time": "2026-12-18T14:20:33.848000+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Bhutan",
-   "city": null,
-   "lat": 27.3048,
-   "lon": 89.2048,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "USGS earthquakes M4.5+",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72q",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-18T23:23:15.948713+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "85b703ba66f1",
-   "flag": "🇧🇹",
-   "region": "South Asia",
-   "baseline": 1.73,
-   "watch": []
-  },
-  {
-   "title": "M4.9 earthquake, 100 km SSE of Lorengau, Papua New Guinea",
-   "summary": "Depth 10 km. Alert: none.",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72g",
-   "time": "2026-12-18T13:23:51.558000+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Papua New Guinea",
-   "city": null,
-   "lat": -2.7961,
-   "lon": 147.7652,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "USGS earthquakes M4.5+",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72g",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-18T15:12:32.444118+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "dbe486f5d402",
-   "flag": "🇵🇬",
-   "region": "East & SE Asia",
-   "baseline": 3.3,
-   "watch": []
-  },
-  {
-   "title": "Green earthquake (Magnitude 7.1M, Depth:79.744km) in Russia 18/12/2026 12:54 UTC, 7 thousand in MMI VI.",
-   "summary": "On 12/18/2026 12:54:45 PM, an earthquake occurred in Russia potentially affecting 7 thousand in MMI VI. The earthquake had Magnitude 7.1M, Depth:79.744km.",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583198",
-   "time": "2026-12-18T13:07:07+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Russia",
-   "city": null,
-   "lat": 44.0264,
-   "lon": 147.6085,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "GDACS disaster alerts",
-     "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583198",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-18T15:12:32.444118+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "01994c0929df",
-   "flag": "🇷🇺",
-   "region": "Eastern Europe",
-   "baseline": 4.39,
-   "watch": []
-  },
-  {
-   "title": "Green earthquake (Magnitude 7.1M, Depth:79.744km) in Russia 18/12/2026 12:54 UTC, 5 thousand in MMI VI.",
-   "summary": "On 12/18/2026 12:54:45 PM, an earthquake occurred in Russia potentially affecting 5 thousand in MMI VI. The earthquake had Magnitude 7.1M, Depth:79.744km.",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583198",
-   "time": "2026-12-18T13:07:07+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Russia",
-   "city": null,
-   "lat": 44.0264,
-   "lon": 147.6085,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "GDACS disaster alerts",
-     "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583198",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-19T08:27:15.654008+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "16511c89008d",
-   "flag": "🇷🇺",
-   "region": "Eastern Europe",
-   "baseline": 4.39,
-   "watch": []
-  },
-  {
-   "title": "Green earthquake (Magnitude 7.1M, Depth:79.744km) in Russia 18/12/2026 12:54 UTC, 50 thousand in MMI VI.",
-   "summary": "On 12/18/2026 12:54:45 PM, an earthquake occurred in Russia potentially affecting 50 thousand in MMI VI. The earthquake had Magnitude 7.1M, Depth:79.744km.",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583198",
-   "time": "2026-12-18T13:07:07+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Russia",
-   "city": null,
-   "lat": 44.0264,
-   "lon": 147.6085,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "GDACS disaster alerts",
-     "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583198",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-20T05:00:42.173919+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "39af238b396b",
-   "flag": "🇷🇺",
-   "region": "Eastern Europe",
-   "baseline": 4.39,
-   "watch": []
-  },
-  {
-   "title": "Eight people die as floods hit Tanzania's main city",
-   "summary": "",
-   "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
-   "time": "2026-12-18T12:34:50+00:00",
-   "tier": "B",
-   "category": "hazard",
-   "country": "Tanzania",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-18T15:12:32.444118+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "da29ae5229b8",
-   "flag": "🇹🇿",
-   "region": "Sub-Saharan Africa",
-   "baseline": 2.67,
-   "watch": []
-  },
-  {
-   "title": "Green forest fire notification in Côte d'Ivoire, Burkina Faso",
-   "summary": "On 09/12/2026, a forest fire started in Côte d'Ivoire, Burkina Faso, until 17/12/2026.",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034569",
-   "time": "2026-12-18T12:16:49+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Cote d'Ivoire",
-   "city": null,
-   "lat": 9.4394846694963,
-   "lon": -4.2696561765678505,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "GDACS disaster alerts",
-     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034569",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-18T15:12:32.444118+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "24e0f8d1aac4",
-   "flag": "🇨🇮",
-   "region": "Sub-Saharan Africa",
-   "baseline": 3.26,
-   "watch": []
-  },
-  {
-   "title": "Green forest fire notification in Central African Republic",
-   "summary": "On 15/12/2026, a forest fire started in Central African Republic, until 18/12/2026.",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034599",
-   "time": "2026-12-18T12:03:12+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "CAR",
-   "city": null,
-   "lat": 6.3927948072924,
-   "lon": 24.015026226972694,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "GDACS disaster alerts",
-     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034599",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-19T08:27:15.654008+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "83674748178f",
-   "flag": "🇨🇫",
-   "region": "Sub-Saharan Africa",
-   "baseline": 4.61,
-   "watch": []
-  },
-  {
-   "title": "Gaza: Heavy rains flood tents as aid groups warn of disease risk",
-   "summary": "",
-   "url": "http://www.africanews.com/2026/12/18/gaza-heavy-rains-flood-tents-as-aid-groups-warn-of-disease-risk/",
-   "time": "2026-12-18T11:46:19+00:00",
-   "tier": "C",
-   "category": "hazard",
-   "country": "Palestine",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "Africanews",
-     "url": "http://www.africanews.com/2026/12/18/gaza-heavy-rains-flood-tents-as-aid-groups-warn-of-disease-risk/",
-     "tier": "C"
-    }
-   ],
-   "first_seen": "2026-12-18T15:12:32.444118+00:00",
-   "confidence": "C4",
-   "corroboration": 1,
-   "id": "a9898dc02b4c",
-   "flag": "🇵🇸",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.42,
-   "watch": []
-  },
-  {
-   "title": "Green flood alert in Peru",
-   "summary": "On 16/12/2026, a flood started in Peru, lasting until 18/12/2026 (last update). The flood caused 5 deaths and 0 displaced .",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326",
-   "time": "2026-12-18T11:36:17+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Peru",
-   "city": null,
-   "lat": -13.0,
-   "lon": -75.0,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "GDACS disaster alerts",
-     "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-18T15:12:32.444118+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "c38e3a8c37c4",
-   "flag": "🇵🇪",
-   "region": "Latin America & Caribbean",
-   "baseline": 2.89,
-   "watch": []
-  },
-  {
-   "title": "Green flood alert in Ecuador, Indonesia",
-   "summary": "On 16/12/2026, a flood started in Ecuador, Indonesia, lasting until 18/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104325",
-   "time": "2026-12-18T11:35:45+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Ecuador",
-   "city": null,
-   "lat": -6.2459838,
-   "lon": 106.9941648,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "GDACS disaster alerts",
-     "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104325",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-18T15:12:32.444118+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "bd7e810985ca",
-   "flag": "🇪🇨",
-   "region": "Latin America & Caribbean",
-   "baseline": 3.18,
-   "watch": []
-  },
-  {
-   "title": "Green flood alert in Bolivia",
-   "summary": "On 16/12/2026, a flood started in Bolivia, lasting until 18/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
-   "time": "2026-12-18T11:34:39+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Bolivia",
-   "city": null,
-   "lat": -14.0,
-   "lon": -65.0,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "GDACS disaster alerts",
-     "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-18T15:12:32.444118+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "bf3a7c3f6f0e",
-   "flag": "🇧🇴",
-   "region": "Latin America & Caribbean",
-   "baseline": 3.09,
-   "watch": []
-  },
-  {
-   "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
-   "summary": "",
-   "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
-   "time": "2026-12-18T11:17:06+00:00",
-   "tier": "B",
-   "category": "hazard",
-   "country": "China",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "The Guardian World",
-     "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-18T15:12:32.444118+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "92d4097beeac",
-   "flag": "🇨🇳",
-   "region": "East & SE Asia",
-   "baseline": 2.75,
-   "watch": []
-  },
-  {
-   "title": "M4.5 earthquake, 48 km SE of San Pedro de Atacama, Chile",
-   "summary": "Depth 120 km. Alert: none.",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71v",
-   "time": "2026-12-18T10:29:22.052000+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Chile",
-   "city": null,
-   "lat": -23.1834,
-   "lon": -67.831,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "USGS earthquakes M4.5+",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71v",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-18T15:12:32.444118+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "55f4b9c858fd",
-   "flag": "🇨🇱",
-   "region": "Latin America & Caribbean",
-   "baseline": 1.62,
-   "watch": []
-  },
-  {
-   "title": "M4.8 earthquake, 296 km S of Sigatoka, Fiji",
-   "summary": "Depth 10 km. Alert: none.",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71r",
-   "time": "2026-12-18T10:13:23.622000+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Fiji",
-   "city": null,
-   "lat": -20.8146,
-   "lon": 177.2728,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "USGS earthquakes M4.5+",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71r",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-19T08:27:15.654008+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "95d783af91d1",
-   "flag": "🇫🇯",
-   "region": "Oceania",
-   "baseline": 2.12,
-   "watch": []
-  },
-  {
-   "title": "M4.9 earthquake, 180 km S of Lata, Solomon Islands",
-   "summary": "Depth 10 km. Alert: none.",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71l",
-   "time": "2026-12-18T08:57:58.713000+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Solomon Islands",
-   "city": null,
-   "lat": -12.3537,
-   "lon": 165.7096,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "USGS earthquakes M4.5+",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71l",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-19T08:27:15.654008+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "a324b0fe2dd8",
-   "flag": "🇸🇧",
-   "region": "Oceania",
-   "baseline": 2.71,
-   "watch": []
-  },
-  {
-   "title": "Green forest fire notification in Ethiopia, South Sudan",
-   "summary": "On 16/12/2026, a forest fire started in Ethiopia, South Sudan, until 18/12/2026.",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034598",
-   "time": "2026-12-18T08:01:01+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Sudan",
-   "city": null,
-   "lat": 7.221203455548303,
-   "lon": 34.38706977484,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "GDACS disaster alerts",
-     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034598",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-18T08:15:24.460512+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "18f7bc7cb7a9",
-   "flag": "🇸🇩",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.76,
-   "watch": []
-  },
-  {
-   "title": "Green earthquake (Magnitude 5.9M, Depth:104.467km) in Indonesia 18/12/2026 07:06 UTC, 510 thousand in MMI IV.",
-   "summary": "On 12/18/2026 7:06:48 AM, an earthquake occurred in Indonesia potentially affecting 510 thousand in MMI IV. The earthquake had Magnitude 5.9M, Depth:104.467km.",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583169",
-   "time": "2026-12-18T07:26:33+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Indonesia",
-   "city": null,
-   "lat": -9.4871,
-   "lon": 121.3981,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "GDACS disaster alerts",
-     "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583169",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-18T08:15:24.460512+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "2f9535b92cdc",
-   "flag": "🇮🇩",
-   "region": "East & SE Asia",
-   "baseline": 2.51,
-   "watch": []
-  },
-  {
    "title": "DR Congo: République démocratique du Congo : Personnes déplacées internes dans les zones affectées par la maladie à virus Ebola (Au 13 décembre 2026)",
    "summary": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
    "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-personnes-deplacees-internes-dans-les-zones-affectees-par-la-maladie-virus-ebola-au-13-decembre-2026",
@@ -12026,151 +11967,6 @@
    "flag": "🇸🇩",
    "region": "Middle East & N. Africa",
    "baseline": 4.76,
-   "watch": []
-  },
-  {
-   "title": "World: Human Rights Day: reform unjust laws, ensure access to services and defend rights",
-   "summary": "Country: World Source: UNAIDS GENEVA, 10 December 2026 — On Human Rights Day, UNAIDS calls for renewed political commitment to defend human rights and gender equality in the face of a growing global backlash that threatens to reverse decades of progress in the HIV response. Organized movements are targeting organizations led by women and girls, LGBTQ+ people, sex workers and other marginalized com",
-   "url": "https://reliefweb.int/report/world/human-rights-day-reform-unjust-laws-ensure-access-services-and-defend-rights",
-   "time": "2026-12-09T15:03:04+00:00",
-   "tier": "A",
-   "category": "health",
-   "country": "Trinidad & Tobago",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "ReliefWeb updates",
-     "url": "https://reliefweb.int/report/world/human-rights-day-reform-unjust-laws-ensure-access-services-and-defend-rights",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-09T22:08:26.535611+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "bbf82f9233b1",
-   "flag": "🇹🇹",
-   "region": "Latin America & Caribbean",
-   "baseline": 2.37,
-   "watch": []
-  },
-  {
-   "title": "India races to curb Nipah virus outbreak",
-   "summary": "",
-   "url": "https://www.france24.com/en/video/20261209-india-races-to-curb-nipah-virus-outbreak",
-   "time": "2026-12-09T13:35:55+00:00",
-   "tier": "B",
-   "category": "health",
-   "country": "India",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261209-india-races-to-curb-nipah-virus-outbreak",
-     "tier": "B"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-09T22:08:26.535611+00:00",
-   "confidence": "B2",
-   "corroboration": 2,
-   "id": "66665c3e3aa0",
-   "flag": "🇮🇳",
-   "region": "South Asia",
-   "baseline": 2.54,
-   "watch": []
-  },
-  {
-   "title": "Iran in public shutdown over flu outbreak and gas shortages",
-   "summary": "",
-   "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-   "time": "2026-12-09T12:49:43+00:00",
-   "tier": "B",
-   "category": "health",
-   "country": "Iran",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-09T22:08:26.535611+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "9c384bffbbaa",
-   "flag": "🇮🇷",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.58,
-   "watch": []
-  },
-  {
-   "title": "Security Council LIVE: Continued fighting in DR Congo impacts Ebola response",
-   "summary": "",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1168966",
-   "time": "2026-12-09T12:00:00+00:00",
-   "tier": "B",
-   "category": "health",
-   "country": "DRC",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "UN News",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168966",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-09T22:08:26.535611+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "ebd3a7da9646",
-   "flag": "🇨🇩",
-   "region": "Sub-Saharan Africa",
-   "baseline": 4.69,
-   "watch": []
-  },
-  {
-   "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
-   "summary": "",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1168970",
-   "time": "2026-12-09T12:00:00+00:00",
-   "tier": "B",
-   "category": "health",
-   "country": "DRC",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "UN News",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168970",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-10T10:24:27.858066+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "21665bd4a67d",
-   "flag": "🇨🇩",
-   "region": "Sub-Saharan Africa",
-   "baseline": 4.69,
    "watch": []
   },
   {
