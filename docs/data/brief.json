@@ -1,33 +1,22 @@
 {
- "generated": "2026-12-23T15:04:22.925206+00:00",
+ "generated": "2026-12-23T20:41:55.663861+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 61,
-  "3": 30,
-  "4": 8,
+  "2": 63,
+  "3": 26,
+  "4": 6,
   "5": 0
  },
  "watch_hits": [
-  "53e454e3b6a1",
+  "226c52cc8f17",
   "d8b291870002",
   "3d5347280c63",
-  "123b38a8cf6c",
-  "63a73636fcba"
+  "123b38a8cf6c"
  ],
  "regions": {
   "Latin America & Caribbean": [
-   {
-    "id": "a23cf9801c0f",
-    "title": "At least 23 killed in Peru landslide",
-    "country": "Peru",
-    "city": null,
-    "category": "hazard",
-    "severity": 4,
-    "confidence": "B2",
-    "time": "2026-12-22T18:15:00+00:00"
-   },
    {
     "id": "38796d213bab",
     "title": "Dozens killed in second deadly mudslide in Peru in a week",
@@ -35,18 +24,8 @@
     "city": null,
     "category": "hazard",
     "severity": 4,
-    "confidence": "B3",
+    "confidence": "B2",
     "time": "2026-12-23T10:18:51+00:00"
-   },
-   {
-    "id": "21a512ded85e",
-    "title": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
-    "country": "Peru",
-    "city": null,
-    "category": "hazard",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-22T19:57:51+00:00"
    },
    {
     "id": "0ea36a5e97d4",
@@ -79,6 +58,36 @@
     "time": "2026-12-22T21:33:36+00:00"
    },
    {
+    "id": "ccaf637a1216",
+    "title": "M4.9 earthquake, 71 km SSE of Copiapó, Chile",
+    "country": "Chile",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-23T15:57:04.809000+00:00"
+   },
+   {
+    "id": "d576aa61dfb7",
+    "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+    "country": "Bolivia",
+    "city": "La Paz",
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-23T14:57:51+00:00"
+   },
+   {
+    "id": "52a0d9b16e8a",
+    "title": "Haiti: Humanitarian partners call for US$60.1 million to help families trapped and displaced in Carrefour",
+    "country": "Haiti",
+    "city": "Port-au-Prince",
+    "category": "health",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-23T14:18:07+00:00"
+   },
+   {
     "id": "874b43edda57",
     "title": "Dozens of miners trapped in Bolivia after flash floods linked to El Niño",
     "country": "Bolivia",
@@ -87,16 +96,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-23T12:33:43+00:00"
-   },
-   {
-    "id": "62273114ca06",
-    "title": "Cabo Verde: Cape Verde | Floods: Operation Update #4 (MDRCV005)",
-    "country": "Chile",
-    "city": "Santiago",
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-23T04:14:43+00:00"
    }
   ],
   "North America": [
@@ -129,16 +128,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-23T12:38:02+00:00"
-   },
-   {
-    "id": "c684258afe7b",
-    "title": "Millions of people in the US under risk of severe weather amid Christmas travel",
-    "country": "United States",
-    "city": "Seattle",
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-22T18:43:32+00:00"
    }
   ],
   "Middle East & N. Africa": [
@@ -151,6 +140,36 @@
     "severity": 4,
     "confidence": "A1",
     "time": "2026-12-23T05:58:26+00:00"
+   },
+   {
+    "id": "7a312effd2e0",
+    "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+    "country": "Iraq",
+    "city": "Basra",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-23T19:50:40+00:00"
+   },
+   {
+    "id": "809d9afe9880",
+    "title": "US contractor missing since 2022 is dead according to DNA provided by Taliban",
+    "country": "Afghanistan",
+    "city": "Kabul",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-23T17:07:29+00:00"
+   },
+   {
+    "id": "bc20c971974c",
+    "title": "Iran’s strategy for a wider war and building economic resilience",
+    "country": "Iran",
+    "city": "Tehran",
+    "category": "political",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-23T15:43:05+00:00"
    },
    {
     "id": "aff70afaae5f",
@@ -183,44 +202,14 @@
     "time": "2026-12-23T03:07:08+00:00"
    },
    {
-    "id": "ef771cd09229",
-    "title": "Can the war in Sudan widen into a regional conflict?",
-    "country": "Sudan",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-22T19:40:30+00:00"
-   },
-   {
-    "id": "890a3a2483f2",
-    "title": "UNHCR seeks urgent new funding as Yemen’s displacement numbers rapidly soar [EN/AR]",
-    "country": "Jordan",
-    "city": "Amman",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "A1",
-    "time": "2026-12-22T17:33:06+00:00"
-   },
-   {
-    "id": "db0dabad91c8",
-    "title": "Israeli attacks kill five Palestinians across Gaza",
-    "country": "Palestine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-22T17:15:14+00:00"
-   },
-   {
-    "id": "53e454e3b6a1",
-    "title": "Lebanon: French president has vowed to support government",
+    "id": "d8b291870002",
+    "title": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
     "country": "Lebanon",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-22T17:12:37+00:00"
+    "city": "Beirut",
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B1",
+    "time": "2026-12-23T08:10:13+00:00"
    }
   ],
   "Sub-Saharan Africa": [
@@ -251,8 +240,38 @@
     "city": null,
     "category": "health",
     "severity": 2,
-    "confidence": "B2",
+    "confidence": "B1",
     "time": "2026-12-23T11:09:01+00:00"
+   },
+   {
+    "id": "6fdc1691dc51",
+    "title": "Green forest fire notification in Ethiopia",
+    "country": "Ethiopia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-23T20:02:01+00:00"
+   },
+   {
+    "id": "c2802d59d214",
+    "title": "Kenya declared Ebola-free after 42 days with no new infections",
+    "country": "Kenya",
+    "city": null,
+    "category": "health",
+    "severity": 2,
+    "confidence": "C4",
+    "time": "2026-12-23T16:48:59+00:00"
+   },
+   {
+    "id": "8469b5ac886a",
+    "title": "DR Congo: Bulletin des incidents contre l'éducation au 31 octobre 2026",
+    "country": "DRC",
+    "city": null,
+    "category": "health",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-23T15:05:43+00:00"
    },
    {
     "id": "88fe6b0270a0",
@@ -273,36 +292,6 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-23T13:56:57+00:00"
-   },
-   {
-    "id": "1a16f9699876",
-    "title": "UNICEF Democratic Republic of the Congo Humanitarian Situation Report No. 6 – Ebola Outbreak (Bundibugyo Virus), 30 November 2026",
-    "country": "DRC",
-    "city": null,
-    "category": "health",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-23T13:51:26+00:00"
-   },
-   {
-    "id": "ec2e4e864291",
-    "title": "DR Congo: Fighting threatens efforts to contain Ebola",
-    "country": "DRC",
-    "city": null,
-    "category": "health",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-23T13:41:00+00:00"
-   },
-   {
-    "id": "b8be92fb2c38",
-    "title": "DR Congo: RD Congo : Situation humanitaire dans la province du Nord-Kivu – rapport de situation #12, 30 novembre 2026",
-    "country": "DRC",
-    "city": null,
-    "category": "health",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-23T13:14:06+00:00"
    }
   ],
   "Oceania": [
@@ -315,16 +304,6 @@
     "severity": 4,
     "confidence": "A1",
     "time": "2026-12-23T00:23:17+00:00"
-   },
-   {
-    "id": "ff7433cd4fa0",
-    "title": "Emergency bushfire warning near Ballarat as bushwalkers rescued from Tasman national park",
-    "country": "Australia",
-    "city": null,
-    "category": "hazard",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-22T15:19:34+00:00"
    },
    {
     "id": "2a07afa35197",
@@ -375,16 +354,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-22T22:52:59+00:00"
-   },
-   {
-    "id": "31337640437e",
-    "title": "M5.2 earthquake, 229 km SE of Hihifo, Tonga",
-    "country": "Tonga",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-22T20:21:08.767000+00:00"
    }
   ],
   "Eastern Europe": [
@@ -409,6 +378,26 @@
     "time": "2026-12-23T09:22:23+00:00"
    },
    {
+    "id": "ba07e124c9a6",
+    "title": "Russia strikes Ukraine ahead of truce",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B1",
+    "time": "2026-12-23T09:22:55+00:00"
+   },
+   {
+    "id": "b00307d3704a",
+    "title": "Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B2",
+    "time": "2026-12-23T15:03:08+00:00"
+   },
+   {
     "id": "f09eb4abfaed",
     "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
     "country": "Ukraine",
@@ -419,24 +408,14 @@
     "time": "2026-12-23T00:18:25+00:00"
    },
    {
-    "id": "b8a885137c15",
-    "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-    "country": "Russia",
+    "id": "3814067f9e25",
+    "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+    "country": "Ukraine",
     "city": null,
     "category": "conflict",
     "severity": 3,
-    "confidence": "B2",
-    "time": "2026-12-22T20:38:00+00:00"
-   },
-   {
-    "id": "2f78147132fa",
-    "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-    "country": "Russia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B2",
-    "time": "2026-12-22T15:18:27+00:00"
+    "confidence": "B3",
+    "time": "2026-12-23T19:28:27+00:00"
    },
    {
     "id": "fffb77f3659c",
@@ -449,69 +428,57 @@
     "time": "2026-12-23T14:08:12+00:00"
    },
    {
-    "id": "add14005977f",
-    "title": "Massive Attacks Cut Heat, Power and Water Across Ukraine Before Christmas, Putting Children at Greater Risk",
+    "id": "6e24a80efc5f",
+    "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
     "country": "Ukraine",
     "city": "Kyiv",
     "category": "conflict",
     "severity": 3,
-    "confidence": "A1",
-    "time": "2026-12-23T13:44:35+00:00"
-   },
-   {
-    "id": "4100ed1182bd",
-    "title": "Russian attacks kill at least 15, injure 66 across Ukraine as mass attack continues ahead of Christmas ceasefire",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-23T11:33:24+00:00"
-   }
-  ],
-  "South Asia": [
-   {
-    "id": "7a82af148aa5",
-    "title": "M5.0 earthquake, Southwest Indian Ridge",
-    "country": "India",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-23T14:38:22.906000+00:00"
-   },
-   {
-    "id": "eacfd4844fea",
-    "title": "World Bank Helps Bangladesh Improve Health Emergency Preparedness and Digital Connectivity",
-    "country": "Bangladesh",
-    "city": "Dhaka",
-    "category": "health",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-23T11:06:58+00:00"
-   },
-   {
-    "id": "59a8c2706581",
-    "title": "Sri Lanka",
-    "country": "Sri Lanka",
-    "city": null,
-    "category": "advisory",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-23T10:26:40+00:00"
-   },
-   {
-    "id": "65fe8381a068",
-    "title": "Sri Lanka National Dengue Control Unit: Current Status of Dengue in Sri Lanka (As of 21.12.2026 midnight)",
-    "country": "Sri Lanka",
-    "city": null,
-    "category": "health",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-22T23:23:15+00:00"
+    "confidence": "B3",
+    "time": "2026-12-23T14:08:12+00:00"
    }
   ],
   "Western Europe": [
+   {
+    "id": "d800c495b910",
+    "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+    "country": "Finland",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-23T16:54:36+00:00"
+   },
+   {
+    "id": "8927df576f20",
+    "title": "Lawyers for wealthy US activist ask Irish court to rule raid on Dublin home illegal",
+    "country": "Ireland",
+    "city": "Dublin",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-23T16:23:09+00:00"
+   },
+   {
+    "id": "250e67c02e85",
+    "title": "France's 2027 presidential election brought forward to avoid post-May Day vote",
+    "country": "United Kingdom",
+    "city": "London",
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-23T16:23:33+00:00"
+   },
+   {
+    "id": "749f5322c4e9",
+    "title": "France's 2027 presidential election brought forward to avoid post-May Day vote",
+    "country": "France",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-23T15:21:42+00:00"
+   },
    {
     "id": "3533ab798e92",
     "title": "AfD ‘appoints convicted criminal as head of office’ in Saxony-Anhalt",
@@ -551,46 +518,68 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-23T11:50:04+00:00"
-   },
+   }
+  ],
+  "South Asia": [
    {
-    "id": "8e58f8679f69",
-    "title": "Met hunts murderer after boy, 17, found with fatal stab wounds after car crash",
-    "country": "United Kingdom",
-    "city": "London",
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-22T22:32:56+00:00"
-   },
-   {
-    "id": "877b4320c568",
-    "title": "More than 70 quarantined in Swiss border city after measles outbreak",
-    "country": "Switzerland",
+    "id": "c4a071d31553",
+    "title": "‘He drew a machete’: Rising tensions in Bangladesh more than 2 years after revolution",
+    "country": "Bangladesh",
     "city": null,
-    "category": "health",
+    "category": "unrest",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-22T22:06:12+00:00"
+    "time": "2026-12-23T17:55:11+00:00"
    },
    {
-    "id": "783ce23ce077",
-    "title": "Met launches murder inquiry after 17-year-old found with stab wounds after car crash",
-    "country": "United Kingdom",
-    "city": "London",
-    "category": "crime",
+    "id": "2229afcf548c",
+    "title": "Pakistan",
+    "country": "Pakistan",
+    "city": null,
+    "category": "advisory",
     "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-22T18:28:05+00:00"
+    "confidence": "A1",
+    "time": "2026-12-23T16:11:06+00:00"
    },
    {
-    "id": "3579fdd61d42",
-    "title": "M5.4 earthquake, 120 km S of Akureyri, Iceland",
-    "country": "Iceland",
+    "id": "7a82af148aa5",
+    "title": "M5.0 earthquake, Southwest Indian Ridge",
+    "country": "India",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-22T17:43:31.332000+00:00"
+    "time": "2026-12-23T14:38:22.906000+00:00"
+   },
+   {
+    "id": "eacfd4844fea",
+    "title": "World Bank Helps Bangladesh Improve Health Emergency Preparedness and Digital Connectivity",
+    "country": "Bangladesh",
+    "city": "Dhaka",
+    "category": "health",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-23T11:06:58+00:00"
+   },
+   {
+    "id": "59a8c2706581",
+    "title": "Sri Lanka",
+    "country": "Sri Lanka",
+    "city": null,
+    "category": "advisory",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-23T10:26:40+00:00"
+   },
+   {
+    "id": "65fe8381a068",
+    "title": "Sri Lanka National Dengue Control Unit: Current Status of Dengue in Sri Lanka (As of 21.12.2026 midnight)",
+    "country": "Sri Lanka",
+    "city": null,
+    "category": "health",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-22T23:23:15+00:00"
    }
   ],
   "East & SE Asia": [
