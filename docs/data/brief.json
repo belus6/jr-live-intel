@@ -1,21 +1,30 @@
 {
- "generated": "2026-12-24T14:51:09.943953+00:00",
+ "generated": "2026-12-24T20:28:51.571992+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 62,
+  "2": 56,
   "3": 47,
-  "4": 3,
+  "4": 4,
   "5": 3
  },
  "watch_hits": [
-  "58956162ff99",
-  "d35164ce0a5e",
-  "226c52cc8f17"
+  "7f2912d0845c",
+  "58956162ff99"
  ],
  "regions": {
   "South Asia": [
+   {
+    "id": "c083fc7a8038",
+    "title": "At least 27 killed in suicide bombing in northwest Pakistan",
+    "country": "Pakistan",
+    "city": null,
+    "category": "terrorism",
+    "severity": 5,
+    "confidence": "B2",
+    "time": "2026-12-24T10:07:41+00:00"
+   },
    {
     "id": "5686c7009582",
     "title": "Bangladesh: Hasina plans return despite death sentence",
@@ -27,16 +36,6 @@
     "time": "2026-12-24T11:37:09+00:00"
    },
    {
-    "id": "c083fc7a8038",
-    "title": "At least 27 killed in suicide bombing in northwest Pakistan",
-    "country": "Pakistan",
-    "city": null,
-    "category": "terrorism",
-    "severity": 5,
-    "confidence": "B3",
-    "time": "2026-12-24T10:07:41+00:00"
-   },
-   {
     "id": "be7097a38d8e",
     "title": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan",
     "country": "Pakistan",
@@ -45,6 +44,26 @@
     "severity": 4,
     "confidence": "B2",
     "time": "2026-12-24T07:41:07+00:00"
+   },
+   {
+    "id": "00d646fc0c3f",
+    "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+    "country": "Pakistan",
+    "city": null,
+    "category": "terrorism",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-24T11:13:06+00:00"
+   },
+   {
+    "id": "51675477242b",
+    "title": "M5.0 earthquake, 17 km NNE of Dharamsala, India",
+    "country": "India",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-24T16:23:53.844000+00:00"
    },
    {
     "id": "9dd26d04fdc4",
@@ -75,26 +94,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-24T02:00:38+00:00"
-   },
-   {
-    "id": "c4a071d31553",
-    "title": "‘He drew a machete’: Rising tensions in Bangladesh more than 2 years after revolution",
-    "country": "Bangladesh",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-23T17:55:11+00:00"
-   },
-   {
-    "id": "2229afcf548c",
-    "title": "Pakistan",
-    "country": "Pakistan",
-    "city": null,
-    "category": "advisory",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-23T16:11:06+00:00"
    }
   ],
   "Sub-Saharan Africa": [
@@ -109,6 +108,16 @@
     "time": "2026-12-24T02:55:24+00:00"
    },
    {
+    "id": "aedc148e9e79",
+    "title": "Guinea-Bissau's interim leader pardons 9 jailed over failed 2022 coup",
+    "country": "Guinea-Bissau",
+    "city": null,
+    "category": "political",
+    "severity": 4,
+    "confidence": "C4",
+    "time": "2026-12-24T16:43:09+00:00"
+   },
+   {
     "id": "2d2f3cbce3d0",
     "title": "DR Congo: DRC: Violence in South Kivu forces patients and healthcare workers to flee and jeopardises access to care for thousands",
     "country": "Burundi",
@@ -119,14 +128,14 @@
     "time": "2026-12-24T02:10:59+00:00"
    },
    {
-    "id": "a91036ff56f8",
-    "title": "Ethiopia",
-    "country": "Ethiopia",
+    "id": "8dff084b17c6",
+    "title": "Guinea-Bissau's foreign minister announces resignation",
+    "country": "Guinea-Bissau",
     "city": null,
-    "category": "advisory",
-    "severity": 4,
-    "confidence": "A1",
-    "time": "2026-12-23T16:58:30+00:00"
+    "category": "political",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-24T14:58:37+00:00"
    },
    {
     "id": "7a677e24fd4e",
@@ -159,27 +168,37 @@
     "time": "2026-12-24T12:35:23+00:00"
    },
    {
-    "id": "2fd481a35de1",
-    "title": "Kenya",
-    "country": "Kenya",
+    "id": "b6cd799666c1",
+    "title": "DR Congo: RD Congo : Situation humanitaire dans la province d'Ituri – rapport de situation #12, 24 décembre 2026",
+    "country": "DRC",
     "city": null,
-    "category": "advisory",
+    "category": "health",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-24T13:52:22+00:00"
-   },
-   {
-    "id": "44673418f465",
-    "title": "Somalia",
-    "country": "Somalia",
-    "city": null,
-    "category": "advisory",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-24T13:36:22+00:00"
+    "time": "2026-12-24T16:44:17+00:00"
    }
   ],
   "Eastern Europe": [
+   {
+    "id": "e23188ba1651",
+    "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B2",
+    "time": "2026-12-24T13:52:43+00:00"
+   },
+   {
+    "id": "4e82e3301df7",
+    "title": "US launches Christmas ceasefire monitoring mechanism as Ukraine fears Russian violations",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C2",
+    "time": "2026-12-24T08:32:09+00:00"
+   },
    {
     "id": "59bceda62bdf",
     "title": "Ukraine: Firefighters battle blaze at ICRC offices in Kyiv after Russian attack",
@@ -191,14 +210,34 @@
     "time": "2026-12-23T22:23:35+00:00"
    },
    {
-    "id": "b00307d3704a",
-    "title": "Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire",
+    "id": "895886e16444",
+    "title": "Christmas: What do Ukrainians and Russians think about the truce?",
+    "country": "Russia",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-24T17:15:11+00:00"
+   },
+   {
+    "id": "205954e31f94",
+    "title": "'Who cares — it won't withstand a missile': Law enforcement uncovers alleged corruption in energy protection projects",
+    "country": "Russia",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-24T16:46:33+00:00"
+   },
+   {
+    "id": "3f8cdf667245",
+    "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
     "country": "Ukraine",
     "city": "Kyiv",
     "category": "conflict",
     "severity": 3,
-    "confidence": "B2",
-    "time": "2026-12-23T15:03:08+00:00"
+    "confidence": "B3",
+    "time": "2026-12-24T15:54:34+00:00"
    },
    {
     "id": "2e1db62a2845",
@@ -219,131 +258,173 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-24T14:06:53+00:00"
-   },
-   {
-    "id": "11c39a1da3e5",
-    "title": "Zelenskyy calls for two-week Christmas ceasefire as Ukraine and Russia accuse each other of violations",
-    "country": "Ukraine",
-    "city": "Kyiv",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-24T13:52:43+00:00"
-   },
-   {
-    "id": "c15fe01a20fe",
-    "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
-    "country": "Ukraine",
-    "city": "Kyiv",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-24T13:22:27+00:00"
-   },
-   {
-    "id": "f6aa8b99c606",
-    "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
-    "country": "Russia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-24T12:22:55+00:00"
-   },
-   {
-    "id": "93b20ad0dbff",
-    "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-24T11:30:18+00:00"
    }
   ],
-  "Latin America & Caribbean": [
+  "North America": [
    {
-    "id": "3145119489f5",
-    "title": "Cabo Verde: Cape Verde | Floods: DREF Final Report (MDRCV005)",
-    "country": "Cabo Verde",
+    "id": "05b05c37d2f9",
+    "title": "What Africa can learn from Latin America in building economic resilience {Business Africa}}",
+    "country": "United States",
     "city": null,
-    "category": "hazard",
+    "category": "conflict",
     "severity": 3,
-    "confidence": "A1",
-    "time": "2026-12-24T13:26:56+00:00"
+    "confidence": "C4",
+    "time": "2026-12-24T17:12:17+00:00"
    },
    {
-    "id": "5e1d0a5fa634",
-    "title": "UN warns that 340,000 people in Haiti need 'urgent assistance'",
-    "country": "Haiti",
+    "id": "5f24215e06e4",
+    "title": "U.S. and China agree to extend their trade truce for 6 months until July",
+    "country": "United States",
     "city": null,
     "category": "conflict",
     "severity": 3,
     "confidence": "B3",
-    "time": "2026-12-24T09:34:10+00:00"
+    "time": "2026-12-24T06:33:05+00:00"
    },
    {
-    "id": "bf3a7c3f6f0e",
-    "title": "Green flood alert in Bolivia",
-    "country": "Bolivia",
+    "id": "3b143ee2f646",
+    "title": "U.S. and China agree to extend their trade truce for 6 months",
+    "country": "United States",
     "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-24T06:33:05+00:00"
+   },
+   {
+    "id": "4ed347864c95",
+    "title": "Heavy rain and snow disrupt holiday air travel across the eastern US",
+    "country": "United States",
+    "city": "New York",
     "category": "hazard",
     "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-24T12:34:57+00:00"
+    "confidence": "B2",
+    "time": "2026-12-24T07:39:57+00:00"
    },
    {
-    "id": "eb4be89ac911",
-    "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
-    "country": "Bolivia",
-    "city": "La Paz",
+    "id": "359109e4b546",
+    "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
+    "country": "United States",
+    "city": "New York",
     "category": "hazard",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-24T12:13:31+00:00"
+    "time": "2026-12-24T16:56:34+00:00"
    },
    {
-    "id": "fda3efae2670",
-    "title": "Peru: Rescuers search for 60 missing after landslide kills 61",
-    "country": "Peru",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "C4",
-    "time": "2026-12-24T10:14:01+00:00"
-   },
-   {
-    "id": "d586d71383a0",
-    "title": "M4.5 earthquake, 83 km ENE of Puerto Ocopa, Peru",
-    "country": "Peru",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-24T07:40:46.161000+00:00"
-   },
-   {
-    "id": "0ce3f4ef29fe",
-    "title": "M4.7 earthquake, 13 km SSW of Santiago Tepextla, Mexico",
-    "country": "Chile",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-24T07:03:57.071000+00:00"
-   },
-   {
-    "id": "3e3dbbf94b6d",
-    "title": "Chilean police clash with protestors over copper mine spill",
-    "country": "Chile",
-    "city": "Santiago",
+    "id": "531e3ba3372d",
+    "title": "Celtics rally past Blazers for 10th NBA win in row; Spurs, Hawks also win",
+    "country": "United States",
+    "city": "Boston",
     "category": "unrest",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-24T06:55:16+00:00"
+    "time": "2026-12-24T11:49:04+00:00"
+   },
+   {
+    "id": "ea1a93281ee2",
+    "title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
+    "country": "United States",
+    "city": "San Francisco",
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-23T21:46:48+00:00"
+   },
+   {
+    "id": "9866b0152193",
+    "title": "Record El Nino unleashes deadly South American floods ahead of holidays",
+    "country": "United States",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-23T21:32:01+00:00"
+   }
+  ],
+  "Western Europe": [
+   {
+    "id": "08ebe479ebaa",
+    "title": "Belgium's king uses Christmas message to call for end to political crisis",
+    "country": "Belgium",
+    "city": null,
+    "category": "political",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-24T16:58:08+00:00"
+   },
+   {
+    "id": "6f19799434e8",
+    "title": "Finland shoots down flying object, probes suspected airspace violation",
+    "country": "Finland",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-24T03:46:57+00:00"
+   },
+   {
+    "id": "6c00b9b3f7d7",
+    "title": "Man arrested over fatal stabbing of 17-year-old boy in south-east London",
+    "country": "United Kingdom",
+    "city": "London",
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-24T18:55:36+00:00"
+   },
+   {
+    "id": "91ae7fa84f87",
+    "title": "France's presidential election: Shorter campaigns \"favour better-known candidates\"",
+    "country": "France",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-24T15:51:46+00:00"
+   },
+   {
+    "id": "aab9fd5e007a",
+    "title": "France: 2027 presidential election dates changed",
+    "country": "France",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-24T09:59:54+00:00"
+   },
+   {
+    "id": "bb9ef61cacb9",
+    "title": "Snow dusts Australia’s alpine peaks the day before a ‘cold, wet and windy’ Christmas Day",
+    "country": "United Kingdom",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-24T04:56:33+00:00"
+   },
+   {
+    "id": "bd7b54582609",
+    "title": "Finland shoots down unidentified aerial object that entered airspace from Russia",
+    "country": "Finland",
+    "city": null,
+    "category": "transport",
+    "severity": 2,
+    "confidence": "C4",
+    "time": "2026-12-23T20:48:48+00:00"
    }
   ],
   "Middle East & N. Africa": [
+   {
+    "id": "456aa71d6d89",
+    "title": "Sudan Humanitarian Fund (SHF): 2026 Eighth Reserve Allocation Strategy",
+    "country": "Sudan",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-24T16:06:14+00:00"
+   },
    {
     "id": "72cdf834fc2f",
     "title": "Turkiye begins transfer of Russian S-400 missile systems",
@@ -395,34 +476,106 @@
     "time": "2026-12-23T20:29:35+00:00"
    },
    {
-    "id": "7a312effd2e0",
-    "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
-    "country": "Iraq",
-    "city": "Basra",
+    "id": "070e1021da21",
+    "title": "South Sudan Humanitarian Update (1-22 December 2026)",
+    "country": "Sudan",
+    "city": null,
+    "category": "health",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-24T19:17:08+00:00"
+   },
+   {
+    "id": "7f2912d0845c",
+    "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+    "country": "Lebanon",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-24T18:38:02+00:00"
+   }
+  ],
+  "Latin America & Caribbean": [
+   {
+    "id": "3145119489f5",
+    "title": "Cabo Verde: Cape Verde | Floods: DREF Final Report (MDRCV005)",
+    "country": "Cabo Verde",
+    "city": null,
+    "category": "hazard",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-24T13:26:56+00:00"
+   },
+   {
+    "id": "5e1d0a5fa634",
+    "title": "UN warns that 340,000 people in Haiti need 'urgent assistance'",
+    "country": "Haiti",
+    "city": null,
     "category": "conflict",
     "severity": 3,
     "confidence": "B3",
-    "time": "2026-12-23T19:50:40+00:00"
+    "time": "2026-12-24T09:34:10+00:00"
    },
    {
-    "id": "809d9afe9880",
-    "title": "US contractor missing since 2022 is dead according to DNA provided by Taliban",
-    "country": "Afghanistan",
-    "city": "Kabul",
-    "category": "conflict",
-    "severity": 3,
+    "id": "9447981395db",
+    "title": "26 miners rescued from flooded gold mine in northern Bolivia",
+    "country": "Bolivia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-23T17:07:29+00:00"
+    "time": "2026-12-24T16:36:17+00:00"
    },
    {
-    "id": "bc20c971974c",
-    "title": "Iran’s strategy for a wider war and building economic resilience",
-    "country": "Iran",
-    "city": "Tehran",
-    "category": "political",
-    "severity": 3,
+    "id": "62c2326bf528",
+    "title": "M4.5 earthquake, 17 km ENE of San Clemente, Chile",
+    "country": "Chile",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-24T14:41:51.035000+00:00"
+   },
+   {
+    "id": "bf3a7c3f6f0e",
+    "title": "Green flood alert in Bolivia",
+    "country": "Bolivia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-24T12:34:57+00:00"
+   },
+   {
+    "id": "eb4be89ac911",
+    "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+    "country": "Bolivia",
+    "city": "La Paz",
+    "category": "hazard",
+    "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-23T15:43:05+00:00"
+    "time": "2026-12-24T12:13:31+00:00"
+   },
+   {
+    "id": "fda3efae2670",
+    "title": "Peru: Rescuers search for 60 missing after landslide kills 61",
+    "country": "Peru",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "C4",
+    "time": "2026-12-24T10:14:01+00:00"
+   },
+   {
+    "id": "d586d71383a0",
+    "title": "M4.5 earthquake, 83 km ENE of Puerto Ocopa, Peru",
+    "country": "Peru",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-24T07:40:46.161000+00:00"
    }
   ],
   "East & SE Asia": [
@@ -445,6 +598,26 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-23T23:37:15+00:00"
+   },
+   {
+    "id": "17351dc1bd31",
+    "title": "M5.1 earthquake, 130 km S of Kokopo, Papua New Guinea",
+    "country": "Papua New Guinea",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-24T16:59:57.192000+00:00"
+   },
+   {
+    "id": "d70a0bfd286d",
+    "title": "M5.3 earthquake, 76 km SSE of Pondaguitan, Philippines",
+    "country": "Philippines",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-24T14:37:12.397000+00:00"
    },
    {
     "id": "f2dc0d836448",
@@ -485,160 +658,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-23T21:43:40+00:00"
-   },
-   {
-    "id": "c2a92c2e96f7",
-    "title": "M5.1 earthquake, 124 km S of Kokopo, Papua New Guinea",
-    "country": "Papua New Guinea",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-23T20:12:15.246000+00:00"
-   }
-  ],
-  "North America": [
-   {
-    "id": "5f24215e06e4",
-    "title": "U.S. and China agree to extend their trade truce for 6 months until July",
-    "country": "United States",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-24T06:33:05+00:00"
-   },
-   {
-    "id": "3b143ee2f646",
-    "title": "U.S. and China agree to extend their trade truce for 6 months",
-    "country": "United States",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-24T06:33:05+00:00"
-   },
-   {
-    "id": "4ed347864c95",
-    "title": "Heavy rain and snow disrupt holiday air travel across the eastern US",
-    "country": "United States",
-    "city": "New York",
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B2",
-    "time": "2026-12-24T07:39:57+00:00"
-   },
-   {
-    "id": "531e3ba3372d",
-    "title": "Celtics rally past Blazers for 10th NBA win in row; Spurs, Hawks also win",
-    "country": "United States",
-    "city": "Boston",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-24T11:49:04+00:00"
-   },
-   {
-    "id": "ea1a93281ee2",
-    "title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
-    "country": "United States",
-    "city": "San Francisco",
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-23T21:46:48+00:00"
-   },
-   {
-    "id": "9866b0152193",
-    "title": "Record El Nino unleashes deadly South American floods ahead of holidays",
-    "country": "United States",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-23T21:32:01+00:00"
-   }
-  ],
-  "Western Europe": [
-   {
-    "id": "6f19799434e8",
-    "title": "Finland shoots down flying object, probes suspected airspace violation",
-    "country": "Finland",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-24T03:46:57+00:00"
-   },
-   {
-    "id": "d800c495b910",
-    "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-    "country": "Finland",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-23T16:54:36+00:00"
-   },
-   {
-    "id": "8927df576f20",
-    "title": "Lawyers for wealthy US activist ask Irish court to rule raid on Dublin home illegal",
-    "country": "Ireland",
-    "city": "Dublin",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-23T16:23:09+00:00"
-   },
-   {
-    "id": "aab9fd5e007a",
-    "title": "France: 2027 presidential election dates changed",
-    "country": "France",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-24T09:59:54+00:00"
-   },
-   {
-    "id": "bb9ef61cacb9",
-    "title": "Snow dusts Australia’s alpine peaks the day before a ‘cold, wet and windy’ Christmas Day",
-    "country": "United Kingdom",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-24T04:56:33+00:00"
-   },
-   {
-    "id": "bd7b54582609",
-    "title": "Finland shoots down unidentified aerial object that entered airspace from Russia",
-    "country": "Finland",
-    "city": null,
-    "category": "transport",
-    "severity": 2,
-    "confidence": "C4",
-    "time": "2026-12-23T20:48:48+00:00"
-   },
-   {
-    "id": "250e67c02e85",
-    "title": "France's 2027 presidential election brought forward to avoid post-May Day vote",
-    "country": "United Kingdom",
-    "city": "London",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-23T16:23:33+00:00"
-   },
-   {
-    "id": "749f5322c4e9",
-    "title": "France's 2027 presidential election brought forward to avoid post-May Day vote",
-    "country": "France",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-23T15:21:42+00:00"
    }
   ],
   "Oceania": [

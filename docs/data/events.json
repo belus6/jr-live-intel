@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-24T14:51:09.943953+00:00",
+ "generated": "2026-12-24T20:28:51.571992+00:00",
  "sample": false,
- "count": 510,
+ "count": 515,
  "events": [
   {
    "title": "Bangladesh: Hasina plans return despite death sentence",
@@ -48,11 +48,16 @@
      "name": "France 24",
      "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
      "tier": "B"
+    },
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+     "tier": "B"
     }
    ],
    "first_seen": "2026-12-24T14:51:09.943953+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
+   "confidence": "B2",
+   "corroboration": 2,
    "id": "c083fc7a8038",
    "flag": "🇵🇰",
    "region": "South Asia",
@@ -365,6 +370,62 @@
    "flag": "🇭🇹",
    "region": "Latin America & Caribbean",
    "baseline": 4.53,
+   "watch": []
+  },
+  {
+   "title": "Guinea-Bissau's interim leader pardons 9 jailed over failed 2022 coup",
+   "summary": "",
+   "url": "http://www.africanews.com/2026/12/24/guinea-bissaus-interim-leader-pardons-9-jailed-over-failed-2022-coup/",
+   "time": "2026-12-24T16:43:09+00:00",
+   "tier": "C",
+   "category": "political",
+   "country": "Guinea-Bissau",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 4,
+   "sources": [
+    {
+     "name": "Africanews",
+     "url": "http://www.africanews.com/2026/12/24/guinea-bissaus-interim-leader-pardons-9-jailed-over-failed-2022-coup/",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-12-24T20:28:51.571992+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "aedc148e9e79",
+   "flag": "🇬🇼",
+   "region": "Sub-Saharan Africa",
+   "baseline": 4.27,
+   "watch": []
+  },
+  {
+   "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+   "summary": "",
+   "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+   "time": "2026-12-24T11:13:06+00:00",
+   "tier": "B",
+   "category": "terrorism",
+   "country": "Pakistan",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 4,
+   "sources": [
+    {
+     "name": "NPR World",
+     "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-24T20:28:51.571992+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "00d646fc0c3f",
+   "flag": "🇵🇰",
+   "region": "South Asia",
+   "baseline": 4.31,
    "watch": []
   },
   {
@@ -887,90 +948,6 @@
    "watch": []
   },
   {
-   "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
-   "summary": "",
-   "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
-   "time": "2026-12-20T18:37:44+00:00",
-   "tier": "B",
-   "category": "terrorism",
-   "country": "Israel",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 4,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-20T19:53:52.673936+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "61aef6a28aa4",
-   "flag": "🇮🇱",
-   "region": "Middle East & N. Africa",
-   "baseline": 2.89,
-   "watch": []
-  },
-  {
-   "title": "Jordan executes nine convicted of ‘terrorist’ crimes",
-   "summary": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
-   "time": "2026-12-20T16:39:47+00:00",
-   "tier": "B",
-   "category": "terrorism",
-   "country": "Jordan",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 4,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-20T19:53:52.673936+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "c3cc8892953d",
-   "flag": "🇯🇴",
-   "region": "Middle East & N. Africa",
-   "baseline": 2.62,
-   "watch": []
-  },
-  {
-   "title": "France holds teens on terror charges over suspected plot against hard-left",
-   "summary": "",
-   "url": "https://www.france24.com/en/france-holds-teens-on-terror-charges-over-suspected-plot-against-hard-left",
-   "time": "2026-12-20T15:35:27+00:00",
-   "tier": "B",
-   "category": "terrorism",
-   "country": "France",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 4,
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/france-holds-teens-on-terror-charges-over-suspected-plot-against-hard-left",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-20T15:57:31.886859+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "3408cf20a8d0",
-   "flag": "🇫🇷",
-   "region": "Western Europe",
-   "baseline": 1.39,
-   "watch": []
-  },
-  {
    "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
    "summary": "On 12/19/2026 9:36:22 PM, an earthquake occurred in Turkey potentially affecting 50 thousand (in MMI>=VII). The earthquake had Magnitude 5.8M, Depth:10km.",
    "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
@@ -996,34 +973,6 @@
    "flag": "🇹🇷",
    "region": "Middle East & N. Africa",
    "baseline": 2.78,
-   "watch": []
-  },
-  {
-   "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
-   "summary": "",
-   "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
-   "time": "2026-12-19T18:33:08+00:00",
-   "tier": "B",
-   "category": "hazard",
-   "country": "Ecuador",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 4,
-   "sources": [
-    {
-     "name": "The Guardian World",
-     "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-19T18:43:55.244679+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "fb9683750a02",
-   "flag": "🇪🇨",
-   "region": "Latin America & Caribbean",
-   "baseline": 3.18,
    "watch": []
   },
   {
@@ -1169,6 +1118,202 @@
    "watch": []
   },
   {
+   "title": "Christmas: What do Ukrainians and Russians think about the truce?",
+   "summary": "",
+   "url": "https://www.france24.com/en/video/20261224-christmas-what-do-ukrainians-and-russians-think-about-the-truce",
+   "time": "2026-12-24T17:15:11+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Russia",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261224-christmas-what-do-ukrainians-and-russians-think-about-the-truce",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-24T20:28:51.571992+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "895886e16444",
+   "flag": "🇷🇺",
+   "region": "Eastern Europe",
+   "baseline": 4.39,
+   "watch": []
+  },
+  {
+   "title": "What Africa can learn from Latin America in building economic resilience {Business Africa}}",
+   "summary": "",
+   "url": "http://www.africanews.com/2026/12/24/what-africa-can-learn-from-latin-america-in-building-economic-resilience-business-africa/",
+   "time": "2026-12-24T17:12:17+00:00",
+   "tier": "C",
+   "category": "conflict",
+   "country": "United States",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "Africanews",
+     "url": "http://www.africanews.com/2026/12/24/what-africa-can-learn-from-latin-america-in-building-economic-resilience-business-africa/",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-12-24T20:28:51.571992+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "05b05c37d2f9",
+   "flag": "🇺🇸",
+   "region": "North America",
+   "baseline": 1.97,
+   "watch": []
+  },
+  {
+   "title": "Belgium's king uses Christmas message to call for end to political crisis",
+   "summary": "",
+   "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+   "time": "2026-12-24T16:58:08+00:00",
+   "tier": "B",
+   "category": "political",
+   "country": "Belgium",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-24T20:28:51.571992+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "08ebe479ebaa",
+   "flag": "🇧🇪",
+   "region": "Western Europe",
+   "baseline": 1.27,
+   "watch": []
+  },
+  {
+   "title": "'Who cares — it won't withstand a missile': Law enforcement uncovers alleged corruption in energy protection projects",
+   "summary": "",
+   "url": "https://kyivindependent.com/who-cares-it-wont-withstand-a-missile-ukraine-uncovers-alleged-corruption-in-energy-protection-projects/",
+   "time": "2026-12-24T16:46:33+00:00",
+   "tier": "C",
+   "category": "conflict",
+   "country": "Russia",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/who-cares-it-wont-withstand-a-missile-ukraine-uncovers-alleged-corruption-in-energy-protection-projects/",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-12-24T20:28:51.571992+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "205954e31f94",
+   "flag": "🇷🇺",
+   "region": "Eastern Europe",
+   "baseline": 4.39,
+   "watch": []
+  },
+  {
+   "title": "Sudan Humanitarian Fund (SHF): 2026 Eighth Reserve Allocation Strategy",
+   "summary": "Country: Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Nearly four years into the conflict, the people of Sudan face the world's largest humanitarian crisis, and in 2027 their resilience is being tested as never before. Some 34.3 million people will need assistance, and 3.5 million face catastrophic conditions. Families are being uprooted a",
+   "url": "https://reliefweb.int/report/sudan/sudan-humanitarian-fund-shf-2026-eighth-reserve-allocation-strategy",
+   "time": "2026-12-24T16:06:14+00:00",
+   "tier": "A",
+   "category": "conflict",
+   "country": "Sudan",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "ReliefWeb updates",
+     "url": "https://reliefweb.int/report/sudan/sudan-humanitarian-fund-shf-2026-eighth-reserve-allocation-strategy",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-24T20:28:51.571992+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "456aa71d6d89",
+   "flag": "🇸🇩",
+   "region": "Middle East & N. Africa",
+   "baseline": 4.76,
+   "watch": []
+  },
+  {
+   "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+   "summary": "",
+   "url": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
+   "time": "2026-12-24T15:54:34+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Ukraine",
+   "city": "Kyiv",
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-24T20:28:51.571992+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "3f8cdf667245",
+   "flag": "🇺🇦",
+   "region": "Eastern Europe",
+   "baseline": 3.63,
+   "watch": []
+  },
+  {
+   "title": "Guinea-Bissau's foreign minister announces resignation",
+   "summary": "",
+   "url": "http://www.africanews.com/2026/12/24/guinea-bissaus-foreign-minister-announces-resignation/",
+   "time": "2026-12-24T14:58:37+00:00",
+   "tier": "C",
+   "category": "political",
+   "country": "Guinea-Bissau",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "Africanews",
+     "url": "http://www.africanews.com/2026/12/24/guinea-bissaus-foreign-minister-announces-resignation/",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-12-24T20:28:51.571992+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "8dff084b17c6",
+   "flag": "🇬🇼",
+   "region": "Sub-Saharan Africa",
+   "baseline": 4.27,
+   "watch": []
+  },
+  {
    "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
    "summary": "",
    "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
@@ -1275,6 +1420,39 @@
    "confidence": "B3",
    "corroboration": 1,
    "id": "11c39a1da3e5",
+   "flag": "🇺🇦",
+   "region": "Eastern Europe",
+   "baseline": 3.63,
+   "watch": []
+  },
+  {
+   "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+   "summary": "",
+   "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+   "time": "2026-12-24T13:52:43+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Ukraine",
+   "city": "Kyiv",
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+     "tier": "B"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261224-ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-24T20:28:51.571992+00:00",
+   "confidence": "B2",
+   "corroboration": 2,
+   "id": "e23188ba1651",
    "flag": "🇺🇦",
    "region": "Eastern Europe",
    "baseline": 3.63,
@@ -1661,11 +1839,16 @@
      "name": "Kyiv Independent",
      "url": "https://kyivindependent.com/us-launches-christmas-ceasefire-monitoring-mechanism-as-ukraine-fears-russian-violations/",
      "tier": "C"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks",
+     "tier": "B"
     }
    ],
    "first_seen": "2026-12-24T14:51:09.943953+00:00",
-   "confidence": "C4",
-   "corroboration": 1,
+   "confidence": "C2",
+   "corroboration": 2,
    "id": "4e82e3301df7",
    "flag": "🇺🇦",
    "region": "Eastern Europe",
@@ -4460,34 +4643,6 @@
    "watch": []
   },
   {
-   "title": "Zelensky approves new long-range strikes against Russia",
-   "summary": "",
-   "url": "https://kyivindependent.com/zelensky-approves-new-long-range-strikes-against-russia/",
-   "time": "2026-12-21T19:43:47+00:00",
-   "tier": "C",
-   "category": "conflict",
-   "country": "Ukraine",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/zelensky-approves-new-long-range-strikes-against-russia/",
-     "tier": "C"
-    }
-   ],
-   "first_seen": "2026-12-22T01:01:49.399553+00:00",
-   "confidence": "C4",
-   "corroboration": 1,
-   "id": "768639495e1e",
-   "flag": "🇺🇦",
-   "region": "Eastern Europe",
-   "baseline": 3.63,
-   "watch": []
-  },
-  {
    "title": "Ukraine war latest: Ukraine's veterans affairs minister announces decision to join military amid calls for his resignation",
    "summary": "",
    "url": "https://kyivindependent.com/ukraine-war-latest-ukraines-veterans-affairs-minister-announces-decision-to-join-military-amid-calls-for-his-resignation/",
@@ -4516,34 +4671,6 @@
    "watch": []
   },
   {
-   "title": "Libya's Haftar steps aside for son, WHO chief urges ebola ceasefire [Africanews Today]",
-   "summary": "",
-   "url": "http://www.africanews.com/2026/12/21/libyas-haftar-steps-aside-for-son-who-chief-urges-ebola-ceasefire/",
-   "time": "2026-12-21T18:01:24+00:00",
-   "tier": "C",
-   "category": "conflict",
-   "country": "Libya",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Africanews",
-     "url": "http://www.africanews.com/2026/12/21/libyas-haftar-steps-aside-for-son-who-chief-urges-ebola-ceasefire/",
-     "tier": "C"
-    }
-   ],
-   "first_seen": "2026-12-22T01:01:49.399553+00:00",
-   "confidence": "C4",
-   "corroboration": 1,
-   "id": "b464ce6c2d2b",
-   "flag": "🇱🇾",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.79,
-   "watch": []
-  },
-  {
    "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
    "summary": "",
    "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
@@ -4569,92 +4696,6 @@
    "flag": "🇨🇱",
    "region": "Latin America & Caribbean",
    "baseline": 1.62,
-   "watch": []
-  },
-  {
-   "title": "Macron calls for new force, Israeli withdrawal from Lebanon during UN peacekeeper visit",
-   "summary": "",
-   "url": "https://www.france24.com/en/middle-east/20261221-macron-in-lebanon-calls-for-new-international-force-for-southern-lebanon",
-   "time": "2026-12-21T16:13:33+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "Lebanon",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261221-macron-in-lebanon-calls-for-new-international-force-for-southern-lebanon",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-22T01:01:49.399553+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "52f21afa6e34",
-   "flag": "🇱🇧",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.29,
-   "watch": [
-    "Field staff, Lebanon"
-   ]
-  },
-  {
-   "title": "Bee invasion brings Benin football match to a dramatic halt",
-   "summary": "",
-   "url": "http://www.africanews.com/2026/12/21/bee-invasion-brings-benin-football-match-to-a-dramatic-halt/",
-   "time": "2026-12-21T15:59:19+00:00",
-   "tier": "C",
-   "category": "conflict",
-   "country": "Benin",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Africanews",
-     "url": "http://www.africanews.com/2026/12/21/bee-invasion-brings-benin-football-match-to-a-dramatic-halt/",
-     "tier": "C"
-    }
-   ],
-   "first_seen": "2026-12-21T18:40:14.804668+00:00",
-   "confidence": "C4",
-   "corroboration": 1,
-   "id": "09a723030c34",
-   "flag": "🇧🇯",
-   "region": "Sub-Saharan Africa",
-   "baseline": 3.24,
-   "watch": []
-  },
-  {
-   "title": "Sudan drone attack kills more than 40 civilians, says MSF",
-   "summary": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf?traffic_source=rss",
-   "time": "2026-12-21T15:48:12+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "Sudan",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf?traffic_source=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-21T18:40:14.804668+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "82cb67178220",
-   "flag": "🇸🇩",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.76,
    "watch": []
   },
   {
@@ -5078,87 +5119,341 @@
    "watch": []
   },
   {
-   "title": "EU passes new Russia sanctions package, but the system is showing signs of fatigue",
-   "summary": "",
-   "url": "https://kyivindependent.com/eu-passes-new-russia-sanctions-package-but-the-system-is-showing-signs-of-fatigue/",
-   "time": "2026-12-17T17:47:55+00:00",
-   "tier": "C",
-   "category": "political",
-   "country": "Russia",
-   "city": "Moscow",
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/eu-passes-new-russia-sanctions-package-but-the-system-is-showing-signs-of-fatigue/",
-     "tier": "C"
-    }
-   ],
-   "first_seen": "2026-12-17T19:21:51.417356+00:00",
-   "confidence": "C4",
-   "corroboration": 1,
-   "id": "bcf51009e682",
-   "flag": "🇷🇺",
-   "region": "Eastern Europe",
-   "baseline": 4.39,
-   "watch": []
-  },
-  {
-   "title": "EU court backs sanctions against Russian oligarchs, overturning earlier ruling",
-   "summary": "",
-   "url": "https://kyivindependent.com/eu-court-backs-sanctions-against-russian-oligarchs-overturning-earlier-ruling/",
-   "time": "2026-12-17T17:41:13+00:00",
-   "tier": "C",
-   "category": "political",
-   "country": "Ukraine",
+   "title": "South Sudan Humanitarian Update (1-22 December 2026)",
+   "summary": "Countries: South Sudan, Democratic Republic of the Congo, Kenya Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Highlights A US$5 million allocation from the South Sudan Humanitarian Fund will provide emergency food assistance for 167,000 people to help avert famine in Jonglei State. At least 8.7 million people are projected to face Crisis or worse",
+   "url": "https://reliefweb.int/report/south-sudan/south-sudan-humanitarian-update-1-22-december-2026",
+   "time": "2026-12-24T19:17:08+00:00",
+   "tier": "A",
+   "category": "health",
+   "country": "Sudan",
    "city": null,
    "lat": null,
    "lon": null,
-   "severity": 3,
+   "severity": 2,
    "sources": [
     {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/eu-court-backs-sanctions-against-russian-oligarchs-overturning-earlier-ruling/",
-     "tier": "C"
+     "name": "ReliefWeb updates",
+     "url": "https://reliefweb.int/report/south-sudan/south-sudan-humanitarian-update-1-22-december-2026",
+     "tier": "A"
     }
    ],
-   "first_seen": "2026-12-17T19:21:51.417356+00:00",
-   "confidence": "C4",
+   "first_seen": "2026-12-24T20:28:51.571992+00:00",
+   "confidence": "A1",
    "corroboration": 1,
-   "id": "50a0ac653abd",
-   "flag": "🇺🇦",
-   "region": "Eastern Europe",
-   "baseline": 3.63,
+   "id": "070e1021da21",
+   "flag": "🇸🇩",
+   "region": "Middle East & N. Africa",
+   "baseline": 4.76,
    "watch": []
   },
   {
-   "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
+   "title": "Man arrested over fatal stabbing of 17-year-old boy in south-east London",
    "summary": "",
-   "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
-   "time": "2026-12-17T14:54:44+00:00",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/24/man-arrested-in-connection-with-fatal-stabbing-17-year-old-boy-in-south-east-london",
+   "time": "2026-12-24T18:55:36+00:00",
    "tier": "B",
-   "category": "political",
-   "country": "Belgium",
-   "city": "Brussels",
+   "category": "crime",
+   "country": "United Kingdom",
+   "city": "London",
    "lat": null,
    "lon": null,
-   "severity": 3,
+   "severity": 2,
    "sources": [
     {
      "name": "The Guardian World",
-     "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/24/man-arrested-in-connection-with-fatal-stabbing-17-year-old-boy-in-south-east-london",
      "tier": "B"
     }
    ],
-   "first_seen": "2026-12-17T19:21:51.417356+00:00",
+   "first_seen": "2026-12-24T20:28:51.571992+00:00",
    "confidence": "B3",
    "corroboration": 1,
-   "id": "b1ee9380562b",
-   "flag": "🇧🇪",
+   "id": "6c00b9b3f7d7",
+   "flag": "🇬🇧",
    "region": "Western Europe",
-   "baseline": 1.27,
+   "baseline": 1.29,
+   "watch": []
+  },
+  {
+   "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+   "summary": "",
+   "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
+   "time": "2026-12-24T18:38:02+00:00",
+   "tier": "B",
+   "category": "unrest",
+   "country": "Lebanon",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-24T20:28:51.571992+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "7f2912d0845c",
+   "flag": "🇱🇧",
+   "region": "Middle East & N. Africa",
+   "baseline": 4.29,
+   "watch": [
+    "Field staff, Lebanon"
+   ]
+  },
+  {
+   "title": "M5.1 earthquake, 130 km S of Kokopo, Papua New Guinea",
+   "summary": "Depth 10 km. Alert: none.",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8cb",
+   "time": "2026-12-24T16:59:57.192000+00:00",
+   "tier": "A",
+   "category": "hazard",
+   "country": "Papua New Guinea",
+   "city": null,
+   "lat": -5.5214,
+   "lon": 152.1982,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "USGS earthquakes M4.5+",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8cb",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-24T20:28:51.571992+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "17351dc1bd31",
+   "flag": "🇵🇬",
+   "region": "East & SE Asia",
+   "baseline": 3.3,
+   "watch": []
+  },
+  {
+   "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
+   "summary": "",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
+   "time": "2026-12-24T16:56:34+00:00",
+   "tier": "B",
+   "category": "hazard",
+   "country": "United States",
+   "city": "New York",
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-24T20:28:51.571992+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "359109e4b546",
+   "flag": "🇺🇸",
+   "region": "North America",
+   "baseline": 1.97,
+   "watch": []
+  },
+  {
+   "title": "DR Congo: RD Congo : Situation humanitaire dans la province d'Ituri – rapport de situation #12, 24 décembre 2026",
+   "summary": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. FAITS SAILLANTS • Le regain de violences dans le territoire de Djugu contraint environ 80 000 personnes au déplacement, exacerbe les besoins humanitaires et restreint l’accès humanitaire ; • Les affrontements armés autour du site de déplacés de Plaine Savo, da",
+   "url": "https://reliefweb.int/report/democratic-republic-congo/rd-congo-situation-humanitaire-dans-la-province-dituri-rapport-de-situation-12-24-decembre-2026",
+   "time": "2026-12-24T16:44:17+00:00",
+   "tier": "A",
+   "category": "health",
+   "country": "DRC",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "ReliefWeb updates",
+     "url": "https://reliefweb.int/report/democratic-republic-congo/rd-congo-situation-humanitaire-dans-la-province-dituri-rapport-de-situation-12-24-decembre-2026",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-24T20:28:51.571992+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "b6cd799666c1",
+   "flag": "🇨🇩",
+   "region": "Sub-Saharan Africa",
+   "baseline": 4.69,
+   "watch": []
+  },
+  {
+   "title": "26 miners rescued from flooded gold mine in northern Bolivia",
+   "summary": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
+   "time": "2026-12-24T16:36:17+00:00",
+   "tier": "B",
+   "category": "hazard",
+   "country": "Bolivia",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-24T20:28:51.571992+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "9447981395db",
+   "flag": "🇧🇴",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.09,
+   "watch": []
+  },
+  {
+   "title": "M5.0 earthquake, 17 km NNE of Dharamsala, India",
+   "summary": "Depth 10 km. Alert: none.",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8c3",
+   "time": "2026-12-24T16:23:53.844000+00:00",
+   "tier": "A",
+   "category": "hazard",
+   "country": "India",
+   "city": null,
+   "lat": 32.3667,
+   "lon": 76.39,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "USGS earthquakes M4.5+",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8c3",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-24T20:28:51.571992+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "51675477242b",
+   "flag": "🇮🇳",
+   "region": "South Asia",
+   "baseline": 2.54,
+   "watch": []
+  },
+  {
+   "title": "France's presidential election: Shorter campaigns \"favour better-known candidates\"",
+   "summary": "",
+   "url": "https://www.france24.com/en/video/20261224-france-s-presidential-election-shorter-campaigns-favour-better-known-candidates",
+   "time": "2026-12-24T15:51:46+00:00",
+   "tier": "B",
+   "category": "unrest",
+   "country": "France",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261224-france-s-presidential-election-shorter-campaigns-favour-better-known-candidates",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-24T20:28:51.571992+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "91ae7fa84f87",
+   "flag": "🇫🇷",
+   "region": "Western Europe",
+   "baseline": 1.39,
+   "watch": []
+  },
+  {
+   "title": "Macron condemns Tehran's 'hostile actions' against France in call with Iranian president",
+   "summary": "",
+   "url": "https://www.france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian",
+   "time": "2026-12-24T15:18:33+00:00",
+   "tier": "B",
+   "category": "cyber",
+   "country": "Iran",
+   "city": "Tehran",
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-24T20:28:51.571992+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "2febf6c09c40",
+   "flag": "🇮🇷",
+   "region": "Middle East & N. Africa",
+   "baseline": 4.58,
+   "watch": []
+  },
+  {
+   "title": "M4.5 earthquake, 17 km ENE of San Clemente, Chile",
+   "summary": "Depth 93 km. Alert: none.",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bl",
+   "time": "2026-12-24T14:41:51.035000+00:00",
+   "tier": "A",
+   "category": "hazard",
+   "country": "Chile",
+   "city": null,
+   "lat": -35.4832,
+   "lon": -71.3057,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "USGS earthquakes M4.5+",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bl",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-24T20:28:51.571992+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "62c2326bf528",
+   "flag": "🇨🇱",
+   "region": "Latin America & Caribbean",
+   "baseline": 1.62,
+   "watch": []
+  },
+  {
+   "title": "M5.3 earthquake, 76 km SSE of Pondaguitan, Philippines",
+   "summary": "Depth 115 km. Alert: none.",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bk",
+   "time": "2026-12-24T14:37:12.397000+00:00",
+   "tier": "A",
+   "category": "hazard",
+   "country": "Philippines",
+   "city": null,
+   "lat": 5.6923,
+   "lon": 126.344,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "USGS earthquakes M4.5+",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bk",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-24T20:28:51.571992+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "d70a0bfd286d",
+   "flag": "🇵🇭",
+   "region": "East & SE Asia",
+   "baseline": 3.11,
    "watch": []
   },
   {
@@ -8114,6 +8409,34 @@
    "watch": []
   },
   {
+   "title": "Green forest fire notification in South Sudan",
+   "summary": "On 13/12/2026, a forest fire started in South Sudan, until 23/12/2026.",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034720",
+   "time": "2026-12-23T00:07:36+00:00",
+   "tier": "A",
+   "category": "hazard",
+   "country": "Sudan",
+   "city": null,
+   "lat": 5.245390578928291,
+   "lon": 29.83300019626225,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "GDACS disaster alerts",
+     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034720",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-24T20:28:51.571992+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "8a90971c128d",
+   "flag": "🇸🇩",
+   "region": "Middle East & N. Africa",
+   "baseline": 4.76,
+   "watch": []
+  },
+  {
    "title": "M4.7 earthquake, 62 km NW of Abra Pampa, Argentina",
    "summary": "Depth 267 km. Alert: none.",
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7zv",
@@ -8508,34 +8831,6 @@
    "watch": []
   },
   {
-   "title": "Met launches murder inquiry after 17-year-old found with stab wounds after car crash",
-   "summary": "",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry",
-   "time": "2026-12-22T18:28:05+00:00",
-   "tier": "B",
-   "category": "crime",
-   "country": "United Kingdom",
-   "city": "London",
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "The Guardian World",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-22T20:58:32.675172+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "783ce23ce077",
-   "flag": "🇬🇧",
-   "region": "Western Europe",
-   "baseline": 1.29,
-   "watch": []
-  },
-  {
    "title": "M5.4 earthquake, 120 km S of Akureyri, Iceland",
    "summary": "Depth 10 km. Alert: green.",
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7xj",
@@ -8562,36 +8857,6 @@
    "region": "Western Europe",
    "baseline": 1.0,
    "watch": []
-  },
-  {
-   "title": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
-   "summary": "",
-   "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-world-4025-rdf",
-   "time": "2026-12-22T17:11:00+00:00",
-   "tier": "B",
-   "category": "unrest",
-   "country": "Lebanon",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "Deutsche Welle",
-     "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-world-4025-rdf",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-22T20:58:32.675172+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "63a73636fcba",
-   "flag": "🇱🇧",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.29,
-   "watch": [
-    "Field staff, Lebanon"
-   ]
   },
   {
    "title": "M4.8 earthquake, 2 km WNW of Agrón, Spain",
@@ -8647,34 +8912,6 @@
    "flag": "🇸🇳",
    "region": "Sub-Saharan Africa",
    "baseline": 2.84,
-   "watch": []
-  },
-  {
-   "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
-   "summary": "",
-   "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
-   "time": "2026-12-22T15:57:53+00:00",
-   "tier": "B",
-   "category": "crime",
-   "country": "Argentina",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "The Guardian World",
-     "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-22T20:58:32.675172+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "d53687390755",
-   "flag": "🇦🇷",
-   "region": "Latin America & Caribbean",
-   "baseline": 2.14,
    "watch": []
   },
   {
@@ -9655,34 +9892,6 @@
    "flag": "🇺🇸",
    "region": "North America",
    "baseline": 1.97,
-   "watch": []
-  },
-  {
-   "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
-   "summary": "",
-   "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss",
-   "time": "2026-12-21T20:27:31+00:00",
-   "tier": "B",
-   "category": "cyber",
-   "country": "Spain",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-22T01:01:49.399553+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "8381f341691a",
-   "flag": "🇪🇸",
-   "region": "Western Europe",
-   "baseline": 1.39,
    "watch": []
   },
   {
@@ -11401,34 +11610,6 @@
    "watch": []
   },
   {
-   "title": "M4.5 earthquake, Kermadec Islands, New Zealand",
-   "summary": "Depth 214 km. Alert: none.",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7b4",
-   "time": "2026-12-19T18:29:59.491000+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "New Zealand",
-   "city": null,
-   "lat": -29.0162,
-   "lon": -178.6966,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "USGS earthquakes M4.5+",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7b4",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-19T21:44:17.699621+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "fb8bad079bd1",
-   "flag": "🇳🇿",
-   "region": "Oceania",
-   "baseline": 1.05,
-   "watch": []
-  },
-  {
    "title": "IMF unlocks 755 million dollars for DR Congo amid Ebola outbreak",
    "summary": "",
    "url": "http://www.africanews.com/2026/12/19/imf-unlocks-755-million-dollars-for-dr-congo-amid-ebola-outbreak/",
@@ -12912,34 +13093,6 @@
    "flag": "🇧🇧",
    "region": "Latin America & Caribbean",
    "baseline": 1.62,
-   "watch": []
-  },
-  {
-   "title": "DR Congo: Ebola Response: Six-Month Update",
-   "summary": "Countries: Democratic Republic of the Congo, Kenya, Nigeria, South Sudan, Uganda Source: International Medical Corps Please refer to the attached file. On May 15, 2026, Ministry of Public Health, Hygiene and Social Welfare in the Democratic Republic of the Congo (DRC) declared an outbreak of Ebola virus disease. Since then, the outbreak—caused by the rare Bundibugyo strain—has spread across eight ",
-   "url": "https://reliefweb.int/report/democratic-republic-congo/ebola-response-six-month-update",
-   "time": "2026-12-10T19:47:47+00:00",
-   "tier": "A",
-   "category": "health",
-   "country": "Sudan",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "ReliefWeb updates",
-     "url": "https://reliefweb.int/report/democratic-republic-congo/ebola-response-six-month-update",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-11T03:43:46.867336+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "d6343ad31e4c",
-   "flag": "🇸🇩",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.76,
    "watch": []
   },
   {
