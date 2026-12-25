@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-25T00:36:55.665111+00:00",
+ "generated": "2026-12-25T07:00:43.313153+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 49,
-  "3": 41,
-  "4": 4,
-  "5": 3
+  "2": 38,
+  "3": 36,
+  "4": 3,
+  "5": 2
  },
  "watch_hits": [
   "7f2912d0845c",
@@ -56,6 +56,16 @@
     "time": "2026-12-24T11:13:06+00:00"
    },
    {
+    "id": "501ca80a6f6c",
+    "title": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
+    "country": "Nepal",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-25T05:00:43+00:00"
+   },
+   {
     "id": "51675477242b",
     "title": "M5.0 earthquake, 17 km NNE of Dharamsala, India",
     "country": "India",
@@ -74,39 +84,9 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-24T08:57:40+00:00"
-   },
-   {
-    "id": "c0c23f20bbce",
-    "title": "M4.8 earthquake, 15 km NNE of Netrakona, Bangladesh",
-    "country": "Bangladesh",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-24T05:23:15.754000+00:00"
-   },
-   {
-    "id": "f0902e158b8b",
-    "title": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
-    "country": "Bangladesh",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-24T02:00:38+00:00"
    }
   ],
   "Sub-Saharan Africa": [
-   {
-    "id": "c338cbbe61af",
-    "title": "UNICEF Mozambique Humanitarian Situation Report No 8, August 2026",
-    "country": "Mozambique",
-    "city": null,
-    "category": "health",
-    "severity": 5,
-    "confidence": "A1",
-    "time": "2026-12-24T02:55:24+00:00"
-   },
    {
     "id": "aedc148e9e79",
     "title": "Guinea-Bissau's interim leader pardons 9 jailed over failed 2022 coup",
@@ -116,16 +96,6 @@
     "severity": 4,
     "confidence": "C4",
     "time": "2026-12-24T16:43:09+00:00"
-   },
-   {
-    "id": "2d2f3cbce3d0",
-    "title": "DR Congo: DRC: Violence in South Kivu forces patients and healthcare workers to flee and jeopardises access to care for thousands",
-    "country": "Burundi",
-    "city": null,
-    "category": "conflict",
-    "severity": 4,
-    "confidence": "A1",
-    "time": "2026-12-24T02:10:59+00:00"
    },
    {
     "id": "8dff084b17c6",
@@ -168,17 +138,57 @@
     "time": "2026-12-24T12:35:23+00:00"
    },
    {
-    "id": "b6cd799666c1",
-    "title": "DR Congo: RD Congo : Situation humanitaire dans la province d'Ituri – rapport de situation #12, 24 décembre 2026",
+    "id": "a427245e686d",
+    "title": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
     "country": "DRC",
+    "city": "Kinshasa",
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-25T03:45:37+00:00"
+   },
+   {
+    "id": "372af53150ee",
+    "title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+    "country": "DRC",
+    "city": "Kinshasa",
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-25T03:31:33+00:00"
+   },
+   {
+    "id": "09478ddb4214",
+    "title": "M4.8 earthquake, 17 km WSW of Orkney, South Africa",
+    "country": "South Africa",
     "city": null,
-    "category": "health",
+    "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-24T16:44:17+00:00"
+    "time": "2026-12-25T02:47:09.136000+00:00"
    }
   ],
   "Eastern Europe": [
+   {
+    "id": "58520f67a7f3",
+    "title": "Pope Leo prays for peace as world celebrates Christmas",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B2",
+    "time": "2026-12-25T03:25:43+00:00"
+   },
+   {
+    "id": "1f5a009e71f3",
+    "title": "Ukraine: Is there any chance of an extension to the ceasefire?",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B2",
+    "time": "2026-12-24T17:01:11+00:00"
+   },
    {
     "id": "e23188ba1651",
     "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
@@ -200,6 +210,26 @@
     "time": "2026-12-24T08:32:09+00:00"
    },
    {
+    "id": "66ee4b4770ec",
+    "title": "Ukraine war live: four injured in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-25T06:18:22+00:00"
+   },
+   {
+    "id": "b99518d18323",
+    "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-25T03:58:01+00:00"
+   },
+   {
     "id": "7abd7efc70e3",
     "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
     "country": "Ukraine",
@@ -218,46 +248,6 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-24T20:19:29+00:00"
-   },
-   {
-    "id": "895886e16444",
-    "title": "Christmas: What do Ukrainians and Russians think about the truce?",
-    "country": "Russia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-24T17:15:11+00:00"
-   },
-   {
-    "id": "205954e31f94",
-    "title": "'Who cares — it won't withstand a missile': Law enforcement uncovers alleged corruption in energy protection projects",
-    "country": "Russia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-24T16:46:33+00:00"
-   },
-   {
-    "id": "3f8cdf667245",
-    "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-    "country": "Ukraine",
-    "city": "Kyiv",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-24T15:54:34+00:00"
-   },
-   {
-    "id": "2e1db62a2845",
-    "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-    "country": "Russia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-24T14:40:34+00:00"
    }
   ],
   "Latin America & Caribbean": [
@@ -290,6 +280,16 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-24T09:34:10+00:00"
+   },
+   {
+    "id": "9793c0350030",
+    "title": "M4.5 earthquake, 93 km SSW of Atocha, Bolivia",
+    "country": "Bolivia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-25T03:29:13.181000+00:00"
    },
    {
     "id": "9447981395db",
@@ -330,16 +330,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-24T12:13:31+00:00"
-   },
-   {
-    "id": "fda3efae2670",
-    "title": "Peru: Rescuers search for 60 missing after landslide kills 61",
-    "country": "Peru",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "C4",
-    "time": "2026-12-24T10:14:01+00:00"
    }
   ],
   "North America": [
@@ -354,26 +344,6 @@
     "time": "2026-12-24T17:12:17+00:00"
    },
    {
-    "id": "5f24215e06e4",
-    "title": "U.S. and China agree to extend their trade truce for 6 months until July",
-    "country": "United States",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-24T06:33:05+00:00"
-   },
-   {
-    "id": "3b143ee2f646",
-    "title": "U.S. and China agree to extend their trade truce for 6 months",
-    "country": "United States",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-24T06:33:05+00:00"
-   },
-   {
     "id": "4ed347864c95",
     "title": "Heavy rain and snow disrupt holiday air travel across the eastern US",
     "country": "United States",
@@ -382,6 +352,16 @@
     "severity": 2,
     "confidence": "B2",
     "time": "2026-12-24T07:39:57+00:00"
+   },
+   {
+    "id": "368425ecabf2",
+    "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+    "country": "Canada",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-25T01:21:15+00:00"
    },
    {
     "id": "edf3863eb2d7",
@@ -426,16 +406,6 @@
     "time": "2026-12-24T16:58:08+00:00"
    },
    {
-    "id": "6f19799434e8",
-    "title": "Finland shoots down flying object, probes suspected airspace violation",
-    "country": "Finland",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-24T03:46:57+00:00"
-   },
-   {
     "id": "6c00b9b3f7d7",
     "title": "Man arrested over fatal stabbing of 17-year-old boy in south-east London",
     "country": "United Kingdom",
@@ -464,16 +434,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-24T09:59:54+00:00"
-   },
-   {
-    "id": "bb9ef61cacb9",
-    "title": "Snow dusts Australia’s alpine peaks the day before a ‘cold, wet and windy’ Christmas Day",
-    "country": "United Kingdom",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-24T04:56:33+00:00"
    }
   ],
   "Middle East & N. Africa": [
@@ -498,26 +458,6 @@
     "time": "2026-12-24T11:43:44+00:00"
    },
    {
-    "id": "ed59baaa79df",
-    "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
-    "country": "Yemen",
-    "city": "Sanaa",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-24T04:36:40+00:00"
-   },
-   {
-    "id": "fba2d1f572b1",
-    "title": "Pakistani air strikes kill several in Afghanistan as cross-border fighting escalates",
-    "country": "Afghanistan",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-24T04:19:44+00:00"
-   },
-   {
     "id": "2febf6c09c40",
     "title": "Macron condemns Tehran's 'hostile actions' against France in call with Iranian president",
     "country": "Iran",
@@ -526,6 +466,16 @@
     "severity": 2,
     "confidence": "B2",
     "time": "2026-12-24T15:18:33+00:00"
+   },
+   {
+    "id": "684d2347ed72",
+    "title": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
+    "country": "Israel",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-25T02:37:00+00:00"
    },
    {
     "id": "070e1021da21",
@@ -546,16 +496,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-24T18:38:02+00:00"
-   },
-   {
-    "id": "6d2e815f2716",
-    "title": "oPt: Shelter Flood Impact Analysis in the Gaza Strip (Imagery Analysis: 11/12/2026 Published 22/12/2026 V1.)",
-    "country": "Palestine",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-24T03:05:08+00:00"
    }
   ],
   "East & SE Asia": [
@@ -608,26 +548,6 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-24T14:22:39.831000+00:00"
-   },
-   {
-    "id": "a912b82be98e",
-    "title": "M4.6 earthquake, 254 km SSE of Amahai, Indonesia",
-    "country": "Indonesia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-24T02:04:11.887000+00:00"
-   },
-   {
-    "id": "d9c057b14bbd",
-    "title": "M4.5 earthquake, 9 km WNW of Ōzu, Japan",
-    "country": "Japan",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-24T01:55:45.185000+00:00"
    }
   ],
   "Oceania": [
@@ -640,26 +560,6 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-24T12:47:37.365000+00:00"
-   },
-   {
-    "id": "c1c1eca1d58b",
-    "title": "Cyber breach of Australian employment services provider includes jobseekers’ medical data",
-    "country": "Australia",
-    "city": null,
-    "category": "cyber",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-24T04:10:09+00:00"
-   },
-   {
-    "id": "dfa4592040c6",
-    "title": "Isla Bell’s former accused killer admits hiding Melbourne teen’s remains and lying to police about death",
-    "country": "Australia",
-    "city": "Melbourne",
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-24T00:40:01+00:00"
    }
   ]
  }
