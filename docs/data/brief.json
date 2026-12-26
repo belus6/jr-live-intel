@@ -1,27 +1,17 @@
 {
- "generated": "2026-12-25T20:25:39.072531+00:00",
+ "generated": "2026-12-26T00:25:02.950317+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
   "2": 24,
-  "3": 28,
-  "4": 1,
-  "5": 2
+  "3": 30,
+  "4": 3,
+  "5": 1
  },
  "watch_hits": [],
  "regions": {
   "Sub-Saharan Africa": [
-   {
-    "id": "dfd1aa77b715",
-    "title": "DR Congo floods kill at least 115 in Kinshasa",
-    "country": "DRC",
-    "city": "Kinshasa",
-    "category": "hazard",
-    "severity": 5,
-    "confidence": "B2",
-    "time": "2026-12-24T23:14:26+00:00"
-   },
    {
     "id": "530c825adb75",
     "title": "DRC: At least 115 killed in four days of flooding in Kinshasa",
@@ -41,6 +31,16 @@
     "severity": 3,
     "confidence": "C4",
     "time": "2026-12-25T09:50:43+00:00"
+   },
+   {
+    "id": "0f1e3db9cc9c",
+    "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
+    "country": "DRC",
+    "city": null,
+    "category": "health",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-25T20:51:52+00:00"
    },
    {
     "id": "f82d2bbddedb",
@@ -93,6 +93,78 @@
     "time": "2026-12-25T02:47:09.136000+00:00"
    }
   ],
+  "Middle East & N. Africa": [
+   {
+    "id": "a3b811d14a77",
+    "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
+    "country": "Sudan",
+    "city": null,
+    "category": "conflict",
+    "severity": 4,
+    "confidence": "C4",
+    "time": "2026-12-25T20:24:41+00:00"
+   },
+   {
+    "id": "6070f9646dbf",
+    "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
+    "country": "Yemen",
+    "city": null,
+    "category": "conflict",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-25T17:51:58+00:00"
+   },
+   {
+    "id": "5aa4543640a5",
+    "title": "Air attack kills two at Yemen fuel port",
+    "country": "Yemen",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-25T17:51:58+00:00"
+   },
+   {
+    "id": "452dd3185daa",
+    "title": "Yemen: Women forced into roadside births amid funding cuts",
+    "country": "Yemen",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-25T12:00:00+00:00"
+   },
+   {
+    "id": "b445d1f8e112",
+    "title": "South Sudan: Public Health Situation Analysis (PHSA) (22 December 2026)",
+    "country": "Sudan",
+    "city": null,
+    "category": "health",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-25T13:35:03+00:00"
+   },
+   {
+    "id": "34e8436424f1",
+    "title": "Iran: Victims without justice one year after protests",
+    "country": "Iran",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-25T13:20:00+00:00"
+   },
+   {
+    "id": "684d2347ed72",
+    "title": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
+    "country": "Israel",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-25T02:37:00+00:00"
+   }
+  ],
   "East & SE Asia": [
    {
     "id": "9367b66c7f09",
@@ -103,6 +175,16 @@
     "severity": 4,
     "confidence": "B3",
     "time": "2026-12-25T14:50:44+00:00"
+   },
+   {
+    "id": "1f876b80219f",
+    "title": "M5.5 earthquake, 199 km N of Palu, Indonesia",
+    "country": "Indonesia",
+    "city": null,
+    "category": "hazard",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-25T21:52:23.612000+00:00"
    },
    {
     "id": "8fc37a12463f",
@@ -133,16 +215,88 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-25T16:09:27+00:00"
+   }
+  ],
+  "Eastern Europe": [
+   {
+    "id": "01e97689b952",
+    "title": "Kyiv, Moscow trade blame over ceasefire violations",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B1",
+    "time": "2026-12-25T11:33:43+00:00"
    },
    {
-    "id": "edce85d2e931",
-    "title": "M4.8 earthquake, 2 km S of Yamato, Japan",
-    "country": "Japan",
+    "id": "58520f67a7f3",
+    "title": "Pope Leo prays for peace as world celebrates Christmas",
+    "country": "Ukraine",
     "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-24T23:00:23.005000+00:00"
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B2",
+    "time": "2026-12-25T03:25:43+00:00"
+   },
+   {
+    "id": "1c81c56658e3",
+    "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-25T22:54:57+00:00"
+   },
+   {
+    "id": "d635517ab25d",
+    "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+    "country": "Russia",
+    "city": "Moscow",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-25T21:54:32+00:00"
+   },
+   {
+    "id": "e32d53b40508",
+    "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-25T20:18:38+00:00"
+   },
+   {
+    "id": "7ed41e2ec726",
+    "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+    "country": "Russia",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-25T13:03:48+00:00"
+   },
+   {
+    "id": "f1637ea64628",
+    "title": "Trump says Ukraine 'desperately' needs Patriot missiles, Bloomberg reports, gives no details on delivery",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-25T12:52:25+00:00"
+   },
+   {
+    "id": "62d175f47c69",
+    "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-25T11:58:39+00:00"
    }
   ],
   "Western Europe": [
@@ -205,140 +359,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-25T08:00:47+00:00"
-   }
-  ],
-  "Eastern Europe": [
-   {
-    "id": "01e97689b952",
-    "title": "Kyiv, Moscow trade blame over ceasefire violations",
-    "country": "Ukraine",
-    "city": "Kyiv",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B2",
-    "time": "2026-12-25T11:33:43+00:00"
-   },
-   {
-    "id": "58520f67a7f3",
-    "title": "Pope Leo prays for peace as world celebrates Christmas",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B2",
-    "time": "2026-12-25T03:25:43+00:00"
-   },
-   {
-    "id": "7ed41e2ec726",
-    "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-    "country": "Russia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-25T13:03:48+00:00"
-   },
-   {
-    "id": "f1637ea64628",
-    "title": "Trump says Ukraine 'desperately' needs Patriot missiles, Bloomberg reports, gives no details on delivery",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-25T12:52:25+00:00"
-   },
-   {
-    "id": "62d175f47c69",
-    "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
-    "country": "Ukraine",
-    "city": "Kyiv",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-25T11:58:39+00:00"
-   },
-   {
-    "id": "5dccfd6674a9",
-    "title": "Russian attacks kill 2, injure 10 across Ukraine despite ceasefire, strike Kherson apartment building on Christmas Eve",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-25T11:15:31+00:00"
-   },
-   {
-    "id": "6c6aa08effb6",
-    "title": "Georgia's surrogacy industry is booming, but at what cost?",
-    "country": "Georgia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-25T10:51:00+00:00"
-   },
-   {
-    "id": "eebfcc172aad",
-    "title": "Russia launches 101 attacks on Ukrainian forces despite Christmas ceasefire, General Staff says",
-    "country": "Russia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-25T09:10:58+00:00"
-   }
-  ],
-  "Middle East & N. Africa": [
-   {
-    "id": "5aa4543640a5",
-    "title": "Air attack kills two at Yemen fuel port",
-    "country": "Yemen",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-25T17:51:58+00:00"
-   },
-   {
-    "id": "452dd3185daa",
-    "title": "Yemen: Women forced into roadside births amid funding cuts",
-    "country": "Yemen",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-25T12:00:00+00:00"
-   },
-   {
-    "id": "b445d1f8e112",
-    "title": "South Sudan: Public Health Situation Analysis (PHSA) (22 December 2026)",
-    "country": "Sudan",
-    "city": null,
-    "category": "health",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-25T13:35:03+00:00"
-   },
-   {
-    "id": "34e8436424f1",
-    "title": "Iran: Victims without justice one year after protests",
-    "country": "Iran",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-25T13:20:00+00:00"
-   },
-   {
-    "id": "684d2347ed72",
-    "title": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
-    "country": "Israel",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-25T02:37:00+00:00"
    }
   ],
   "South Asia": [
@@ -423,16 +443,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-25T01:21:15+00:00"
-   },
-   {
-    "id": "edf3863eb2d7",
-    "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
-    "country": "Canada",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-24T23:14:29+00:00"
    }
   ],
   "Latin America & Caribbean": [
@@ -467,26 +477,6 @@
     "time": "2026-12-25T09:37:54+00:00"
    },
    {
-    "id": "67593da97b35",
-    "title": "Trump says weighing whether Cuba military action necessary",
-    "country": "Cuba",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-24T21:29:40+00:00"
-   },
-   {
-    "id": "9f5cb057f59f",
-    "title": "Trump to decide on Cuba intervention in the 'next couple of weeks'",
-    "country": "Cuba",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-24T21:29:40+00:00"
-   },
-   {
     "id": "27469c0e4280",
     "title": "A Christmas of grief for Venezuela families six months after earthquake",
     "country": "Venezuela",
@@ -515,6 +505,18 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-25T03:29:13.181000+00:00"
+   }
+  ],
+  "Central Asia": [
+   {
+    "id": "561e216a9123",
+    "title": "M4.5 earthquake, 74 km E of Kyzyl-Eshme, Kyrgyzstan",
+    "country": "Kyrgyzstan",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-25T14:46:42.817000+00:00"
    }
   ],
   "Oceania": [
