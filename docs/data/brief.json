@@ -1,15 +1,16 @@
 {
- "generated": "2026-12-26T18:25:39.987037+00:00",
+ "generated": "2026-12-26T22:16:40.133811+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 32,
-  "3": 25,
-  "4": 13,
+  "2": 36,
+  "3": 28,
+  "4": 12,
   "5": 0
  },
  "watch_hits": [
+  "95ccf2d9c9bf",
   "b0eac219c30f",
   "fd5c2b45035a"
  ],
@@ -66,6 +67,16 @@
     "time": "2026-12-26T10:12:49+00:00"
    },
    {
+    "id": "11be3998a59d",
+    "title": "Green forest fire notification in Ghana",
+    "country": "Ghana",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-26T20:02:38+00:00"
+   },
+   {
     "id": "9eeb6160453a",
     "title": "Ebola deaths top 7,000 in DR Congo as violence hinders response",
     "country": "DRC",
@@ -84,16 +95,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-26T02:48:15+00:00"
-   },
-   {
-    "id": "0f1e3db9cc9c",
-    "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
-    "country": "DRC",
-    "city": null,
-    "category": "health",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-25T20:51:52+00:00"
    }
   ],
   "Eastern Europe": [
@@ -118,6 +119,16 @@
     "time": "2026-12-25T22:21:48+00:00"
    },
    {
+    "id": "51e0003a0fbb",
+    "title": "Russian attacks across Ukraine kill 4, injure 25 as Moscow targets energy infrastructure in Kyiv",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C2",
+    "time": "2026-12-26T11:57:44+00:00"
+   },
+   {
     "id": "b3df5d8e5375",
     "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
     "country": "Ukraine",
@@ -138,6 +149,16 @@
     "time": "2026-12-26T06:05:34+00:00"
    },
    {
+    "id": "66ec43c0bd54",
+    "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-26T18:44:12+00:00"
+   },
+   {
     "id": "612caa2e7e08",
     "title": "Russians snap up new homes built on Ukraine 'graveyard'",
     "country": "Ukraine",
@@ -156,29 +177,19 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-26T14:18:37+00:00"
-   },
-   {
-    "id": "abae3fa8f32e",
-    "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-    "country": "Ukraine",
-    "city": "Kyiv",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-26T13:05:14+00:00"
-   },
-   {
-    "id": "0877c8e30724",
-    "title": "Ukraine: Several Russian strikes reported after Christmas truce ends",
-    "country": "Ukraine",
-    "city": "Kyiv",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-26T12:55:31+00:00"
    }
   ],
   "Middle East & N. Africa": [
+   {
+    "id": "7cd393264884",
+    "title": "Mada Masr case puts press freedom on trial in Egypt",
+    "country": "Egypt",
+    "city": null,
+    "category": "terrorism",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-26T18:59:00+00:00"
+   },
    {
     "id": "a529af9c3b9a",
     "title": "Mada Masr case in Egypt puts independent journalism on trial",
@@ -210,14 +221,24 @@
     "time": "2026-12-26T02:14:08+00:00"
    },
    {
-    "id": "a3b811d14a77",
-    "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
-    "country": "Sudan",
+    "id": "95ccf2d9c9bf",
+    "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
+    "country": "Lebanon",
+    "city": "Beirut",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-26T21:51:28+00:00"
+   },
+   {
+    "id": "a2a00eadc8a9",
+    "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+    "country": "Israel",
     "city": null,
     "category": "conflict",
-    "severity": 4,
-    "confidence": "C4",
-    "time": "2026-12-25T20:24:41+00:00"
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-26T21:38:10+00:00"
    },
    {
     "id": "3f3ed2848c43",
@@ -238,26 +259,6 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-26T16:23:08+00:00"
-   },
-   {
-    "id": "d1fa4fa3654d",
-    "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
-    "country": "Palestine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-26T13:13:59+00:00"
-   },
-   {
-    "id": "c1ad494455ab",
-    "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
-    "country": "Sudan",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-26T10:10:00+00:00"
    }
   ],
   "East & SE Asia": [
@@ -272,6 +273,16 @@
     "time": "2026-12-26T09:18:16+00:00"
    },
    {
+    "id": "be718b86c5eb",
+    "title": "M5.5 earthquake, 190 km SSE of Baubau, Indonesia",
+    "country": "Indonesia",
+    "city": null,
+    "category": "hazard",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-26T21:08:37.510000+00:00"
+   },
+   {
     "id": "5e7f503f6e0b",
     "title": "North Korea's Kim opens ski resort in tourism drive",
     "country": "North Korea",
@@ -282,14 +293,24 @@
     "time": "2026-12-26T13:47:00+00:00"
    },
    {
-    "id": "1f876b80219f",
-    "title": "M5.5 earthquake, 199 km N of Palu, Indonesia",
+    "id": "e91221052680",
+    "title": "Green earthquake (Magnitude 5.5M, Depth:639.433km) in Indonesia 26/12/2026 21:08 UTC, Few people affected in 100km.",
     "country": "Indonesia",
     "city": null,
     "category": "hazard",
-    "severity": 3,
+    "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-25T21:52:23.612000+00:00"
+    "time": "2026-12-26T21:18:59+00:00"
+   },
+   {
+    "id": "5dded5af506f",
+    "title": "Watch: Landslide captured on CCTV in Indonesia",
+    "country": "Indonesia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-26T20:33:37+00:00"
    },
    {
     "id": "9fca7146e0c7",
@@ -320,16 +341,6 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-26T01:53:56.838000+00:00"
-   },
-   {
-    "id": "0b47b1eea4bb",
-    "title": "Green earthquake (Magnitude 5.5M, Depth:35km) in Indonesia 25/12/2026 21:52 UTC, 260 thousand in MMI IV.",
-    "country": "Indonesia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-25T22:06:14+00:00"
    }
   ],
   "South Asia": [
@@ -342,16 +353,6 @@
     "severity": 4,
     "confidence": "B3",
     "time": "2026-12-26T07:05:51+00:00"
-   },
-   {
-    "id": "67024acc27d2",
-    "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
-    "country": "Pakistan",
-    "city": null,
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-25T22:07:57+00:00"
    },
    {
     "id": "09b018759d57",
@@ -426,6 +427,16 @@
     "time": "2026-12-26T03:31:11+00:00"
    },
    {
+    "id": "2cc5ddb9d210",
+    "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+    "country": "Paraguay",
+    "city": null,
+    "category": "hazard",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-26T19:31:34+00:00"
+   },
+   {
     "id": "1c2e4ce6d6a8",
     "title": "US warship spotted off the coast of Cuba amid mounting tensions",
     "country": "Cuba",
@@ -474,16 +485,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-26T07:27:33+00:00"
-   },
-   {
-    "id": "94ccffe3bf42",
-    "title": "Rescuers search for survivors after deadly Ecuador landslides",
-    "country": "Ecuador",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-26T03:50:18+00:00"
    }
   ],
   "Western Europe": [
