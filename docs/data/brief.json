@@ -1,15 +1,18 @@
 {
- "generated": "2026-12-26T13:37:47.002932+00:00",
+ "generated": "2026-12-26T18:25:39.987037+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 25,
-  "3": 22,
+  "2": 32,
+  "3": 25,
   "4": 13,
   "5": 0
  },
- "watch_hits": [],
+ "watch_hits": [
+  "b0eac219c30f",
+  "fd5c2b45035a"
+ ],
  "regions": {
   "Sub-Saharan Africa": [
    {
@@ -21,6 +24,16 @@
     "severity": 4,
     "confidence": "B1",
     "time": "2026-12-26T07:15:13+00:00"
+   },
+   {
+    "id": "31c432d044f2",
+    "title": "Boko Haram attacks kill 56 in Chad",
+    "country": "Chad",
+    "city": null,
+    "category": "terrorism",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-26T16:56:53+00:00"
    },
    {
     "id": "04a01a6b9891",
@@ -53,6 +66,16 @@
     "time": "2026-12-26T10:12:49+00:00"
    },
    {
+    "id": "9eeb6160453a",
+    "title": "Ebola deaths top 7,000 in DR Congo as violence hinders response",
+    "country": "DRC",
+    "city": null,
+    "category": "health",
+    "severity": 2,
+    "confidence": "C4",
+    "time": "2026-12-26T14:23:20+00:00"
+   },
+   {
     "id": "ab2304dfcda7",
     "title": "Families in DR Congo grieve over Christmas after deadly floods",
     "country": "DRC",
@@ -71,16 +94,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-25T20:51:52+00:00"
-   },
-   {
-    "id": "f82d2bbddedb",
-    "title": "Ndjili River overflows banks, causing landslides",
-    "country": "DRC",
-    "city": "Kinshasa",
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-25T13:54:41+00:00"
    }
   ],
   "Eastern Europe": [
@@ -125,6 +138,36 @@
     "time": "2026-12-26T06:05:34+00:00"
    },
    {
+    "id": "612caa2e7e08",
+    "title": "Russians snap up new homes built on Ukraine 'graveyard'",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-26T16:03:00+00:00"
+   },
+   {
+    "id": "3a67031f318b",
+    "title": "Russia restarts strikes across Ukraine",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-26T14:18:37+00:00"
+   },
+   {
+    "id": "abae3fa8f32e",
+    "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-26T13:05:14+00:00"
+   },
+   {
     "id": "0877c8e30724",
     "title": "Ukraine: Several Russian strikes reported after Christmas truce ends",
     "country": "Ukraine",
@@ -133,36 +176,88 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-26T12:55:31+00:00"
+   }
+  ],
+  "Middle East & N. Africa": [
+   {
+    "id": "a529af9c3b9a",
+    "title": "Mada Masr case in Egypt puts independent journalism on trial",
+    "country": "Egypt",
+    "city": null,
+    "category": "terrorism",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-26T16:36:00+00:00"
    },
    {
-    "id": "595c0395b89c",
-    "title": "General Staff: Russia has lost 1,705,641 troops in Ukraine since Feb. 24, 2022",
-    "country": "Ukraine",
+    "id": "9d3b06746cc6",
+    "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
+    "country": "Iran",
+    "city": null,
+    "category": "terrorism",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-26T02:14:08+00:00"
+   },
+   {
+    "id": "0a9b95bbe29b",
+    "title": "Iran designates Australian navy as terrorist organisation in political retaliation",
+    "country": "Iran",
+    "city": null,
+    "category": "terrorism",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-26T02:14:08+00:00"
+   },
+   {
+    "id": "a3b811d14a77",
+    "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
+    "country": "Sudan",
     "city": null,
     "category": "conflict",
-    "severity": 3,
+    "severity": 4,
     "confidence": "C4",
-    "time": "2026-12-26T08:40:20+00:00"
+    "time": "2026-12-25T20:24:41+00:00"
    },
    {
-    "id": "1c81c56658e3",
-    "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
-    "country": "Ukraine",
+    "id": "3f3ed2848c43",
+    "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+    "country": "Saudi Arabia",
+    "city": "Riyadh",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-26T17:54:47+00:00"
+   },
+   {
+    "id": "4d966b6d2aa6",
+    "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+    "country": "Yemen",
     "city": null,
     "category": "conflict",
     "severity": 3,
     "confidence": "B3",
-    "time": "2026-12-25T22:54:57+00:00"
+    "time": "2026-12-26T16:23:08+00:00"
    },
    {
-    "id": "d635517ab25d",
-    "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
-    "country": "Russia",
-    "city": "Moscow",
+    "id": "d1fa4fa3654d",
+    "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+    "country": "Palestine",
+    "city": null,
     "category": "conflict",
     "severity": 3,
     "confidence": "B3",
-    "time": "2026-12-25T21:54:32+00:00"
+    "time": "2026-12-26T13:13:59+00:00"
+   },
+   {
+    "id": "c1ad494455ab",
+    "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+    "country": "Sudan",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-26T10:10:00+00:00"
    }
   ],
   "East & SE Asia": [
@@ -177,14 +272,14 @@
     "time": "2026-12-26T09:18:16+00:00"
    },
    {
-    "id": "9367b66c7f09",
-    "title": "Myanmar: Tense Christmas in Karen region",
-    "country": "Myanmar",
-    "city": null,
+    "id": "5e7f503f6e0b",
+    "title": "North Korea's Kim opens ski resort in tourism drive",
+    "country": "North Korea",
+    "city": "Pyongyang",
     "category": "political",
-    "severity": 4,
+    "severity": 3,
     "confidence": "B3",
-    "time": "2026-12-25T14:50:44+00:00"
+    "time": "2026-12-26T13:47:00+00:00"
    },
    {
     "id": "1f876b80219f",
@@ -195,6 +290,16 @@
     "severity": 3,
     "confidence": "A1",
     "time": "2026-12-25T21:52:23.612000+00:00"
+   },
+   {
+    "id": "9fca7146e0c7",
+    "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
+    "country": "Indonesia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-26T17:05:04+00:00"
    },
    {
     "id": "0071bc93171a",
@@ -225,16 +330,6 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-25T22:06:14+00:00"
-   },
-   {
-    "id": "932c73d424ab",
-    "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
-    "country": "South Korea",
-    "city": null,
-    "category": "cyber",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-25T16:09:27+00:00"
    }
   ],
   "South Asia": [
@@ -259,16 +354,6 @@
     "time": "2026-12-25T22:07:57+00:00"
    },
    {
-    "id": "e7de328003ac",
-    "title": "Ex-PM Hasina plans to enter Bangladesh",
-    "country": "India",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-25T16:42:59+00:00"
-   },
-   {
     "id": "09b018759d57",
     "title": "Thousands protest in Bangladesh as ousted PM Hasina set to return from exile",
     "country": "Bangladesh",
@@ -277,6 +362,16 @@
     "severity": 2,
     "confidence": "B2",
     "time": "2026-12-26T09:27:39+00:00"
+   },
+   {
+    "id": "0c376aea7483",
+    "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+    "country": "Bangladesh",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-26T16:14:23+00:00"
    },
    {
     "id": "8f450be87d6a",
@@ -341,14 +436,14 @@
     "time": "2026-12-26T11:11:43+00:00"
    },
    {
-    "id": "55b9e002d461",
-    "title": "Why are tensions high between the US and Cuba right now?",
-    "country": "Cuba",
+    "id": "4e671125044c",
+    "title": "M5.0 earthquake, 77 km WNW of Diego de Almagro, Chile",
+    "country": "Chile",
     "city": null,
-    "category": "political",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-25T14:55:53+00:00"
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-26T14:57:32.650000+00:00"
    },
    {
     "id": "eab8a204dbab",
@@ -391,98 +486,16 @@
     "time": "2026-12-26T03:50:18+00:00"
    }
   ],
-  "Middle East & N. Africa": [
-   {
-    "id": "9d3b06746cc6",
-    "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
-    "country": "Iran",
-    "city": null,
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-26T02:14:08+00:00"
-   },
-   {
-    "id": "0a9b95bbe29b",
-    "title": "Iran designates Australian navy as terrorist organisation in political retaliation",
-    "country": "Iran",
-    "city": null,
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-26T02:14:08+00:00"
-   },
-   {
-    "id": "a3b811d14a77",
-    "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
-    "country": "Sudan",
-    "city": null,
-    "category": "conflict",
-    "severity": 4,
-    "confidence": "C4",
-    "time": "2026-12-25T20:24:41+00:00"
-   },
-   {
-    "id": "6070f9646dbf",
-    "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
-    "country": "Yemen",
-    "city": null,
-    "category": "conflict",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-25T17:51:58+00:00"
-   },
-   {
-    "id": "d1fa4fa3654d",
-    "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
-    "country": "Palestine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-26T13:13:59+00:00"
-   },
-   {
-    "id": "c1ad494455ab",
-    "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
-    "country": "Sudan",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-26T10:10:00+00:00"
-   },
-   {
-    "id": "441118445dc2",
-    "title": "Iran war live: Tehran sees no serious US moves on ceasefire talks",
-    "country": "Iran",
-    "city": "Tehran",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-26T00:00:00+00:00"
-   },
-   {
-    "id": "5aa4543640a5",
-    "title": "Air attack kills two at Yemen fuel port",
-    "country": "Yemen",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-25T17:51:58+00:00"
-   }
-  ],
   "Western Europe": [
    {
-    "id": "1c962c8417af",
-    "title": "Object shot down in Finnish airspace 'highly likely' Russian Kh-101 cruise missile, Stubb says",
+    "id": "e46183da299e",
+    "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
     "country": "Finland",
     "city": null,
     "category": "conflict",
     "severity": 3,
-    "confidence": "C2",
-    "time": "2026-12-25T14:10:37+00:00"
+    "confidence": "B3",
+    "time": "2026-12-26T16:48:08+00:00"
    },
    {
     "id": "bad61623b77b",
@@ -495,14 +508,34 @@
     "time": "2026-12-26T09:31:29+00:00"
    },
    {
-    "id": "335f9294a60b",
-    "title": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
+    "id": "b07ce116d7ce",
+    "title": "Flood warnings announced after one of UK’s warmest Christmas Days on record",
+    "country": "United Kingdom",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-26T16:50:08+00:00"
+   },
+   {
+    "id": "5790a2e6c0f5",
+    "title": "Finland investigates suspected Russian airspace violation on Christmas evening, minister says",
     "country": "Finland",
     "city": null,
-    "category": "conflict",
-    "severity": 3,
+    "category": "transport",
+    "severity": 2,
+    "confidence": "C4",
+    "time": "2026-12-26T15:01:42+00:00"
+   },
+   {
+    "id": "d2436b722f9d",
+    "title": "Police investigate nine new allegations against rapist and murderer Simon Levy",
+    "country": "United Kingdom",
+    "city": "London",
+    "category": "crime",
+    "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-25T14:42:36+00:00"
+    "time": "2026-12-26T14:03:37+00:00"
    },
    {
     "id": "bb76b24e861b",
@@ -549,14 +582,14 @@
   ],
   "North America": [
    {
-    "id": "3c6bc4e08d83",
-    "title": "Russian drone attacks kill 1, injure at least 5 despite ceasefire, officials say",
+    "id": "e480b0185179",
+    "title": "South America is grappling with El Niño weather phenomenon",
     "country": "United States",
     "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-25T16:06:41+00:00"
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-26T14:17:16+00:00"
    },
    {
     "id": "29ac2ee7bca2",
@@ -567,38 +600,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-26T11:00:21+00:00"
-   },
-   {
-    "id": "e1e103790991",
-    "title": "M4.9 earthquake, 135 km SW of Puerto Madero, Mexico",
-    "country": "Mexico",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-25T15:18:16.354000+00:00"
-   },
-   {
-    "id": "bd47b4f0a459",
-    "title": "Potent US Christmas storm knocks out power and disrupts travel",
-    "country": "United States",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-25T15:00:48+00:00"
-   }
-  ],
-  "Central Asia": [
-   {
-    "id": "561e216a9123",
-    "title": "M4.5 earthquake, 74 km E of Kyzyl-Eshme, Kyrgyzstan",
-    "country": "Kyrgyzstan",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-25T14:46:42.817000+00:00"
    }
   ]
  }
