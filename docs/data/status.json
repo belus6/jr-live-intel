@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T00:25:02.950317+00:00",
+ "generated": "2026-12-26T06:27:48.653814+00:00",
  "sources": [
   {
    "id": "us-state-advisories",
@@ -15,7 +15,7 @@
    "ok": true,
    "items": 20,
    "note": "ok",
-   "secs": 0.7
+   "secs": 0.1
   },
   {
    "id": "cdc-notices",
@@ -23,22 +23,23 @@
    "ok": true,
    "items": 0,
    "note": "ok",
-   "secs": 0.4
+   "secs": 0.3
   },
   {
    "id": "usgs-quakes",
    "name": "USGS earthquakes M4.5+",
    "ok": true,
-   "items": 6,
+   "items": 5,
    "note": "ok",
-   "secs": 0.1
+   "secs": 0.2
   },
   {
    "id": "gdacs",
    "name": "GDACS disaster alerts",
-   "ok": false,
-   "items": 0,
-   "note": "HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs"
+   "ok": true,
+   "items": 24,
+   "note": "ok",
+   "secs": 2.3
   },
   {
    "id": "reliefweb",
@@ -46,7 +47,7 @@
    "ok": true,
    "items": 5,
    "note": "ok",
-   "secs": 1.6
+   "secs": 0.7
   },
   {
    "id": "un-news",
@@ -60,15 +61,15 @@
    "id": "bbc-world",
    "name": "BBC World",
    "ok": true,
-   "items": 5,
+   "items": 4,
    "note": "ok",
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "aljazeera",
    "name": "Al Jazeera",
    "ok": true,
-   "items": 6,
+   "items": 7,
    "note": "ok",
    "secs": 0.2
   },
@@ -76,9 +77,9 @@
    "id": "france24",
    "name": "France 24",
    "ok": true,
-   "items": 12,
+   "items": 13,
    "note": "ok",
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "dw",
@@ -86,13 +87,13 @@
    "ok": true,
    "items": 3,
    "note": "ok",
-   "secs": 0.5
+   "secs": 3.1
   },
   {
    "id": "guardian-world",
    "name": "The Guardian World",
    "ok": true,
-   "items": 8,
+   "items": 9,
    "note": "ok",
    "secs": 0.5
   },
@@ -102,13 +103,13 @@
    "ok": true,
    "items": 4,
    "note": "ok",
-   "secs": 0.3
+   "secs": 0.2
   },
   {
    "id": "africanews",
    "name": "Africanews",
    "ok": true,
-   "items": 10,
+   "items": 9,
    "note": "ok",
    "secs": 0.2
   },
@@ -118,7 +119,7 @@
    "ok": true,
    "items": 10,
    "note": "ok",
-   "secs": 0.3
+   "secs": 0.2
   },
   {
    "id": "times-of-israel",
@@ -130,18 +131,16 @@
   {
    "id": "gdelt-security",
    "name": "GDELT security events (English)",
-   "ok": true,
+   "ok": false,
    "items": 0,
-   "note": "ok",
-   "secs": 15.3
+   "note": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28protest%20OR%20airstrike%20OR%20explosion%20OR%20%22gunmen%22%"
   },
   {
    "id": "gdelt-unrest-es-fr",
    "name": "GDELT unrest (Spanish and French)",
-   "ok": true,
+   "ok": false,
    "items": 0,
-   "note": "ok",
-   "secs": 12.6
+   "note": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28protesta%20OR%20manifestaci%C3%B3n%20OR%20bloqueo%20OR%20manif"
   }
  ]
 }
