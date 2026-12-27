@@ -1,29 +1,38 @@
 {
- "generated": "2026-12-27T15:32:02.033971+00:00",
+ "generated": "2026-12-27T20:03:38.363516+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 43,
-  "3": 26,
-  "4": 6,
+  "2": 41,
+  "3": 25,
+  "4": 4,
   "5": 0
  },
  "watch_hits": [
+  "974e8fa15488",
   "c5d7b35c50e8",
+  "479192528f7a",
   "4ce906dd306b",
   "d4e56ed269a9",
   "95ccf2d9c9bf",
   "5c663ff977df",
   "a2927e7a4f33",
   "1255a5c6991b",
-  "66638164434f",
-  "f30bb8d286b5",
-  "b0eac219c30f",
-  "fd5c2b45035a"
+  "66638164434f"
  ],
  "regions": {
   "Middle East & N. Africa": [
+   {
+    "id": "974e8fa15488",
+    "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+    "country": "Lebanon",
+    "city": null,
+    "category": "conflict",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-27T18:18:58+00:00"
+   },
    {
     "id": "c5d7b35c50e8",
     "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
@@ -55,26 +64,6 @@
     "time": "2026-12-27T09:51:51+00:00"
    },
    {
-    "id": "7cd393264884",
-    "title": "Mada Masr case puts press freedom on trial in Egypt",
-    "country": "Egypt",
-    "city": null,
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-26T18:59:00+00:00"
-   },
-   {
-    "id": "a529af9c3b9a",
-    "title": "Mada Masr case in Egypt puts independent journalism on trial",
-    "country": "Egypt",
-    "city": null,
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-26T16:36:00+00:00"
-   },
-   {
     "id": "d4e56ed269a9",
     "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
     "country": "Lebanon",
@@ -83,6 +72,16 @@
     "severity": 3,
     "confidence": "B2",
     "time": "2026-12-27T05:40:00+00:00"
+   },
+   {
+    "id": "479192528f7a",
+    "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+    "country": "Lebanon",
+    "city": "Beirut",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-27T16:40:24+00:00"
    },
    {
     "id": "adbd517fe179",
@@ -105,101 +104,47 @@
     "time": "2026-12-27T12:01:12+00:00"
    }
   ],
-  "Sub-Saharan Africa": [
-   {
-    "id": "31c432d044f2",
-    "title": "Boko Haram attacks kill 56 in Chad",
-    "country": "Chad",
-    "city": null,
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-26T16:56:53+00:00"
-   },
-   {
-    "id": "a35d5dc641fa",
-    "title": "Nurse survives DR Congo clinic attack as Ebola cases soar",
-    "country": "DRC",
-    "city": null,
-    "category": "health",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-27T11:34:26+00:00"
-   },
-   {
-    "id": "8b617fca4577",
-    "title": "Beni clinic faces attempted arson amid DR Congo Ebola outbreak",
-    "country": "DRC",
-    "city": null,
-    "category": "health",
-    "severity": 2,
-    "confidence": "C4",
-    "time": "2026-12-27T10:41:57+00:00"
-   },
-   {
-    "id": "11be3998a59d",
-    "title": "Green forest fire notification in Ghana",
-    "country": "Ghana",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-26T20:02:38+00:00"
-   }
-  ],
-  "Latin America & Caribbean": [
-   {
-    "id": "2b135c2c7fcc",
-    "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
-    "country": "Paraguay",
-    "city": null,
-    "category": "hazard",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-27T15:23:21+00:00"
-   },
-   {
-    "id": "b61cec12ad16",
-    "title": "El Nino to persist well into 2027",
-    "country": "Bolivia",
-    "city": null,
-    "category": "hazard",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-27T11:17:39+00:00"
-   },
-   {
-    "id": "2cc5ddb9d210",
-    "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
-    "country": "Paraguay",
-    "city": null,
-    "category": "hazard",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-26T19:31:34+00:00"
-   },
-   {
-    "id": "ff9431de861d",
-    "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-    "country": "Bolivia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-27T13:34:38+00:00"
-   },
-   {
-    "id": "097c6751ea9c",
-    "title": "M4.7 earthquake, 30 km SE of Camiña, Chile",
-    "country": "Chile",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-27T03:28:22.772000+00:00"
-   }
-  ],
   "Eastern Europe": [
+   {
+    "id": "7ab8d856684a",
+    "title": "Russian daytime drone strikes on Kyiv kill 1, injure 8, including child, as city braces for mass attack",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-27T17:51:16+00:00"
+   },
+   {
+    "id": "48cd2e2380e8",
+    "title": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
+    "country": "Russia",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-27T16:36:01+00:00"
+   },
+   {
+    "id": "7ca9996f9a23",
+    "title": "Ukraine war latest: For first time, Ukraine strikes Russian plant with exclusively Ukrainian missiles",
+    "country": "Moldova",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-27T16:34:37+00:00"
+   },
+   {
+    "id": "fe4a08c6786e",
+    "title": "Russian attacks kill at least 13 across Ukraine",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-27T16:30:35+00:00"
+   },
    {
     "id": "ab1c1c60eca4",
     "title": "Russian drone attacks on residential buildings in Kremenchuk kill 1, injure 26",
@@ -239,46 +184,48 @@
     "severity": 3,
     "confidence": "C4",
     "time": "2026-12-27T00:47:08+00:00"
-   },
+   }
+  ],
+  "Latin America & Caribbean": [
    {
-    "id": "f44b5a2a71dc",
-    "title": "Ukrainian FP-7 missile reportedly used in strike on Russian electronics manufacturing plant in Bryansk Oblast",
-    "country": "Russia",
+    "id": "2b135c2c7fcc",
+    "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
+    "country": "Paraguay",
     "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-27T00:47:08+00:00"
-   },
-   {
-    "id": "0879ff78a11a",
-    "title": "Ukraine strikes Russian plant with exclusively domestically produced missiles for first time, Zelensky says",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-27T00:47:08+00:00"
-   },
-   {
-    "id": "66ec43c0bd54",
-    "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-    "country": "Ukraine",
-    "city": "Kyiv",
-    "category": "conflict",
+    "category": "hazard",
     "severity": 3,
     "confidence": "B3",
-    "time": "2026-12-26T18:44:12+00:00"
+    "time": "2026-12-27T15:23:21+00:00"
    },
    {
-    "id": "612caa2e7e08",
-    "title": "Russians snap up new homes built on Ukraine 'graveyard'",
-    "country": "Ukraine",
+    "id": "b61cec12ad16",
+    "title": "El Nino to persist well into 2027",
+    "country": "Bolivia",
     "city": null,
-    "category": "conflict",
+    "category": "hazard",
     "severity": 3,
     "confidence": "B3",
-    "time": "2026-12-26T16:03:00+00:00"
+    "time": "2026-12-27T11:17:39+00:00"
+   },
+   {
+    "id": "ff9431de861d",
+    "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+    "country": "Bolivia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-27T13:34:38+00:00"
+   },
+   {
+    "id": "097c6751ea9c",
+    "title": "M4.7 earthquake, 30 km SE of Camiña, Chile",
+    "country": "Chile",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-27T03:28:22.772000+00:00"
    }
   ],
   "Western Europe": [
@@ -293,24 +240,14 @@
     "time": "2026-12-27T07:00:44+00:00"
    },
    {
-    "id": "e46183da299e",
-    "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-    "country": "Finland",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-26T16:48:08+00:00"
-   },
-   {
-    "id": "b07ce116d7ce",
-    "title": "Flood warnings announced after one of UK’s warmest Christmas Days on record",
+    "id": "62b5712e966e",
+    "title": "Man charged with murder of Archie Cruxton, 17, in Greenwich, south-east London",
     "country": "United Kingdom",
-    "city": null,
-    "category": "hazard",
+    "city": "London",
+    "category": "crime",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-26T16:50:08+00:00"
+    "time": "2026-12-27T16:20:26+00:00"
    }
   ],
   "East & SE Asia": [
@@ -373,19 +310,29 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-26T20:33:37+00:00"
-   },
-   {
-    "id": "9fca7146e0c7",
-    "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
-    "country": "Indonesia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-26T17:05:04+00:00"
    }
   ],
   "South Asia": [
+   {
+    "id": "8ff921cf96f9",
+    "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
+    "country": "Bangladesh",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-27T18:46:51+00:00"
+   },
+   {
+    "id": "34e3a94a4199",
+    "title": "Hasina faces arrest threat from Bangladeshi government",
+    "country": "India",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-27T15:59:07+00:00"
+   },
    {
     "id": "7c3f6e273a35",
     "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
@@ -425,16 +372,50 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-27T06:49:40+00:00"
-   },
+   }
+  ],
+  "Sub-Saharan Africa": [
    {
-    "id": "0c376aea7483",
-    "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-    "country": "Bangladesh",
+    "id": "4f99b9b48b65",
+    "title": "Ebola cases soar to 14,000 in DR Congo",
+    "country": "DRC",
     "city": null,
-    "category": "unrest",
+    "category": "health",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-26T16:14:23+00:00"
+    "time": "2026-12-27T18:01:45+00:00"
+   },
+   {
+    "id": "a35d5dc641fa",
+    "title": "Nurse survives DR Congo clinic attack as Ebola cases soar",
+    "country": "DRC",
+    "city": null,
+    "category": "health",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-27T11:34:26+00:00"
+   },
+   {
+    "id": "8b617fca4577",
+    "title": "Beni clinic faces attempted arson amid DR Congo Ebola outbreak",
+    "country": "DRC",
+    "city": null,
+    "category": "health",
+    "severity": 2,
+    "confidence": "C4",
+    "time": "2026-12-27T10:41:57+00:00"
+   }
+  ],
+  "Central Asia": [
+   {
+    "id": "d73610c180e0",
+    "title": "M4.5 earthquake, 68 km ESE of Maleyevsk, Kazakhstan",
+    "country": "Kazakhstan",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-27T13:59:07.547000+00:00"
    }
   ],
   "Oceania": [

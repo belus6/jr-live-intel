@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-27T15:32:02.033971+00:00",
+ "generated": "2026-12-27T20:03:38.363516+00:00",
  "sample": false,
- "count": 475,
+ "count": 473,
  "events": [
   {
    "title": "DRC: At least 115 killed in four days of flooding in Kinshasa",
@@ -437,6 +437,36 @@
    "region": "Latin America & Caribbean",
    "baseline": 4.53,
    "watch": []
+  },
+  {
+   "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+   "summary": "",
+   "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+   "time": "2026-12-27T18:18:58+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Lebanon",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 4,
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-27T20:03:38.363516+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "974e8fa15488",
+   "flag": "🇱🇧",
+   "region": "Middle East & N. Africa",
+   "baseline": 4.29,
+   "watch": [
+    "Field staff, Lebanon"
+   ]
   },
   {
    "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
@@ -1204,67 +1234,6 @@
    "watch": []
   },
   {
-   "title": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
-   "summary": "",
-   "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss",
-   "time": "2026-12-22T19:57:51+00:00",
-   "tier": "B",
-   "category": "hazard",
-   "country": "Peru",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 4,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-23T01:13:16.535194+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "21a512ded85e",
-   "flag": "🇵🇪",
-   "region": "Latin America & Caribbean",
-   "baseline": 2.89,
-   "watch": []
-  },
-  {
-   "title": "At least 23 killed in Peru landslide",
-   "summary": "",
-   "url": "https://news.az/news/at-least-23-killed-in-peru-landslide",
-   "time": "2026-12-22T18:15:00+00:00",
-   "tier": "B",
-   "category": "hazard",
-   "country": "Peru",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 4,
-   "sources": [
-    {
-     "name": "news.az (via GDELT)",
-     "url": "https://news.az/news/at-least-23-killed-in-peru-landslide",
-     "tier": "C"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-22T20:58:32.675172+00:00",
-   "confidence": "B2",
-   "corroboration": 2,
-   "id": "a23cf9801c0f",
-   "flag": "🇵🇪",
-   "region": "Latin America & Caribbean",
-   "baseline": 2.89,
-   "watch": []
-  },
-  {
    "title": "United Arab Emirates - Level 3: Reconsider Travel",
    "summary": "Reconsider travel to the United Arab Emirates due to terrorism and armed conflict . U.S. government employee travel restrictions Due to safety risks, U.S. government employees need special authorization to travel to the UAE. Staff working in the UAE need special authorization to travel to military bases and critical energy infrastructure sites due to UAE government restrictions and potential secur",
    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.are.html",
@@ -1432,6 +1401,148 @@
    "flag": "🇬🇹",
    "region": "Latin America & Caribbean",
    "baseline": 3.4,
+   "watch": []
+  },
+  {
+   "title": "Russian daytime drone strikes on Kyiv kill 1, injure 8, including child, as city braces for mass attack",
+   "summary": "",
+   "url": "https://kyivindependent.com/russian-daytime-drone-strikes-on-kyiv-kill-1-injure-4-including-child-as-city-braces-for-mass-attack/",
+   "time": "2026-12-27T17:51:16+00:00",
+   "tier": "C",
+   "category": "conflict",
+   "country": "Ukraine",
+   "city": "Kyiv",
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russian-daytime-drone-strikes-on-kyiv-kill-1-injure-4-including-child-as-city-braces-for-mass-attack/",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-12-27T20:03:38.363516+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "7ab8d856684a",
+   "flag": "🇺🇦",
+   "region": "Eastern Europe",
+   "baseline": 3.63,
+   "watch": []
+  },
+  {
+   "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+   "summary": "",
+   "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+   "time": "2026-12-27T16:40:24+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Lebanon",
+   "city": "Beirut",
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-27T20:03:38.363516+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "479192528f7a",
+   "flag": "🇱🇧",
+   "region": "Middle East & N. Africa",
+   "baseline": 4.29,
+   "watch": [
+    "Field staff, Lebanon"
+   ]
+  },
+  {
+   "title": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
+   "summary": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss",
+   "time": "2026-12-27T16:36:01+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Russia",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-27T20:03:38.363516+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "48cd2e2380e8",
+   "flag": "🇷🇺",
+   "region": "Eastern Europe",
+   "baseline": 4.39,
+   "watch": []
+  },
+  {
+   "title": "Ukraine war latest: For first time, Ukraine strikes Russian plant with exclusively Ukrainian missiles",
+   "summary": "",
+   "url": "https://kyivindependent.com/ukraine-war-latest-for-first-time-ukraine-strikes-russian-plant-with-exclusively-ukrainian-missiles/",
+   "time": "2026-12-27T16:34:37+00:00",
+   "tier": "C",
+   "category": "conflict",
+   "country": "Moldova",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/ukraine-war-latest-for-first-time-ukraine-strikes-russian-plant-with-exclusively-ukrainian-missiles/",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-12-27T20:03:38.363516+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "7ca9996f9a23",
+   "flag": "🇲🇩",
+   "region": "Eastern Europe",
+   "baseline": 2.77,
+   "watch": []
+  },
+  {
+   "title": "Russian attacks kill at least 13 across Ukraine",
+   "summary": "",
+   "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+   "time": "2026-12-27T16:30:35+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Ukraine",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-27T20:03:38.363516+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "fe4a08c6786e",
+   "flag": "🇺🇦",
+   "region": "Eastern Europe",
+   "baseline": 3.63,
    "watch": []
   },
   {
@@ -3695,123 +3806,6 @@
    "watch": []
   },
   {
-   "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
-   "summary": "",
-   "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
-   "time": "2026-12-24T19:54:09+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "Ukraine",
-   "city": "Kyiv",
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-25T20:25:39.072531+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "f3dfb384f9a6",
-   "flag": "🇺🇦",
-   "region": "Eastern Europe",
-   "baseline": 3.63,
-   "watch": []
-  },
-  {
-   "title": "Christmas: What do Ukrainians and Russians think about the truce?",
-   "summary": "",
-   "url": "https://www.france24.com/en/video/20261224-christmas-what-do-ukrainians-and-russians-think-about-the-truce",
-   "time": "2026-12-24T17:15:11+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "Russia",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261224-christmas-what-do-ukrainians-and-russians-think-about-the-truce",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-24T20:28:51.571992+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "895886e16444",
-   "flag": "🇷🇺",
-   "region": "Eastern Europe",
-   "baseline": 4.39,
-   "watch": []
-  },
-  {
-   "title": "What Africa can learn from Latin America in building economic resilience {Business Africa}}",
-   "summary": "",
-   "url": "http://www.africanews.com/2026/12/24/what-africa-can-learn-from-latin-america-in-building-economic-resilience-business-africa/",
-   "time": "2026-12-24T17:12:17+00:00",
-   "tier": "C",
-   "category": "conflict",
-   "country": "United States",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Africanews",
-     "url": "http://www.africanews.com/2026/12/24/what-africa-can-learn-from-latin-america-in-building-economic-resilience-business-africa/",
-     "tier": "C"
-    }
-   ],
-   "first_seen": "2026-12-24T20:28:51.571992+00:00",
-   "confidence": "C4",
-   "corroboration": 1,
-   "id": "05b05c37d2f9",
-   "flag": "🇺🇸",
-   "region": "North America",
-   "baseline": 1.97,
-   "watch": []
-  },
-  {
-   "title": "Ukraine: Is there any chance of an extension to the ceasefire?",
-   "summary": "",
-   "url": "https://www.france24.com/en/video/20261224-ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire",
-   "time": "2026-12-24T17:01:11+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "Ukraine",
-   "city": "Kyiv",
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261224-ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire",
-     "tier": "B"
-    },
-    {
-     "name": "The Guardian World",
-     "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-25T07:00:43.313153+00:00",
-   "confidence": "B2",
-   "corroboration": 2,
-   "id": "1f5a009e71f3",
-   "flag": "🇺🇦",
-   "region": "Eastern Europe",
-   "baseline": 3.63,
-   "watch": []
-  },
-  {
    "title": "Belgium's king uses Christmas message to call for end to political crisis",
    "summary": "",
    "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
@@ -3837,90 +3831,6 @@
    "flag": "🇧🇪",
    "region": "Western Europe",
    "baseline": 1.27,
-   "watch": []
-  },
-  {
-   "title": "'Who cares — it won't withstand a missile': Law enforcement uncovers alleged corruption in energy protection projects",
-   "summary": "",
-   "url": "https://kyivindependent.com/who-cares-it-wont-withstand-a-missile-ukraine-uncovers-alleged-corruption-in-energy-protection-projects/",
-   "time": "2026-12-24T16:46:33+00:00",
-   "tier": "C",
-   "category": "conflict",
-   "country": "Russia",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/who-cares-it-wont-withstand-a-missile-ukraine-uncovers-alleged-corruption-in-energy-protection-projects/",
-     "tier": "C"
-    }
-   ],
-   "first_seen": "2026-12-24T20:28:51.571992+00:00",
-   "confidence": "C4",
-   "corroboration": 1,
-   "id": "205954e31f94",
-   "flag": "🇷🇺",
-   "region": "Eastern Europe",
-   "baseline": 4.39,
-   "watch": []
-  },
-  {
-   "title": "Sudan Humanitarian Fund (SHF): 2026 Eighth Reserve Allocation Strategy",
-   "summary": "Country: Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Nearly four years into the conflict, the people of Sudan face the world's largest humanitarian crisis, and in 2027 their resilience is being tested as never before. Some 34.3 million people will need assistance, and 3.5 million face catastrophic conditions. Families are being uprooted a",
-   "url": "https://reliefweb.int/report/sudan/sudan-humanitarian-fund-shf-2026-eighth-reserve-allocation-strategy",
-   "time": "2026-12-24T16:06:14+00:00",
-   "tier": "A",
-   "category": "conflict",
-   "country": "Sudan",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "ReliefWeb updates",
-     "url": "https://reliefweb.int/report/sudan/sudan-humanitarian-fund-shf-2026-eighth-reserve-allocation-strategy",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-24T20:28:51.571992+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "456aa71d6d89",
-   "flag": "🇸🇩",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.76,
-   "watch": []
-  },
-  {
-   "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-   "summary": "",
-   "url": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
-   "time": "2026-12-24T15:54:34+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "Ukraine",
-   "city": "Kyiv",
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-24T20:28:51.571992+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "3f8cdf667245",
-   "flag": "🇺🇦",
-   "region": "Eastern Europe",
-   "baseline": 3.63,
    "watch": []
   },
   {
@@ -4484,6 +4394,174 @@
    "watch": []
   },
   {
+   "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
+   "summary": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
+   "time": "2026-12-27T18:46:51+00:00",
+   "tier": "B",
+   "category": "unrest",
+   "country": "Bangladesh",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-27T20:03:38.363516+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "8ff921cf96f9",
+   "flag": "🇧🇩",
+   "region": "South Asia",
+   "baseline": 3.12,
+   "watch": []
+  },
+  {
+   "title": "Slovak government plane lands in Moscow amid reports of unannounced Fico-Putin meeting",
+   "summary": "",
+   "url": "https://kyivindependent.com/slovak-government-plane-lands-in-moscow-amid-reports-that-pm-fico-planning-another-putin-visit/",
+   "time": "2026-12-27T18:45:11+00:00",
+   "tier": "C",
+   "category": "crime",
+   "country": "Russia",
+   "city": "Moscow",
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/slovak-government-plane-lands-in-moscow-amid-reports-that-pm-fico-planning-another-putin-visit/",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-12-27T20:03:38.363516+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "74d7b1044789",
+   "flag": "🇷🇺",
+   "region": "Eastern Europe",
+   "baseline": 4.39,
+   "watch": []
+  },
+  {
+   "title": "Ebola cases soar to 14,000 in DR Congo",
+   "summary": "",
+   "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+   "time": "2026-12-27T18:01:45+00:00",
+   "tier": "B",
+   "category": "health",
+   "country": "DRC",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-27T20:03:38.363516+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "4f99b9b48b65",
+   "flag": "🇨🇩",
+   "region": "Sub-Saharan Africa",
+   "baseline": 4.69,
+   "watch": []
+  },
+  {
+   "title": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
+   "summary": "",
+   "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+   "time": "2026-12-27T17:13:32+00:00",
+   "tier": "B",
+   "category": "unrest",
+   "country": "Israel",
+   "city": "Tel Aviv",
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-27T20:03:38.363516+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "ef9e36b72ba4",
+   "flag": "🇮🇱",
+   "region": "Middle East & N. Africa",
+   "baseline": 2.89,
+   "watch": []
+  },
+  {
+   "title": "Man charged with murder of Archie Cruxton, 17, in Greenwich, south-east London",
+   "summary": "",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/27/adam-salah-charged-murder-archie-cruxton-greenwich-south-east-london",
+   "time": "2026-12-27T16:20:26+00:00",
+   "tier": "B",
+   "category": "crime",
+   "country": "United Kingdom",
+   "city": "London",
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/27/adam-salah-charged-murder-archie-cruxton-greenwich-south-east-london",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-27T20:03:38.363516+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "62b5712e966e",
+   "flag": "🇬🇧",
+   "region": "Western Europe",
+   "baseline": 1.29,
+   "watch": []
+  },
+  {
+   "title": "Hasina faces arrest threat from Bangladeshi government",
+   "summary": "",
+   "url": "https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government",
+   "time": "2026-12-27T15:59:07+00:00",
+   "tier": "B",
+   "category": "unrest",
+   "country": "India",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-27T20:03:38.363516+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "34e3a94a4199",
+   "flag": "🇮🇳",
+   "region": "South Asia",
+   "baseline": 2.54,
+   "watch": []
+  },
+  {
    "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
    "summary": "",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
@@ -4537,6 +4615,34 @@
    "flag": "🇮🇳",
    "region": "South Asia",
    "baseline": 2.54,
+   "watch": []
+  },
+  {
+   "title": "M4.5 earthquake, 68 km ESE of Maleyevsk, Kazakhstan",
+   "summary": "Depth 30 km. Alert: none.",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8uh",
+   "time": "2026-12-27T13:59:07.547000+00:00",
+   "tier": "A",
+   "category": "hazard",
+   "country": "Kazakhstan",
+   "city": null,
+   "lat": 49.5963,
+   "lon": 85.1826,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "USGS earthquakes M4.5+",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8uh",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-27T20:03:38.363516+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "d73610c180e0",
+   "flag": "🇰🇿",
+   "region": "Central Asia",
+   "baseline": 2.76,
    "watch": []
   },
   {
@@ -6215,6 +6321,34 @@
    "flag": "🇯🇲",
    "region": "Latin America & Caribbean",
    "baseline": 2.72,
+   "watch": []
+  },
+  {
+   "title": "Iran: Victims without justice one year after protests",
+   "summary": "",
+   "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-world-4025-rdf",
+   "time": "2026-12-26T07:40:00+00:00",
+   "tier": "B",
+   "category": "unrest",
+   "country": "Iran",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "Deutsche Welle",
+     "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-world-4025-rdf",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-27T20:03:38.363516+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "34e8436424f1",
+   "flag": "🇮🇷",
+   "region": "Middle East & N. Africa",
+   "baseline": 4.58,
    "watch": []
   },
   {
@@ -9877,202 +10011,6 @@
    "flag": "🇹🇴",
    "region": "Oceania",
    "baseline": 1.93,
-   "watch": []
-  },
-  {
-   "title": "Green forest fire notification in Cameroon",
-   "summary": "On 19/12/2026, a forest fire started in Cameroon, until 22/12/2026.",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034718",
-   "time": "2026-12-22T20:01:04+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Cameroon",
-   "city": null,
-   "lat": 7.840640332732247,
-   "lon": 13.102842989121527,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "GDACS disaster alerts",
-     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034718",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-23T01:13:16.535194+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "c6af53e9e1f0",
-   "flag": "🇨🇲",
-   "region": "Sub-Saharan Africa",
-   "baseline": 3.91,
-   "watch": []
-  },
-  {
-   "title": "Cool change brings some relief as Australia’s Christmas Day weather forecast comes into focus",
-   "summary": "",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
-   "time": "2026-12-22T19:59:35+00:00",
-   "tier": "B",
-   "category": "hazard",
-   "country": "Australia",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "The Guardian World",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-22T20:58:32.675172+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "e857b8c12dc9",
-   "flag": "🇦🇺",
-   "region": "Oceania",
-   "baseline": 1.05,
-   "watch": []
-  },
-  {
-   "title": "M4.7 earthquake, 152 km WSW of Santa Genoveva de Docordó, Colombia",
-   "summary": "Depth 10 km. Alert: none.",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y1",
-   "time": "2026-12-22T19:55:01.062000+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Colombia",
-   "city": null,
-   "lat": 3.902,
-   "lon": -78.6952,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "USGS earthquakes M4.5+",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y1",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-23T01:13:16.535194+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "1719232f1a82",
-   "flag": "🇨🇴",
-   "region": "Latin America & Caribbean",
-   "baseline": 3.26,
-   "watch": []
-  },
-  {
-   "title": "Millions of people in the US under risk of severe weather amid Christmas travel",
-   "summary": "",
-   "url": "https://www.theguardian.com/us-news/2026/dec/22/christmas-travel-weather-storms",
-   "time": "2026-12-22T18:43:32+00:00",
-   "tier": "B",
-   "category": "hazard",
-   "country": "United States",
-   "city": "Seattle",
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "The Guardian World",
-     "url": "https://www.theguardian.com/us-news/2026/dec/22/christmas-travel-weather-storms",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-22T20:58:32.675172+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "c684258afe7b",
-   "flag": "🇺🇸",
-   "region": "North America",
-   "baseline": 1.97,
-   "watch": []
-  },
-  {
-   "title": "M5.4 earthquake, 120 km S of Akureyri, Iceland",
-   "summary": "Depth 10 km. Alert: green.",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7xj",
-   "time": "2026-12-22T17:43:31.332000+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Iceland",
-   "city": null,
-   "lat": 64.6137,
-   "lon": -17.7905,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "USGS earthquakes M4.5+",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7xj",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-22T20:58:32.675172+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "3579fdd61d42",
-   "flag": "🇮🇸",
-   "region": "Western Europe",
-   "baseline": 1.0,
-   "watch": []
-  },
-  {
-   "title": "M4.8 earthquake, 2 km WNW of Agrón, Spain",
-   "summary": "Depth 7 km. Alert: none.",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7x6",
-   "time": "2026-12-22T16:32:35.699000+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Spain",
-   "city": null,
-   "lat": 37.0406,
-   "lon": -3.8537,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "USGS earthquakes M4.5+",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7x6",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-22T20:58:32.675172+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "e4eb35708c2e",
-   "flag": "🇪🇸",
-   "region": "Western Europe",
-   "baseline": 1.39,
-   "watch": []
-  },
-  {
-   "title": "Green forest fire notification in Senegal",
-   "summary": "On 14/12/2026, a forest fire started in Senegal, until 22/12/2026.",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034712",
-   "time": "2026-12-22T16:05:36+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Senegal",
-   "city": null,
-   "lat": 13.12870027013449,
-   "lon": -12.53488549138596,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "GDACS disaster alerts",
-     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034712",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-24T00:54:37.459097+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "c937ac1c4ba7",
-   "flag": "🇸🇳",
-   "region": "Sub-Saharan Africa",
-   "baseline": 2.84,
    "watch": []
   },
   {
