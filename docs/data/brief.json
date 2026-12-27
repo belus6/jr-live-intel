@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-27T20:03:38.363516+00:00",
+ "generated": "2026-12-27T23:54:36.566498+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
   "2": 41,
-  "3": 25,
+  "3": 28,
   "4": 4,
   "5": 0
  },
@@ -15,7 +15,6 @@
   "479192528f7a",
   "4ce906dd306b",
   "d4e56ed269a9",
-  "95ccf2d9c9bf",
   "5c663ff977df",
   "a2927e7a4f33",
   "1255a5c6991b",
@@ -74,6 +73,26 @@
     "time": "2026-12-27T05:40:00+00:00"
    },
    {
+    "id": "cc94b03b384f",
+    "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+    "country": "Israel",
+    "city": "Tel Aviv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-27T21:47:29+00:00"
+   },
+   {
+    "id": "ca3fda6fb55e",
+    "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+    "country": "Yemen",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-27T20:37:26+00:00"
+   },
+   {
     "id": "479192528f7a",
     "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
     "country": "Lebanon",
@@ -82,29 +101,165 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-27T16:40:24+00:00"
+   }
+  ],
+  "East & SE Asia": [
+   {
+    "id": "dc5595eaed3b",
+    "title": "M5.8 earthquake, 211 km SE of Lorengau, Papua New Guinea",
+    "country": "Papua New Guinea",
+    "city": null,
+    "category": "hazard",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-27T21:29:19.544000+00:00"
    },
    {
-    "id": "adbd517fe179",
-    "title": "Israeli forces bombard several areas of southern Syria",
-    "country": "Syria",
+    "id": "f830f4009fea",
+    "title": "Green earthquake (Magnitude 5.8M, Depth:10km) in Papua New Guinea 27/12/2026 21:43 UTC, Few people affected in MMI>=III.",
+    "country": "Papua New Guinea",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-27T22:04:19+00:00"
+   },
+   {
+    "id": "753259fca260",
+    "title": "M4.5 earthquake, 235 km WSW of Tual, Indonesia",
+    "country": "Indonesia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-27T04:49:56.998000+00:00"
+   },
+   {
+    "id": "afbb453d843e",
+    "title": "M5.4 earthquake, 124 km WNW of Ambon, Indonesia",
+    "country": "Indonesia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-27T04:03:08.377000+00:00"
+   },
+   {
+    "id": "5c7890980864",
+    "title": "M5.1 earthquake, 115 km E of Sarangani, Philippines",
+    "country": "Philippines",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-27T02:30:34.799000+00:00"
+   }
+  ],
+  "Western Europe": [
+   {
+    "id": "925f6e14481e",
+    "title": "Finland confirms it shot down Russian Kh-101 cruise missile",
+    "country": "Finland",
     "city": null,
     "category": "conflict",
     "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-27T13:09:16+00:00"
+    "confidence": "C4",
+    "time": "2026-12-27T21:22:06+00:00"
    },
    {
-    "id": "94f89989aff5",
-    "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-    "country": "Saudi Arabia",
-    "city": "Riyadh",
-    "category": "conflict",
+    "id": "ad489fe67ff5",
+    "title": "UK air traffic control boss: ‘99.9% of the time it doesn’t go wrong’",
+    "country": "United Kingdom",
+    "city": null,
+    "category": "political",
     "severity": 3,
     "confidence": "B3",
-    "time": "2026-12-27T12:01:12+00:00"
+    "time": "2026-12-27T07:00:44+00:00"
+   },
+   {
+    "id": "2ddd00fc07bd",
+    "title": "M4.9 earthquake, 36 km WNW of Fry, Greece",
+    "country": "Greece",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-27T21:06:45.110000+00:00"
+   },
+   {
+    "id": "62b5712e966e",
+    "title": "Man charged with murder of Archie Cruxton, 17, in Greenwich, south-east London",
+    "country": "United Kingdom",
+    "city": "London",
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-27T16:20:26+00:00"
+   }
+  ],
+  "Latin America & Caribbean": [
+   {
+    "id": "318003c7c643",
+    "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+    "country": "Cuba",
+    "city": null,
+    "category": "political",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-27T21:12:10+00:00"
+   },
+   {
+    "id": "2b135c2c7fcc",
+    "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
+    "country": "Paraguay",
+    "city": null,
+    "category": "hazard",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-27T15:23:21+00:00"
+   },
+   {
+    "id": "b61cec12ad16",
+    "title": "El Nino to persist well into 2027",
+    "country": "Bolivia",
+    "city": null,
+    "category": "hazard",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-27T11:17:39+00:00"
+   },
+   {
+    "id": "ff9431de861d",
+    "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+    "country": "Bolivia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-27T13:34:38+00:00"
+   },
+   {
+    "id": "097c6751ea9c",
+    "title": "M4.7 earthquake, 30 km SE of Camiña, Chile",
+    "country": "Chile",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-27T03:28:22.772000+00:00"
    }
   ],
   "Eastern Europe": [
+   {
+    "id": "be81badb7b97",
+    "title": "Russia attacks Volyn Oblast in western Ukraine, killing 1, injuring 1",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-27T20:08:10+00:00"
+   },
    {
     "id": "7ab8d856684a",
     "title": "Russian daytime drone strikes on Kyiv kill 1, injure 8, including child, as city braces for mass attack",
@@ -174,145 +329,41 @@
     "severity": 3,
     "confidence": "C4",
     "time": "2026-12-27T07:31:19+00:00"
-   },
-   {
-    "id": "dfce4c0e3414",
-    "title": "Ukrainian FP-7 missile reportedly strikes Russian electronics manufacturing plant in Bryansk Oblast",
-    "country": "Russia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-27T00:47:08+00:00"
    }
   ],
-  "Latin America & Caribbean": [
+  "Oceania": [
    {
-    "id": "2b135c2c7fcc",
-    "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
-    "country": "Paraguay",
-    "city": null,
-    "category": "hazard",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-27T15:23:21+00:00"
-   },
-   {
-    "id": "b61cec12ad16",
-    "title": "El Nino to persist well into 2027",
-    "country": "Bolivia",
-    "city": null,
-    "category": "hazard",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-27T11:17:39+00:00"
-   },
-   {
-    "id": "ff9431de861d",
-    "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-    "country": "Bolivia",
+    "id": "cf1a48980e9d",
+    "title": "Queensland tropical low downgraded and now ‘unlikely’ to form first cyclone of season",
+    "country": "Australia",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-27T13:34:38+00:00"
+    "time": "2026-12-27T23:39:54+00:00"
    },
    {
-    "id": "097c6751ea9c",
-    "title": "M4.7 earthquake, 30 km SE of Camiña, Chile",
-    "country": "Chile",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-27T03:28:22.772000+00:00"
-   }
-  ],
-  "Western Europe": [
-   {
-    "id": "ad489fe67ff5",
-    "title": "UK air traffic control boss: ‘99.9% of the time it doesn’t go wrong’",
-    "country": "United Kingdom",
-    "city": null,
-    "category": "political",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-27T07:00:44+00:00"
-   },
-   {
-    "id": "62b5712e966e",
-    "title": "Man charged with murder of Archie Cruxton, 17, in Greenwich, south-east London",
-    "country": "United Kingdom",
-    "city": "London",
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-27T16:20:26+00:00"
-   }
-  ],
-  "East & SE Asia": [
-   {
-    "id": "be718b86c5eb",
-    "title": "M5.5 earthquake, 190 km SSE of Baubau, Indonesia",
-    "country": "Indonesia",
-    "city": null,
-    "category": "hazard",
-    "severity": 3,
-    "confidence": "A1",
-    "time": "2026-12-26T21:08:37.510000+00:00"
-   },
-   {
-    "id": "753259fca260",
-    "title": "M4.5 earthquake, 235 km WSW of Tual, Indonesia",
-    "country": "Indonesia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-27T04:49:56.998000+00:00"
-   },
-   {
-    "id": "afbb453d843e",
-    "title": "M5.4 earthquake, 124 km WNW of Ambon, Indonesia",
-    "country": "Indonesia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-27T04:03:08.377000+00:00"
-   },
-   {
-    "id": "5c7890980864",
-    "title": "M5.1 earthquake, 115 km E of Sarangani, Philippines",
-    "country": "Philippines",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-27T02:30:34.799000+00:00"
-   },
-   {
-    "id": "e91221052680",
-    "title": "Green earthquake (Magnitude 5.5M, Depth:639.433km) in Indonesia 26/12/2026 21:08 UTC, Few people affected in 100km.",
-    "country": "Indonesia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-26T21:18:59+00:00"
-   },
-   {
-    "id": "5dded5af506f",
-    "title": "Watch: Landslide captured on CCTV in Indonesia",
-    "country": "Indonesia",
+    "id": "a6ef2c0d5c7e",
+    "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
+    "country": "Australia",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-26T20:33:37+00:00"
+    "time": "2026-12-27T06:21:25+00:00"
    }
   ],
   "South Asia": [
+   {
+    "id": "65a444298a2b",
+    "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+    "country": "Bangladesh",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-27T23:30:10+00:00"
+   },
    {
     "id": "8ff921cf96f9",
     "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
@@ -376,6 +427,16 @@
   ],
   "Sub-Saharan Africa": [
    {
+    "id": "24e0f8d1aac4",
+    "title": "Green forest fire notification in Côte d'Ivoire, Burkina Faso",
+    "country": "Cote d'Ivoire",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-27T20:01:28+00:00"
+   },
+   {
     "id": "4f99b9b48b65",
     "title": "Ebola cases soar to 14,000 in DR Congo",
     "country": "DRC",
@@ -416,18 +477,6 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-27T13:59:07.547000+00:00"
-   }
-  ],
-  "Oceania": [
-   {
-    "id": "a6ef2c0d5c7e",
-    "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
-    "country": "Australia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-27T06:21:25+00:00"
    }
   ]
  }
