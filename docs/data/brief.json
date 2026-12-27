@@ -1,16 +1,17 @@
 {
- "generated": "2026-12-26T22:16:40.133811+00:00",
+ "generated": "2026-12-27T01:46:43.585799+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 36,
-  "3": 28,
-  "4": 12,
+  "2": 39,
+  "3": 26,
+  "4": 11,
   "5": 0
  },
  "watch_hits": [
   "95ccf2d9c9bf",
+  "1255a5c6991b",
   "b0eac219c30f",
   "fd5c2b45035a"
  ],
@@ -95,88 +96,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-26T02:48:15+00:00"
-   }
-  ],
-  "Eastern Europe": [
-   {
-    "id": "054e08ebe41c",
-    "title": "1 killed, 13 injured in Kyiv after Russia attacks energy infrastructure shortly after Christmas ceasefire ends",
-    "country": "Ukraine",
-    "city": "Kyiv",
-    "category": "conflict",
-    "severity": 4,
-    "confidence": "B2",
-    "time": "2026-12-25T22:21:48+00:00"
-   },
-   {
-    "id": "8962ae31aba8",
-    "title": "11 injured in Kyiv as Russian missiles strike residential building, critical infrastructure shortly after Christmas ceasefire ends",
-    "country": "Ukraine",
-    "city": "Kyiv",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B1",
-    "time": "2026-12-25T22:21:48+00:00"
-   },
-   {
-    "id": "51e0003a0fbb",
-    "title": "Russian attacks across Ukraine kill 4, injure 25 as Moscow targets energy infrastructure in Kyiv",
-    "country": "Ukraine",
-    "city": "Kyiv",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C2",
-    "time": "2026-12-26T11:57:44+00:00"
-   },
-   {
-    "id": "b3df5d8e5375",
-    "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-    "country": "Ukraine",
-    "city": "Kyiv",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B2",
-    "time": "2026-12-26T11:31:04+00:00"
-   },
-   {
-    "id": "3d9b544174a9",
-    "title": "Ukraine war live: Russian strikes on Kyiv leave over 3,000 residential buildings without heating",
-    "country": "Ukraine",
-    "city": "Kyiv",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B2",
-    "time": "2026-12-26T06:05:34+00:00"
-   },
-   {
-    "id": "66ec43c0bd54",
-    "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-    "country": "Ukraine",
-    "city": "Kyiv",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-26T18:44:12+00:00"
-   },
-   {
-    "id": "612caa2e7e08",
-    "title": "Russians snap up new homes built on Ukraine 'graveyard'",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-26T16:03:00+00:00"
-   },
-   {
-    "id": "3a67031f318b",
-    "title": "Russia restarts strikes across Ukraine",
-    "country": "Ukraine",
-    "city": "Kyiv",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-26T14:18:37+00:00"
    }
   ],
   "Middle East & N. Africa": [
@@ -485,6 +404,88 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-26T07:27:33+00:00"
+   }
+  ],
+  "Eastern Europe": [
+   {
+    "id": "abae3fa8f32e",
+    "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B2",
+    "time": "2026-12-26T13:05:14+00:00"
+   },
+   {
+    "id": "51e0003a0fbb",
+    "title": "Russian attacks across Ukraine kill 4, injure 25 as Moscow targets energy infrastructure in Kyiv",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C2",
+    "time": "2026-12-26T11:57:44+00:00"
+   },
+   {
+    "id": "b3df5d8e5375",
+    "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B2",
+    "time": "2026-12-26T11:31:04+00:00"
+   },
+   {
+    "id": "3d9b544174a9",
+    "title": "Ukraine war live: Russian strikes on Kyiv leave over 3,000 residential buildings without heating",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B2",
+    "time": "2026-12-26T06:05:34+00:00"
+   },
+   {
+    "id": "dfce4c0e3414",
+    "title": "Ukrainian FP-7 missile reportedly strikes Russian electronics manufacturing plant in Bryansk Oblast",
+    "country": "Russia",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-27T00:47:08+00:00"
+   },
+   {
+    "id": "66ec43c0bd54",
+    "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-26T18:44:12+00:00"
+   },
+   {
+    "id": "612caa2e7e08",
+    "title": "Russians snap up new homes built on Ukraine 'graveyard'",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-26T16:03:00+00:00"
+   },
+   {
+    "id": "3a67031f318b",
+    "title": "Russia restarts strikes across Ukraine",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-26T14:18:37+00:00"
    }
   ],
   "Western Europe": [
