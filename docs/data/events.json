@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-28T14:17:44.673836+00:00",
+ "generated": "2026-12-28T23:54:35.489886+00:00",
  "sample": false,
- "count": 470,
+ "count": 480,
  "events": [
   {
    "title": "DRC: At least 115 killed in four days of flooding in Kinshasa",
@@ -62,34 +62,6 @@
    "flag": "🇨🇩",
    "region": "Sub-Saharan Africa",
    "baseline": 4.69,
-   "watch": []
-  },
-  {
-   "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-   "summary": "",
-   "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-   "time": "2026-12-24T15:31:12+00:00",
-   "tier": "B",
-   "category": "terrorism",
-   "country": "Pakistan",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 5,
-   "sources": [
-    {
-     "name": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-26T13:37:47.002932+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "72f7de8ec5fc",
-   "flag": "🇵🇰",
-   "region": "South Asia",
-   "baseline": 4.31,
    "watch": []
   },
   {
@@ -373,6 +345,62 @@
    "watch": []
   },
   {
+   "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
+   "summary": "",
+   "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
+   "time": "2026-12-28T23:01:08+00:00",
+   "tier": "B",
+   "category": "terrorism",
+   "country": "Nigeria",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 4,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "97531d159754",
+   "flag": "🇳🇬",
+   "region": "Sub-Saharan Africa",
+   "baseline": 4.3,
+   "watch": []
+  },
+  {
+   "title": "3 killed after Russian drone strikes entrance to shelter in Shostka, officials say",
+   "summary": "",
+   "url": "https://kyivindependent.com/3-killed-after-russian-drone-strikes-entrance-to-shelter-in-shostka-officials-say/",
+   "time": "2026-12-28T20:12:58+00:00",
+   "tier": "C",
+   "category": "conflict",
+   "country": "Russia",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 4,
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/3-killed-after-russian-drone-strikes-entrance-to-shelter-in-shostka-officials-say/",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "a8c2b8626a1c",
+   "flag": "🇷🇺",
+   "region": "Eastern Europe",
+   "baseline": 4.39,
+   "watch": []
+  },
+  {
    "title": "Israeli court upholds detention of Palestinian peace activist without trial",
    "summary": "",
    "url": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
@@ -426,6 +454,34 @@
    "flag": "🇨🇩",
    "region": "Sub-Saharan Africa",
    "baseline": 4.69,
+   "watch": []
+  },
+  {
+   "title": "Cuba",
+   "summary": "Information about US military action in Cuba ('Warnings and insurance')",
+   "url": "https://www.gov.uk/foreign-travel-advice/cuba",
+   "time": "2026-12-28T10:32:50+00:00",
+   "tier": "A",
+   "category": "advisory",
+   "country": "Cuba",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 4,
+   "sources": [
+    {
+     "name": "UK FCDO travel advice updates",
+     "url": "https://www.gov.uk/foreign-travel-advice/cuba",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-28T14:17:44.673836+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "8357a4605c55",
+   "flag": "🇨🇺",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.14,
    "watch": []
   },
   {
@@ -901,39 +957,6 @@
    "watch": []
   },
   {
-   "title": "1 killed, 13 injured in Kyiv after Russia attacks energy infrastructure shortly after Christmas ceasefire ends",
-   "summary": "",
-   "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
-   "time": "2026-12-25T22:21:48+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "Ukraine",
-   "city": "Kyiv",
-   "lat": null,
-   "lon": null,
-   "severity": 4,
-   "sources": [
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
-     "tier": "C"
-    },
-    {
-     "name": "NPR World",
-     "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-26T13:37:47.002932+00:00",
-   "confidence": "B2",
-   "corroboration": 2,
-   "id": "054e08ebe41c",
-   "flag": "🇺🇦",
-   "region": "Eastern Europe",
-   "baseline": 3.63,
-   "watch": []
-  },
-  {
    "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
    "summary": "",
    "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
@@ -959,62 +982,6 @@
    "flag": "🇵🇰",
    "region": "South Asia",
    "baseline": 4.31,
-   "watch": []
-  },
-  {
-   "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
-   "summary": "",
-   "url": "http://www.africanews.com/2026/12/25/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia/",
-   "time": "2026-12-25T20:24:41+00:00",
-   "tier": "C",
-   "category": "conflict",
-   "country": "Sudan",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 4,
-   "sources": [
-    {
-     "name": "Africanews",
-     "url": "http://www.africanews.com/2026/12/25/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia/",
-     "tier": "C"
-    }
-   ],
-   "first_seen": "2026-12-26T00:25:02.950317+00:00",
-   "confidence": "C4",
-   "corroboration": 1,
-   "id": "a3b811d14a77",
-   "flag": "🇸🇩",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.76,
-   "watch": []
-  },
-  {
-   "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
-   "summary": "",
-   "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
-   "time": "2026-12-25T17:51:58+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "Yemen",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 4,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-26T00:25:02.950317+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "6070f9646dbf",
-   "flag": "🇾🇪",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.84,
    "watch": []
   },
   {
@@ -1300,6 +1267,678 @@
    "watch": []
   },
   {
+   "title": "Bombardeo de Estados Unidos en Cuba deja instalaciones militares destruidas en La Habana",
+   "summary": "",
+   "url": "https://www.record.com.mx/historia/bombardeo-de-estados-unidos-en-cuba-deja-instalaciones-militares-destruidas-en-la-habana-2026122817561329273",
+   "time": "2026-12-28T23:00:00+00:00",
+   "tier": "C",
+   "category": "conflict",
+   "country": "Cuba",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "record.com.mx (via GDELT)",
+     "url": "https://www.record.com.mx/historia/bombardeo-de-estados-unidos-en-cuba-deja-instalaciones-militares-destruidas-en-la-habana-2026122817561329273",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "f32107743def",
+   "flag": "🇨🇺",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.14,
+   "watch": []
+  },
+  {
+   "title": "Catastrophic fire danger in Victoria and South Australia as Melbourne forecast to hit 41C",
+   "summary": "",
+   "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+   "time": "2026-12-28T22:54:30+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Australia",
+   "city": "Melbourne",
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "ae3e4610f097",
+   "flag": "🇦🇺",
+   "region": "Oceania",
+   "baseline": 1.05,
+   "watch": []
+  },
+  {
+   "title": "Ataque de EU a Cuba : Donald Trump pide a Sheinbaum concentrarse en los cárteles tras condenar bombardeos en La Habana : Debería ocuparse en sus propios asuntos",
+   "summary": "",
+   "url": "https://www.ejecentral.com.mx/nuestro-eje/ataque-de-eu-a-cuba-donald-trump-pide-a-sheinbaum-concentrarse-en-los-carteles-tras-condenar-bombardeos-en-la-habana-deberia-ocuparse-en-sus-propios-asuntos",
+   "time": "2026-12-28T22:45:00+00:00",
+   "tier": "C",
+   "category": "conflict",
+   "country": "Cuba",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "ejecentral.com.mx (via GDELT)",
+     "url": "https://www.ejecentral.com.mx/nuestro-eje/ataque-de-eu-a-cuba-donald-trump-pide-a-sheinbaum-concentrarse-en-los-carteles-tras-condenar-bombardeos-en-la-habana-deberia-ocuparse-en-sus-propios-asuntos",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "ad994aa0280b",
+   "flag": "🇨🇺",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.14,
+   "watch": []
+  },
+  {
+   "title": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
+   "summary": "",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
+   "time": "2026-12-28T22:24:45+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Cuba",
+   "city": "Havana",
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "314668bc6e0e",
+   "flag": "🇨🇺",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.14,
+   "watch": []
+  },
+  {
+   "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
+   "summary": "",
+   "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+   "time": "2026-12-28T21:19:24+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Cuba",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "466400b0e0a0",
+   "flag": "🇨🇺",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.14,
+   "watch": []
+  },
+  {
+   "title": "Yemeni army commander leading troops against Houthis killed in Taiz",
+   "summary": "",
+   "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss",
+   "time": "2026-12-28T20:23:58+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Yemen",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "932e99250c40",
+   "flag": "🇾🇪",
+   "region": "Middle East & N. Africa",
+   "baseline": 4.84,
+   "watch": []
+  },
+  {
+   "title": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
+   "summary": "",
+   "url": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
+   "time": "2026-12-28T19:30:29+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Cuba",
+   "city": "Havana",
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "579e52c6398b",
+   "flag": "🇨🇺",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.14,
+   "watch": []
+  },
+  {
+   "title": "Ukraine war latest: Putin confesses to missile incursion in call with Finnish president",
+   "summary": "",
+   "url": "https://kyivindependent.com/ukraine-war-latest-putin-confesses-to-missile-incursion-in-call-with-finnish-president/",
+   "time": "2026-12-28T19:17:30+00:00",
+   "tier": "C",
+   "category": "conflict",
+   "country": "Ukraine",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/ukraine-war-latest-putin-confesses-to-missile-incursion-in-call-with-finnish-president/",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "f08dc82480c7",
+   "flag": "🇺🇦",
+   "region": "Eastern Europe",
+   "baseline": 3.63,
+   "watch": []
+  },
+  {
+   "title": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
+   "summary": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
+   "time": "2026-12-28T18:40:56+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Cuba",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "c684aa0f35fd",
+   "flag": "🇨🇺",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.14,
+   "watch": []
+  },
+  {
+   "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+   "summary": "",
+   "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
+   "time": "2026-12-28T18:15:48+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Ukraine",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "1d993549d0a4",
+   "flag": "🇺🇦",
+   "region": "Eastern Europe",
+   "baseline": 3.63,
+   "watch": []
+  },
+  {
+   "title": "Trump gives shifting justifications for Cuba strikes",
+   "summary": "",
+   "url": "https://www.france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes",
+   "time": "2026-12-28T17:15:40+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Cuba",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "fb123a889f5d",
+   "flag": "🇨🇺",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.14,
+   "watch": []
+  },
+  {
+   "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
+   "summary": "",
+   "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
+   "time": "2026-12-28T17:07:01+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Ukraine",
+   "city": "Kyiv",
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "ba4eef784d91",
+   "flag": "🇺🇦",
+   "region": "Eastern Europe",
+   "baseline": 3.63,
+   "watch": []
+  },
+  {
+   "title": "Putin tells Finnish president Russian missile entered its airspace by mistake",
+   "summary": "",
+   "url": "https://kyivindependent.com/putin-tells-finnish-president-russian-missile-entered-its-airspace-by-mistake/",
+   "time": "2026-12-28T16:45:20+00:00",
+   "tier": "C",
+   "category": "conflict",
+   "country": "Russia",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/putin-tells-finnish-president-russian-missile-entered-its-airspace-by-mistake/",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "2a9d4d1e1416",
+   "flag": "🇷🇺",
+   "region": "Eastern Europe",
+   "baseline": 4.39,
+   "watch": []
+  },
+  {
+   "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+   "summary": "",
+   "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture",
+   "time": "2026-12-28T16:45:10+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Cuba",
+   "city": "Havana",
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "1a3cd6ab1e53",
+   "flag": "🇨🇺",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.14,
+   "watch": []
+  },
+  {
+   "title": "Trump says Cuba had 'unbelievably sophisticated' weapons",
+   "summary": "",
+   "url": "https://www.france24.com/en/video/20261228-trump-says-cuba-had-unbelievably-sophisticated-weapons",
+   "time": "2026-12-28T16:41:25+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Cuba",
+   "city": "Havana",
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261228-trump-says-cuba-had-unbelievably-sophisticated-weapons",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "18f1b9f4c11c",
+   "flag": "🇨🇺",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.14,
+   "watch": []
+  },
+  {
+   "title": "Why Cuba's economy is collapsing",
+   "summary": "",
+   "url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-world-4025-rdf",
+   "time": "2026-12-28T16:33:00+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Cuba",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "Deutsche Welle",
+     "url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-world-4025-rdf",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "c52081dd7004",
+   "flag": "🇨🇺",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.14,
+   "watch": []
+  },
+  {
+   "title": "Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland",
+   "summary": "",
+   "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
+   "time": "2026-12-28T16:27:24+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Finland",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "d6c849a77c3c",
+   "flag": "🇫🇮",
+   "region": "Western Europe",
+   "baseline": 1.0,
+   "watch": []
+  },
+  {
+   "title": "South Africa expresses solidarity with Cuba after US airstrikes on Havana",
+   "summary": "",
+   "url": "http://www.africanews.com/2026/12/28/south-africa-expresses-solidarity-with-cuba-after-us-airstrikes-on-havana/",
+   "time": "2026-12-28T16:13:11+00:00",
+   "tier": "C",
+   "category": "conflict",
+   "country": "Cuba",
+   "city": "Havana",
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "Africanews",
+     "url": "http://www.africanews.com/2026/12/28/south-africa-expresses-solidarity-with-cuba-after-us-airstrikes-on-havana/",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "be76e3e44612",
+   "flag": "🇨🇺",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.14,
+   "watch": []
+  },
+  {
+   "title": "US strikes Cuba: Military response would be 'suicide' for regime",
+   "summary": "",
+   "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-military-response-would-be-suicide-for-regime",
+   "time": "2026-12-28T15:22:10+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Cuba",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-military-response-would-be-suicide-for-regime",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "aebfc465dbf7",
+   "flag": "🇨🇺",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.14,
+   "watch": []
+  },
+  {
+   "title": "US strikes on Cuba: \"Washington is trying to find someone to negotiate with\"",
+   "summary": "",
+   "url": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-washington-is-trying-to-find-someone-to-negotiate-with",
+   "time": "2026-12-28T15:20:07+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Cuba",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-washington-is-trying-to-find-someone-to-negotiate-with",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "a1c612a77f3f",
+   "flag": "🇨🇺",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.14,
+   "watch": []
+  },
+  {
+   "title": "US strikes on Cuba: Destroying drone programme is \"a pretext\"",
+   "summary": "",
+   "url": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-destroying-drone-programme-is-a-pretext",
+   "time": "2026-12-28T15:16:32+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Cuba",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-destroying-drone-programme-is-a-pretext",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "5d36b36a000f",
+   "flag": "🇨🇺",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.14,
+   "watch": []
+  },
+  {
+   "title": "MSF Sudan: Teams responds to Christmas Day drone strikes in Blue Nile State",
+   "summary": "Country: Sudan Source: Médecins Sans Frontières Drone strikes killed at least three people and injured more than 53 in a densely populated displacement camp in Damazin Damazin, Blue Nile State, Sudan, 28 December 2026 - On December 25, drone attacks launched by the Rapid Support Forces (RSF) on Damazin, Blue Nile State, Sudan, hit the Karama 10 displacement camp, killing three people and injuring ",
+   "url": "https://reliefweb.int/report/sudan/msf-sudan-teams-responds-christmas-day-drone-strikes-blue-nile-state",
+   "time": "2026-12-28T14:27:53+00:00",
+   "tier": "A",
+   "category": "conflict",
+   "country": "United Kingdom",
+   "city": "London",
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "ReliefWeb updates",
+     "url": "https://reliefweb.int/report/sudan/msf-sudan-teams-responds-christmas-day-drone-strikes-blue-nile-state",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "b2417ff5ff37",
+   "flag": "🇬🇧",
+   "region": "Western Europe",
+   "baseline": 1.29,
+   "watch": []
+  },
+  {
+   "title": "Russia preparing 'another massive strike,' Ukraine's military intelligence warns as New Year ceasefire approaches",
+   "summary": "",
+   "url": "https://kyivindependent.com/russia-preparing-another-massive-strike-ukraines-military-intelligence-warns-as-new-year-ceasefire-approaches/",
+   "time": "2026-12-28T14:17:15+00:00",
+   "tier": "C",
+   "category": "conflict",
+   "country": "Russia",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-preparing-another-massive-strike-ukraines-military-intelligence-warns-as-new-year-ceasefire-approaches/",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "a7a1c1df8e20",
+   "flag": "🇷🇺",
+   "region": "Eastern Europe",
+   "baseline": 4.39,
+   "watch": []
+  },
+  {
+   "title": "WFP Burundi Country Brief, December 2026",
+   "summary": "Countries: Burundi, Democratic Republic of the Congo Source: World Food Programme Please refer to the attached file. 798,916 people assisted in November (50.6 percent female) 713 MT food distributed in November USD 2.6 M cash transferred in November USD 65 M required in the next six months (December 2026 – May 2027) KEY HIGHLIGHTS Food insecurity is projected to worsen. The November 2026 IPC analy",
+   "url": "https://reliefweb.int/report/burundi/wfp-burundi-country-brief-december-2026",
+   "time": "2026-12-28T14:07:55+00:00",
+   "tier": "A",
+   "category": "conflict",
+   "country": "DRC",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "ReliefWeb updates",
+     "url": "https://reliefweb.int/report/burundi/wfp-burundi-country-brief-december-2026",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "39e44a5af0ae",
+   "flag": "🇨🇩",
+   "region": "Sub-Saharan Africa",
+   "baseline": 4.69,
+   "watch": []
+  },
+  {
    "title": "South Sudan: MSF halts all activities in Pieri, Jonglei state, due to insecurity and threat of clashes",
    "summary": "Country: South Sudan Source: Médecins Sans Frontières Doctors Without Borders/Médecins Sans Frontières (MSF) had to halt all activities at Pieri primary healthcare centre (PHCC) in Uror county, Jonglei state, since 24 December, as insecurity and the threat of armed clashes forced residents, including MSF staff, to flee to surrounding areas. MSF warns that patients recovering from surgery, who were",
    "url": "https://reliefweb.int/report/south-sudan/msf-halts-all-activities-pieri-jonglei-state-due-insecurity-and-threat-clashes",
@@ -1381,6 +2020,34 @@
    "flag": "🇹🇷",
    "region": "Middle East & N. Africa",
    "baseline": 2.78,
+   "watch": []
+  },
+  {
+   "title": "Here's what to know about the US military strikes on Cuba",
+   "summary": "",
+   "url": "https://www.france24.com/en/video/20261228-here-s-what-to-know-about-the-us-military-strikes-on-cuba",
+   "time": "2026-12-28T13:51:24+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Cuba",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261228-here-s-what-to-know-about-the-us-military-strikes-on-cuba",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "8198cdd9d386",
+   "flag": "🇨🇺",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.14,
    "watch": []
   },
   {
@@ -1607,6 +2274,44 @@
    "confidence": "B2",
    "corroboration": 2,
    "id": "5d144812f05e",
+   "flag": "🇨🇺",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.14,
+   "watch": []
+  },
+  {
+   "title": "Trump says 'we're not finished' after U.S. strikes Cuba",
+   "summary": "",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+   "time": "2026-12-28T08:20:42+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Cuba",
+   "city": "Havana",
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "NPR World",
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+     "tier": "B"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-warns-against-retaliation",
+     "tier": "B"
+    },
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "B1",
+   "corroboration": 3,
+   "id": "9729ea73fef3",
    "flag": "🇨🇺",
    "region": "Latin America & Caribbean",
    "baseline": 3.14,
@@ -1869,6 +2574,34 @@
    "flag": "🇷🇺",
    "region": "Eastern Europe",
    "baseline": 4.39,
+   "watch": []
+  },
+  {
+   "title": "Ukraine strikes Russian aerospace plant in Smolensk, General Staff confirms",
+   "summary": "",
+   "url": "https://kyivindependent.com/ukrainian-missiles-reportedly-strike-russian-aerospace-plant-in-smolensk/",
+   "time": "2026-12-28T00:00:23+00:00",
+   "tier": "C",
+   "category": "conflict",
+   "country": "Ukraine",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/ukrainian-missiles-reportedly-strike-russian-aerospace-plant-in-smolensk/",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "a8cc5bbf4ec2",
+   "flag": "🇺🇦",
+   "region": "Eastern Europe",
+   "baseline": 3.63,
    "watch": []
   },
   {
@@ -3478,105 +4211,6 @@
    "watch": []
   },
   {
-   "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
-   "summary": "",
-   "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
-   "time": "2026-12-25T22:54:57+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "Ukraine",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "The Guardian World",
-     "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-26T00:25:02.950317+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "1c81c56658e3",
-   "flag": "🇺🇦",
-   "region": "Eastern Europe",
-   "baseline": 3.63,
-   "watch": []
-  },
-  {
-   "title": "11 injured in Kyiv as Russian missiles strike residential building, critical infrastructure shortly after Christmas ceasefire ends",
-   "summary": "",
-   "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
-   "time": "2026-12-25T22:21:48+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "Ukraine",
-   "city": "Kyiv",
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
-     "tier": "C"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
-     "tier": "B"
-    },
-    {
-     "name": "The Guardian World",
-     "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-     "tier": "B"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-26T06:27:48.653814+00:00",
-   "confidence": "B1",
-   "corroboration": 4,
-   "id": "8962ae31aba8",
-   "flag": "🇺🇦",
-   "region": "Eastern Europe",
-   "baseline": 3.63,
-   "watch": []
-  },
-  {
-   "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
-   "summary": "",
-   "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-   "time": "2026-12-25T21:54:32+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "Russia",
-   "city": "Moscow",
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "The Guardian World",
-     "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-26T00:25:02.950317+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "d635517ab25d",
-   "flag": "🇷🇺",
-   "region": "Eastern Europe",
-   "baseline": 4.39,
-   "watch": []
-  },
-  {
    "title": "M5.5 earthquake, 199 km N of Palu, Indonesia",
    "summary": "Depth 35 km. Alert: green.",
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jv",
@@ -3605,118 +4239,6 @@
    "watch": []
   },
   {
-   "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-   "summary": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-   "time": "2026-12-25T20:18:38+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "Ukraine",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-26T00:25:02.950317+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "e32d53b40508",
-   "flag": "🇺🇦",
-   "region": "Eastern Europe",
-   "baseline": 3.63,
-   "watch": []
-  },
-  {
-   "title": "Air attack kills two at Yemen fuel port",
-   "summary": "",
-   "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
-   "time": "2026-12-25T17:51:58+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "Yemen",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-25T20:25:39.072531+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "5aa4543640a5",
-   "flag": "🇾🇪",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.84,
-   "watch": []
-  },
-  {
-   "title": "Ex-PM Hasina plans to enter Bangladesh",
-   "summary": "",
-   "url": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
-   "time": "2026-12-25T16:42:59+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "India",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-25T20:25:39.072531+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "e7de328003ac",
-   "flag": "🇮🇳",
-   "region": "South Asia",
-   "baseline": 2.54,
-   "watch": []
-  },
-  {
-   "title": "Russian drone attacks kill 1, injure at least 5 despite ceasefire, officials say",
-   "summary": "",
-   "url": "https://kyivindependent.com/russian-drone-attack-injures-at-least-3-in-kherson-oblast-despite-ceasefire-officials-say/",
-   "time": "2026-12-25T16:06:41+00:00",
-   "tier": "C",
-   "category": "conflict",
-   "country": "United States",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russian-drone-attack-injures-at-least-3-in-kherson-oblast-despite-ceasefire-officials-say/",
-     "tier": "C"
-    }
-   ],
-   "first_seen": "2026-12-25T20:25:39.072531+00:00",
-   "confidence": "C4",
-   "corroboration": 1,
-   "id": "3c6bc4e08d83",
-   "flag": "🇺🇸",
-   "region": "North America",
-   "baseline": 1.97,
-   "watch": []
-  },
-  {
    "title": "Why are tensions high between the US and Cuba right now?",
    "summary": "",
    "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
@@ -3742,34 +4264,6 @@
    "flag": "🇨🇺",
    "region": "Latin America & Caribbean",
    "baseline": 3.14,
-   "watch": []
-  },
-  {
-   "title": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
-   "summary": "",
-   "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
-   "time": "2026-12-25T14:42:36+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "Finland",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-25T14:46:52.572942+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "335f9294a60b",
-   "flag": "🇫🇮",
-   "region": "Western Europe",
-   "baseline": 1.0,
    "watch": []
   },
   {
@@ -4165,62 +4659,6 @@
    "watch": []
   },
   {
-   "title": "Ukraine war latest: Ukraine's veterans affairs minister announces decision to join military amid calls for his resignation",
-   "summary": "",
-   "url": "https://kyivindependent.com/ukraine-war-latest-ukraines-veterans-affairs-minister-announces-decision-to-join-military-amid-calls-for-his-resignation/",
-   "time": "2026-12-21T18:56:54+00:00",
-   "tier": "C",
-   "category": "political",
-   "country": "Poland",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/ukraine-war-latest-ukraines-veterans-affairs-minister-announces-decision-to-join-military-amid-calls-for-his-resignation/",
-     "tier": "C"
-    }
-   ],
-   "first_seen": "2026-12-22T01:01:49.399553+00:00",
-   "confidence": "C4",
-   "corroboration": 1,
-   "id": "1a429d5a56f1",
-   "flag": "🇵🇱",
-   "region": "Eastern Europe",
-   "baseline": 1.31,
-   "watch": []
-  },
-  {
-   "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
-   "summary": "",
-   "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-   "time": "2026-12-21T16:32:03+00:00",
-   "tier": "B",
-   "category": "political",
-   "country": "Chile",
-   "city": "Santiago",
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "The Guardian World",
-     "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-22T01:01:49.399553+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "dc5cfe346c1f",
-   "flag": "🇨🇱",
-   "region": "Latin America & Caribbean",
-   "baseline": 1.62,
-   "watch": []
-  },
-  {
    "title": "World: Attacks on Health Care Bi-Monthly News Brief, 16 - 30 November 2026",
    "summary": "Countries: World, Democratic Republic of the Congo, Mali, Mexico, South Sudan, Ukraine, Yemen Source: Insecurity Insight Please refer to the attached file. New UNSC Resolution Renews Focus On Protecting Health Care in Conflict As Incidents Surpass 20,000 In a Security Council first, Resolution 2840 - adopted on 7 December 2026 - addresses the use of AI and autonomous systems in protecting medical ",
    "url": "https://reliefweb.int/report/world/attacks-health-care-bi-monthly-news-brief-16-30-november-2026",
@@ -4246,6 +4684,543 @@
    "flag": "🇸🇩",
    "region": "Middle East & N. Africa",
    "baseline": 4.76,
+   "watch": []
+  },
+  {
+   "title": "Ataque de EE . UU . contra Cuba desata protestas internacionales y divide a la diáspora",
+   "summary": "",
+   "url": "https://canalantigua.tv/2026/12/28/ataque-de-ee-uu-contra-cuba-desata-protestas-internacionales-y-divide-a-la-diaspora/",
+   "time": "2026-12-28T23:30:00+00:00",
+   "tier": "C",
+   "category": "unrest",
+   "country": "Cuba",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "canalantigua.tv (via GDELT)",
+     "url": "https://canalantigua.tv/2026/12/28/ataque-de-ee-uu-contra-cuba-desata-protestas-internacionales-y-divide-a-la-diaspora/",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "6fd61f04b0bb",
+   "flag": "🇨🇺",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.14,
+   "watch": []
+  },
+  {
+   "title": "Cuba nunca ha sido una amenaza para EEUU , dice Díaz - Canel mientras miles protestan por los ataques",
+   "summary": "",
+   "url": "https://santamariatimes.com/ap/international/cuba-nunca-ha-sido-una-amenaza-para-eeuu-dice-d-az-canel-mientras-miles-protestan/article_b667a579-3efb-52a9-9a8d-610f218f33a6.html",
+   "time": "2026-12-28T23:30:00+00:00",
+   "tier": "C",
+   "category": "unrest",
+   "country": "Cuba",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "santamariatimes.com (via GDELT)",
+     "url": "https://santamariatimes.com/ap/international/cuba-nunca-ha-sido-una-amenaza-para-eeuu-dice-d-az-canel-mientras-miles-protestan/article_b667a579-3efb-52a9-9a8d-610f218f33a6.html",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "78a09d6e9e8c",
+   "flag": "🇨🇺",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.14,
+   "watch": []
+  },
+  {
+   "title": "Il centrosinistra in piazza a Vicenza per Cuba . Ma scatta la protesta via social",
+   "summary": "",
+   "url": "https://www.ilgiornaledivicenza.it/territorio-vicentino/vicenza/il-centrosinistra-in-piazza-a-vicenza-per-cuba-ma-scatta-la-protesta-via-social-1.13223760",
+   "time": "2026-12-28T23:00:00+00:00",
+   "tier": "C",
+   "category": "unrest",
+   "country": "Cuba",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "ilgiornaledivicenza.it (via GDELT)",
+     "url": "https://www.ilgiornaledivicenza.it/territorio-vicentino/vicenza/il-centrosinistra-in-piazza-a-vicenza-per-cuba-ma-scatta-la-protesta-via-social-1.13223760",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "e5fcee4796d5",
+   "flag": "🇨🇺",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.14,
+   "watch": []
+  },
+  {
+   "title": "Protesta contra Anglo American y ataque de EE . UU . a Cuba deriva en incidentes en Plaza Baquedano",
+   "summary": "",
+   "url": "https://www.latercera.com/nacional/noticia/protesta-contra-anglo-american-y-ataque-de-eeuu-a-cuba-deriva-en-incidentes-en-plaza-baquedano/",
+   "time": "2026-12-28T23:00:00+00:00",
+   "tier": "C",
+   "category": "unrest",
+   "country": "United States",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "latercera.com (via GDELT)",
+     "url": "https://www.latercera.com/nacional/noticia/protesta-contra-anglo-american-y-ataque-de-eeuu-a-cuba-deriva-en-incidentes-en-plaza-baquedano/",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "ab00ea08b161",
+   "flag": "🇺🇸",
+   "region": "North America",
+   "baseline": 1.97,
+   "watch": []
+  },
+  {
+   "title": "Protestas por Cuba generan tensión en varias ciudades de Colombia",
+   "summary": "",
+   "url": "https://www.elnuevodia.com.co/colombia/cuba-desata-tension-en-las-principales-ciudades-de-colombia-por-ofensiva-de-ee-uu-542531",
+   "time": "2026-12-28T22:45:00+00:00",
+   "tier": "C",
+   "category": "unrest",
+   "country": "Cuba",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "elnuevodia.com.co (via GDELT)",
+     "url": "https://www.elnuevodia.com.co/colombia/cuba-desata-tension-en-las-principales-ciudades-de-colombia-por-ofensiva-de-ee-uu-542531",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "8060b9682b44",
+   "flag": "🇨🇺",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.14,
+   "watch": []
+  },
+  {
+   "title": "Así fueron las protestas en distintos países contra el ataque de Estados Unidos a Cuba",
+   "summary": "",
+   "url": "https://www.perfil.com/internacional/asi-fueron-las-protestas-en-distintos-paises-contra-el-ataque-de-estados-unidos-a-cuba-am2618G0mGJA",
+   "time": "2026-12-28T22:45:00+00:00",
+   "tier": "C",
+   "category": "unrest",
+   "country": "Cuba",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "perfil.com (via GDELT)",
+     "url": "https://www.perfil.com/internacional/asi-fueron-las-protestas-en-distintos-paises-contra-el-ataque-de-estados-unidos-a-cuba-am2618G0mGJA",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "4136d82ca74f",
+   "flag": "🇨🇺",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.14,
+   "watch": []
+  },
+  {
+   "title": "Protesta frente a la Embajada de EE . UU . en Bogotá por operación militar en Cuba",
+   "summary": "",
+   "url": "https://www.eluniversal.com.co/colombia/2026/12/28/protesta-frente-a-la-embajada-de-ee-uu-en-bogota-por-operacion-militar-en-cuba/",
+   "time": "2026-12-28T22:15:00+00:00",
+   "tier": "C",
+   "category": "unrest",
+   "country": "Cuba",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "eluniversal.com.co (via GDELT)",
+     "url": "https://www.eluniversal.com.co/colombia/2026/12/28/protesta-frente-a-la-embajada-de-ee-uu-en-bogota-por-operacion-militar-en-cuba/",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "a8855bb091cd",
+   "flag": "🇨🇺",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.14,
+   "watch": []
+  },
+  {
+   "title": "Children face growing humanitarian needs as floods hit Ecuador",
+   "summary": "Country: Ecuador Source: UN Children's Fund The impact of El Niño is increasing the risk of disease and malnutrition, limiting access to safe water and disrupting education, while exposing children to greater risks of violence and family separation. QUITO, 28 December 2026 – Floods and landslides linked to El Niño are severely affecting children in Ecuador. As of 21 December, national authorities ",
+   "url": "https://reliefweb.int/report/ecuador/children-face-growing-humanitarian-needs-floods-hit-ecuador",
+   "time": "2026-12-28T22:03:06+00:00",
+   "tier": "A",
+   "category": "hazard",
+   "country": "Ecuador",
+   "city": "Quito",
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "ReliefWeb updates",
+     "url": "https://reliefweb.int/report/ecuador/children-face-growing-humanitarian-needs-floods-hit-ecuador",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "627c8511592a",
+   "flag": "🇪🇨",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.18,
+   "watch": []
+  },
+  {
+   "title": "World reacts to US strikes on Cuba",
+   "summary": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss",
+   "time": "2026-12-28T21:54:37+00:00",
+   "tier": "B",
+   "category": "unrest",
+   "country": "Cuba",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "c795dfecb25e",
+   "flag": "🇨🇺",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.14,
+   "watch": []
+  },
+  {
+   "title": "Man charged with murder after body found in freezer in NSW Snowy Mountains",
+   "summary": "",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
+   "time": "2026-12-28T21:19:55+00:00",
+   "tier": "B",
+   "category": "crime",
+   "country": "United Kingdom",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "9ae909d62b61",
+   "flag": "🇬🇧",
+   "region": "Western Europe",
+   "baseline": 1.29,
+   "watch": []
+  },
+  {
+   "title": "One dead, five injured in ‘targeted’ attack at a Sikh temple in California",
+   "summary": "",
+   "url": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
+   "time": "2026-12-28T20:28:00+00:00",
+   "tier": "B",
+   "category": "crime",
+   "country": "France",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
+     "tier": "B"
+    },
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "B2",
+   "corroboration": 2,
+   "id": "ff3c8ba34df5",
+   "flag": "🇫🇷",
+   "region": "Western Europe",
+   "baseline": 1.39,
+   "watch": []
+  },
+  {
+   "title": "Protest rallies planned across Australia and calls to end Aukus after US strikes on Cuba",
+   "summary": "",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
+   "time": "2026-12-28T20:02:43+00:00",
+   "tier": "B",
+   "category": "unrest",
+   "country": "Cuba",
+   "city": "Havana",
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "4c5a5e2a4761",
+   "flag": "🇨🇺",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.14,
+   "watch": []
+  },
+  {
+   "title": "M5.3 earthquake, 86 km SSW of Acajutla, El Salvador",
+   "summary": "Depth 26 km. Alert: green.",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u928",
+   "time": "2026-12-28T19:48:14.766000+00:00",
+   "tier": "A",
+   "category": "hazard",
+   "country": "Brazil",
+   "city": null,
+   "lat": 12.8949,
+   "lon": -90.1782,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "USGS earthquakes M4.5+",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u928",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "ce5fda8538c1",
+   "flag": "🇧🇷",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.13,
+   "watch": []
+  },
+  {
+   "title": "M4.7 earthquake, 153 km NNW of Caluula, Somalia",
+   "summary": "Depth 10 km. Alert: none.",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u921",
+   "time": "2026-12-28T19:28:21.711000+00:00",
+   "tier": "A",
+   "category": "hazard",
+   "country": "Somalia",
+   "city": null,
+   "lat": 13.291,
+   "lon": 50.3283,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "USGS earthquakes M4.5+",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u921",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "ff6c90246da7",
+   "flag": "🇸🇴",
+   "region": "Sub-Saharan Africa",
+   "baseline": 4.77,
+   "watch": []
+  },
+  {
+   "title": "Thousands rally in Europe against US strikes on Cuba",
+   "summary": "",
+   "url": "https://www.france24.com/en/europe/20261228-thousands-rally-in-europe-against-us-strikes-on-cuba",
+   "time": "2026-12-28T19:19:40+00:00",
+   "tier": "B",
+   "category": "unrest",
+   "country": "Cuba",
+   "city": "Havana",
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261228-thousands-rally-in-europe-against-us-strikes-on-cuba",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "d393b99796aa",
+   "flag": "🇨🇺",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.14,
+   "watch": []
+  },
+  {
+   "title": "Protests erupt in Rome and Berlin over US strikes on Cuba",
+   "summary": "",
+   "url": "http://www.africanews.com/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba/",
+   "time": "2026-12-28T19:10:41+00:00",
+   "tier": "C",
+   "category": "unrest",
+   "country": "Italy",
+   "city": "Rome",
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "Africanews",
+     "url": "http://www.africanews.com/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba/",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "f1f8f23374b8",
+   "flag": "🇮🇹",
+   "region": "Western Europe",
+   "baseline": 1.48,
+   "watch": []
+  },
+  {
+   "title": "M5.1 earthquake, 61 km WSW of Ternate, Indonesia",
+   "summary": "Depth 64 km. Alert: none.",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u91t",
+   "time": "2026-12-28T18:45:33.494000+00:00",
+   "tier": "A",
+   "category": "hazard",
+   "country": "Indonesia",
+   "city": null,
+   "lat": 0.5208,
+   "lon": 126.9013,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "USGS earthquakes M4.5+",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u91t",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "302c21511368",
+   "flag": "🇮🇩",
+   "region": "East & SE Asia",
+   "baseline": 2.51,
+   "watch": []
+  },
+  {
+   "title": "M4.5 earthquake, 18 km ESE of Jurm, Afghanistan",
+   "summary": "Depth 92 km. Alert: none.",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u91j",
+   "time": "2026-12-28T17:47:07.498000+00:00",
+   "tier": "A",
+   "category": "hazard",
+   "country": "Afghanistan",
+   "city": null,
+   "lat": 36.8105,
+   "lon": 71.0275,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "USGS earthquakes M4.5+",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u91j",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "2dcdd5f1e5b0",
+   "flag": "🇦🇫",
+   "region": "Middle East & N. Africa",
+   "baseline": 4.8,
+   "watch": []
+  },
+  {
+   "title": "Major airlines halt flights to Cuba after US air strikes",
+   "summary": "",
+   "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
+   "time": "2026-12-28T17:12:17+00:00",
+   "tier": "B",
+   "category": "transport",
+   "country": "Cuba",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "18d24b683846",
+   "flag": "🇨🇺",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.14,
    "watch": []
   },
   {
@@ -4501,6 +5476,34 @@
    "watch": []
   },
   {
+   "title": "From Abu Dhabi to the world: Advancing water security through disaster resilience",
+   "summary": "Countries: World, China, Egypt, Japan, Senegal, Syrian Arab Republic, United Arab Emirates Source: UN Office for Disaster Risk Reduction The 2026 United Nations Water Conference underscores the importance of disaster risk reduction in securing a safer, more resilient, and water-secure future for all. Water connects people, economies, and ecosystems. It sustains livelihoods, supports food and energ",
+   "url": "https://reliefweb.int/report/world/abu-dhabi-world-advancing-water-security-through-disaster-resilience",
+   "time": "2026-12-28T13:03:09+00:00",
+   "tier": "A",
+   "category": "unrest",
+   "country": "UAE",
+   "city": "Abu Dhabi",
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "ReliefWeb updates",
+     "url": "https://reliefweb.int/report/world/abu-dhabi-world-advancing-water-security-through-disaster-resilience",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "0d0e867f34bb",
+   "flag": "🇦🇪",
+   "region": "Middle East & N. Africa",
+   "baseline": 2.53,
+   "watch": []
+  },
+  {
    "title": "UNDRR introduces practical tools to strengthen Egypt’s water infrastructure resilience and recovery readiness",
    "summary": "Country: Egypt Source: UN Office for Disaster Risk Reduction Disruptions to water and wastewater services rarely affect the water sector alone. Their consequences can extend across healthcare, energy, transportation, and food security, affecting the well-being of communities and economic activity. Recent flooding and severe weather events in Egypt have brought these interconnected risks into focus",
    "url": "https://reliefweb.int/report/egypt/undrr-introduces-practical-tools-strengthen-egypts-water-infrastructure-resilience-and-recovery-readiness",
@@ -4585,6 +5588,34 @@
    "watch": []
   },
   {
+   "title": "EU and WFP Pre-Position Boats in Somalia to Strengthen Flood Preparedness and Humanitarian Access",
+   "summary": "Country: Somalia Source: World Food Programme MOGADISHU, Somalia – The Logistics Cluster, managed by the United Nations World Food Programme (WFP), has pre-positioned 70 boats across Somalia with support from the European Union (EU), to ensure humanitarian organizations can maintain access to flood-prone communities if El Niño-related flooding disrupts transport routes. In addition to the boats, t",
+   "url": "https://reliefweb.int/report/somalia/eu-and-wfp-pre-position-boats-somalia-strengthen-flood-preparedness-and-humanitarian-access",
+   "time": "2026-12-28T12:33:06+00:00",
+   "tier": "A",
+   "category": "hazard",
+   "country": "Somalia",
+   "city": "Mogadishu",
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "ReliefWeb updates",
+     "url": "https://reliefweb.int/report/somalia/eu-and-wfp-pre-position-boats-somalia-strengthen-flood-preparedness-and-humanitarian-access",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "cf1f3ff8ca3d",
+   "flag": "🇸🇴",
+   "region": "Sub-Saharan Africa",
+   "baseline": 4.77,
+   "watch": []
+  },
+  {
    "title": "Afghanistan: MMC 4Mi Snapshot – Afghans in Malaysia and Thailand: Migration drivers, protection risks and assistance needs (December 2026)",
    "summary": "Countries: Afghanistan, Malaysia, Thailand Source: Mixed Migration Centre Please refer to the attached Infographic. This snapshot examines why Afghans migrate to Malaysia and Thailand, the risks they face on the journey and after arrival, and the assistance they need. It also looks at legal status, income, debt and future migration intentions. The findings can inform protection actors, policy make",
    "url": "https://reliefweb.int/report/afghanistan/mmc-4mi-snapshot-afghans-malaysia-and-thailand-migration-drivers-protection-risks-and-assistance-needs-december-2026",
@@ -4638,34 +5669,6 @@
    "flag": "🇸🇩",
    "region": "Middle East & N. Africa",
    "baseline": 4.76,
-   "watch": []
-  },
-  {
-   "title": "Cuba",
-   "summary": "Information about US military action in Cuba ('Warnings and insurance')",
-   "url": "https://www.gov.uk/foreign-travel-advice/cuba",
-   "time": "2026-12-28T10:32:50+00:00",
-   "tier": "A",
-   "category": "advisory",
-   "country": "Cuba",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "UK FCDO travel advice updates",
-     "url": "https://www.gov.uk/foreign-travel-advice/cuba",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-28T14:17:44.673836+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "8357a4605c55",
-   "flag": "🇨🇺",
-   "region": "Latin America & Caribbean",
-   "baseline": 3.14,
    "watch": []
   },
   {
@@ -5111,6 +6114,34 @@
    "confidence": "A1",
    "corroboration": 1,
    "id": "f830f4009fea",
+   "flag": "🇵🇬",
+   "region": "East & SE Asia",
+   "baseline": 3.3,
+   "watch": []
+  },
+  {
+   "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Papua New Guinea 27/12/2026 21:43 UTC, Few people affected in MMI III.",
+   "summary": "On 12/27/2026 9:43:33 PM, an earthquake occurred in Papua New Guinea potentially affecting Few people affected in MMI III. The earthquake had Magnitude 5.7M, Depth:10km.",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584679",
+   "time": "2026-12-27T22:04:19+00:00",
+   "tier": "A",
+   "category": "hazard",
+   "country": "Papua New Guinea",
+   "city": null,
+   "lat": -3.5039,
+   "lon": 148.8987,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "GDACS disaster alerts",
+     "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584679",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-28T23:54:35.489886+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "9691780e28fc",
    "flag": "🇵🇬",
    "region": "East & SE Asia",
    "baseline": 3.3,
@@ -6227,69 +7258,6 @@
    ]
   },
   {
-   "title": "Hezbollah blocks roads to Beirut airport, flights canceled",
-   "summary": "",
-   "url": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-world-4025-rdf",
-   "time": "2026-12-26T23:28:00+00:00",
-   "tier": "B",
-   "category": "unrest",
-   "country": "Lebanon",
-   "city": "Beirut",
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "Deutsche Welle",
-     "url": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-world-4025-rdf",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-28T14:17:44.673836+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "bee82d345b28",
-   "flag": "🇱🇧",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.29,
-   "watch": [
-    "Field staff, Lebanon"
-   ]
-  },
-  {
-   "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
-   "summary": "",
-   "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
-   "time": "2026-12-26T23:26:07+00:00",
-   "tier": "B",
-   "category": "unrest",
-   "country": "Israel",
-   "city": "Tel Aviv",
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
-     "tier": "B"
-    },
-    {
-     "name": "The Guardian World",
-     "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-27T01:46:43.585799+00:00",
-   "confidence": "B2",
-   "corroboration": 2,
-   "id": "e4bb5885da97",
-   "flag": "🇮🇱",
-   "region": "Middle East & N. Africa",
-   "baseline": 2.89,
-   "watch": []
-  },
-  {
    "title": "M4.6 earthquake, 250 km E of Kuril’sk, Russia",
    "summary": "Depth 10 km. Alert: none.",
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8qf",
@@ -6315,34 +7283,6 @@
    "flag": "🇷🇺",
    "region": "Eastern Europe",
    "baseline": 4.39,
-   "watch": []
-  },
-  {
-   "title": "Poland and Finland report new Russian military airspace violations",
-   "summary": "",
-   "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
-   "time": "2026-12-26T21:25:48+00:00",
-   "tier": "B",
-   "category": "transport",
-   "country": "Ukraine",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-26T22:16:40.133811+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "020beb00a3be",
-   "flag": "🇺🇦",
-   "region": "Eastern Europe",
-   "baseline": 3.63,
    "watch": []
   },
   {
@@ -6374,34 +7314,6 @@
    "watch": []
   },
   {
-   "title": "Thousands rally against Israel's new government, sparking clashes with police",
-   "summary": "",
-   "url": "https://www.france24.com/en/middle-east/20261226-thousands-rally-against-israel-s-new-govt-sparking-clashes-with-police",
-   "time": "2026-12-26T21:11:41+00:00",
-   "tier": "B",
-   "category": "unrest",
-   "country": "Israel",
-   "city": "Tel Aviv",
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261226-thousands-rally-against-israel-s-new-govt-sparking-clashes-with-police",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-27T15:32:02.033971+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "3c499f0c2c5e",
-   "flag": "🇮🇱",
-   "region": "Middle East & N. Africa",
-   "baseline": 2.89,
-   "watch": []
-  },
-  {
    "title": "Watch: Landslide captured on CCTV in Indonesia",
    "summary": "",
    "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
@@ -6427,34 +7339,6 @@
    "flag": "🇮🇩",
    "region": "East & SE Asia",
    "baseline": 2.51,
-   "watch": []
-  },
-  {
-   "title": "Russian drone violates Polish airspace before crashing, officials say",
-   "summary": "",
-   "url": "https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/",
-   "time": "2026-12-26T20:18:39+00:00",
-   "tier": "C",
-   "category": "transport",
-   "country": "Poland",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/",
-     "tier": "C"
-    }
-   ],
-   "first_seen": "2026-12-26T22:16:40.133811+00:00",
-   "confidence": "C4",
-   "corroboration": 1,
-   "id": "42c39b73b3e1",
-   "flag": "🇵🇱",
-   "region": "Eastern Europe",
-   "baseline": 1.31,
    "watch": []
   },
   {
@@ -6486,71 +7370,6 @@
    "watch": []
   },
   {
-   "title": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
-   "summary": "",
-   "url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
-   "time": "2026-12-26T19:35:39+00:00",
-   "tier": "B",
-   "category": "unrest",
-   "country": "Lebanon",
-   "city": "Beirut",
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
-     "tier": "B"
-    },
-    {
-     "name": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-27T08:19:10.318279+00:00",
-   "confidence": "B2",
-   "corroboration": 2,
-   "id": "f30bb8d286b5",
-   "flag": "🇱🇧",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.29,
-   "watch": [
-    "Field staff, Lebanon"
-   ]
-  },
-  {
-   "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-   "summary": "",
-   "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-   "time": "2026-12-26T17:13:16+00:00",
-   "tier": "B",
-   "category": "unrest",
-   "country": "Lebanon",
-   "city": "Beirut",
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "NPR World",
-     "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-26T18:25:39.987037+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "b0eac219c30f",
-   "flag": "🇱🇧",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.29,
-   "watch": [
-    "Field staff, Lebanon"
-   ]
-  },
-  {
    "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
    "summary": "",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
@@ -6576,34 +7395,6 @@
    "flag": "🇮🇩",
    "region": "East & SE Asia",
    "baseline": 2.51,
-   "watch": []
-  },
-  {
-   "title": "Polish fighter jets intercept Russian aircraft over Baltic Sea",
-   "summary": "",
-   "url": "https://kyivindependent.com/polish-fighter-jets-intercept-russian-aircraft-over-baltic-sea/",
-   "time": "2026-12-26T17:04:43+00:00",
-   "tier": "C",
-   "category": "transport",
-   "country": "Poland",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/polish-fighter-jets-intercept-russian-aircraft-over-baltic-sea/",
-     "tier": "C"
-    }
-   ],
-   "first_seen": "2026-12-26T18:25:39.987037+00:00",
-   "confidence": "C4",
-   "corroboration": 1,
-   "id": "7e8eba1eb3ec",
-   "flag": "🇵🇱",
-   "region": "Eastern Europe",
-   "baseline": 1.31,
    "watch": []
   },
   {
@@ -6663,34 +7454,6 @@
    "watch": []
   },
   {
-   "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-   "summary": "",
-   "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-   "time": "2026-12-26T16:14:23+00:00",
-   "tier": "B",
-   "category": "unrest",
-   "country": "Bangladesh",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-26T18:25:39.987037+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "0c376aea7483",
-   "flag": "🇧🇩",
-   "region": "South Asia",
-   "baseline": 3.12,
-   "watch": []
-  },
-  {
    "title": "Green forest fire notification in Australia",
    "summary": "On 24/12/2026, a forest fire started in Australia, until 27/12/2026.",
    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034754",
@@ -6716,74 +7479,6 @@
    "flag": "🇦🇺",
    "region": "Oceania",
    "baseline": 1.05,
-   "watch": []
-  },
-  {
-   "title": "Hezbollah supporters block Beirut airport road as protests resume",
-   "summary": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
-   "time": "2026-12-26T15:42:01+00:00",
-   "tier": "B",
-   "category": "unrest",
-   "country": "Lebanon",
-   "city": "Beirut",
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
-     "tier": "B"
-    },
-    {
-     "name": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-     "tier": "B"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-26T18:25:39.987037+00:00",
-   "confidence": "B1",
-   "corroboration": 3,
-   "id": "fd5c2b45035a",
-   "flag": "🇱🇧",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.29,
-   "watch": [
-    "Field staff, Lebanon"
-   ]
-  },
-  {
-   "title": "Finland investigates suspected Russian airspace violation on Christmas evening, minister says",
-   "summary": "",
-   "url": "https://kyivindependent.com/finland-investigates-suspected-russian-airspace-violation-on-christmas-evening-minister-says/",
-   "time": "2026-12-26T15:01:42+00:00",
-   "tier": "C",
-   "category": "transport",
-   "country": "Finland",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/finland-investigates-suspected-russian-airspace-violation-on-christmas-evening-minister-says/",
-     "tier": "C"
-    }
-   ],
-   "first_seen": "2026-12-26T18:25:39.987037+00:00",
-   "confidence": "C4",
-   "corroboration": 1,
-   "id": "5790a2e6c0f5",
-   "flag": "🇫🇮",
-   "region": "Western Europe",
-   "baseline": 1.0,
    "watch": []
   },
   {
@@ -7354,34 +8049,6 @@
    "flag": "🇧🇷",
    "region": "Latin America & Caribbean",
    "baseline": 3.13,
-   "watch": []
-  },
-  {
-   "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
-   "summary": "",
-   "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
-   "time": "2026-12-25T16:09:27+00:00",
-   "tier": "B",
-   "category": "cyber",
-   "country": "South Korea",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-25T20:25:39.072531+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "932c73d424ab",
-   "flag": "🇰🇷",
-   "region": "East & SE Asia",
-   "baseline": 1.36,
    "watch": []
   },
   {
@@ -8988,286 +9655,6 @@
    "watch": []
   },
   {
-   "title": "M5.0 earthquake, 27 km NNW of Port-Olry, Vanuatu",
-   "summary": "Depth 87 km. Alert: none.",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u87h",
-   "time": "2026-12-23T22:20:51.743000+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Vanuatu",
-   "city": null,
-   "lat": -14.8093,
-   "lon": 166.9776,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "USGS earthquakes M4.5+",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u87h",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-24T00:54:37.459097+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "fc86c93c2c6c",
-   "flag": "🇻🇺",
-   "region": "Oceania",
-   "baseline": 2.48,
-   "watch": []
-  },
-  {
-   "title": "M5.0 earthquake, 31 km N of Port-Olry, Vanuatu",
-   "summary": "Depth 76 km. Alert: none.",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u87h",
-   "time": "2026-12-23T22:20:50.416000+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Vanuatu",
-   "city": null,
-   "lat": -14.7592,
-   "lon": 167.0599,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "USGS earthquakes M4.5+",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u87h",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-24T07:05:47.741659+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "e73e6e0b196c",
-   "flag": "🇻🇺",
-   "region": "Oceania",
-   "baseline": 2.48,
-   "watch": []
-  },
-  {
-   "title": "Sydney on track for coolest Christmas in more than a decade as heatwave gives way to severe storms",
-   "summary": "",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
-   "time": "2026-12-23T22:12:05+00:00",
-   "tier": "B",
-   "category": "hazard",
-   "country": "Australia",
-   "city": "Sydney",
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "The Guardian World",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-24T00:54:37.459097+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "0814679fb3ce",
-   "flag": "🇦🇺",
-   "region": "Oceania",
-   "baseline": 1.05,
-   "watch": []
-  },
-  {
-   "title": "M4.8 earthquake, Kermadec Islands, New Zealand",
-   "summary": "Depth 10 km. Alert: none.",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u87a",
-   "time": "2026-12-23T21:58:43.595000+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "New Zealand",
-   "city": null,
-   "lat": -30.1158,
-   "lon": -178.4153,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "USGS earthquakes M4.5+",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u87a",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-24T00:54:37.459097+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "eff33066e9cd",
-   "flag": "🇳🇿",
-   "region": "Oceania",
-   "baseline": 1.05,
-   "watch": []
-  },
-  {
-   "title": "oPt: WFP Palestine External Situation Report #102, 23 December 2026",
-   "summary": "Country: occupied Palestinian territory Source: World Food Programme Please refer to the attached file. HIGHLIGHTS Gaza’s markets remain fragile despite signs of recovery in November, supported by increased commercial inflows that helped stabilize food prices. However, limited household purchasing power continues to constrain access to food. The onset of winter, with heavy rainfall and flooding, i",
-   "url": "https://reliefweb.int/report/occupied-palestinian-territory/wfp-palestine-external-situation-report-102-23-december-2026",
-   "time": "2026-12-23T21:57:40+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Palestine",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "ReliefWeb updates",
-     "url": "https://reliefweb.int/report/occupied-palestinian-territory/wfp-palestine-external-situation-report-102-23-december-2026",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-24T00:54:37.459097+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "e664aded0bff",
-   "flag": "🇵🇸",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.42,
-   "watch": []
-  },
-  {
-   "title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
-   "summary": "",
-   "url": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
-   "time": "2026-12-23T21:46:48+00:00",
-   "tier": "B",
-   "category": "hazard",
-   "country": "United States",
-   "city": "San Francisco",
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "The Guardian World",
-     "url": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-24T00:54:37.459097+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "ea1a93281ee2",
-   "flag": "🇺🇸",
-   "region": "North America",
-   "baseline": 1.97,
-   "watch": []
-  },
-  {
-   "title": "Record El Nino unleashes deadly South American floods ahead of holidays",
-   "summary": "",
-   "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
-   "time": "2026-12-23T21:32:01+00:00",
-   "tier": "B",
-   "category": "hazard",
-   "country": "United States",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-24T00:54:37.459097+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "9866b0152193",
-   "flag": "🇺🇸",
-   "region": "North America",
-   "baseline": 1.97,
-   "watch": []
-  },
-  {
-   "title": "M5.1 earthquake, 124 km S of Kokopo, Papua New Guinea",
-   "summary": "Depth 10 km. Alert: none.",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u85u",
-   "time": "2026-12-23T20:12:15.246000+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Papua New Guinea",
-   "city": null,
-   "lat": -5.4651,
-   "lon": 152.2608,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "USGS earthquakes M4.5+",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u85u",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-24T00:54:37.459097+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "c2a92c2e96f7",
-   "flag": "🇵🇬",
-   "region": "East & SE Asia",
-   "baseline": 3.3,
-   "watch": []
-  },
-  {
-   "title": "Green forest fire notification in Nigeria",
-   "summary": "On 14/12/2026, a forest fire started in Nigeria, until 23/12/2026.",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034732",
-   "time": "2026-12-23T20:05:56+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Nigeria",
-   "city": null,
-   "lat": 10.989732162851517,
-   "lon": 5.786704145455163,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "GDACS disaster alerts",
-     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034732",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-24T00:54:37.459097+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "c72ab7dce60c",
-   "flag": "🇳🇬",
-   "region": "Sub-Saharan Africa",
-   "baseline": 4.3,
-   "watch": []
-  },
-  {
-   "title": "Green forest fire notification in Ethiopia",
-   "summary": "On 17/12/2026, a forest fire started in Ethiopia, until 23/12/2026.",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034727",
-   "time": "2026-12-23T20:02:01+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Ethiopia",
-   "city": null,
-   "lat": 10.303189796771743,
-   "lon": 36.62703867974734,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "GDACS disaster alerts",
-     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034727",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-23T20:41:55.663861+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "6fdc1691dc51",
-   "flag": "🇪🇹",
-   "region": "Sub-Saharan Africa",
-   "baseline": 4.2,
-   "watch": []
-  },
-  {
    "title": "Kenya declared Ebola-free after 42 days with no new infections",
    "summary": "",
    "url": "http://www.africanews.com/2026/12/23/kenya-declared-ebola-free-after-42-days-with-no-new-infections/",
@@ -9321,62 +9708,6 @@
    "flag": "🇵🇰",
    "region": "South Asia",
    "baseline": 4.31,
-   "watch": []
-  },
-  {
-   "title": "Green forest fire notification in South Sudan, Central African Republic",
-   "summary": "On 20/12/2026, a forest fire started in South Sudan, Central African Republic, until 23/12/2026.",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034724",
-   "time": "2026-12-23T16:00:38+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Sudan",
-   "city": null,
-   "lat": 6.599004846033063,
-   "lon": 26.037902638320794,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "GDACS disaster alerts",
-     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034724",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-24T00:54:37.459097+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "25b5cf52cdee",
-   "flag": "🇸🇩",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.76,
-   "watch": []
-  },
-  {
-   "title": "M4.9 earthquake, 71 km SSE of Copiapó, Chile",
-   "summary": "Depth 89 km. Alert: none.",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83i",
-   "time": "2026-12-23T15:57:04.809000+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Chile",
-   "city": null,
-   "lat": -27.9537,
-   "lon": -70.026,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "USGS earthquakes M4.5+",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83i",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-23T20:41:55.663861+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "ccaf637a1216",
-   "flag": "🇨🇱",
-   "region": "Latin America & Caribbean",
-   "baseline": 1.62,
    "watch": []
   },
   {
@@ -9436,34 +9767,6 @@
    "watch": []
   },
   {
-   "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-   "summary": "",
-   "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-   "time": "2026-12-23T14:57:51+00:00",
-   "tier": "B",
-   "category": "hazard",
-   "country": "Bolivia",
-   "city": "La Paz",
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "The Guardian World",
-     "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-23T20:41:55.663861+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "d576aa61dfb7",
-   "flag": "🇧🇴",
-   "region": "Latin America & Caribbean",
-   "baseline": 3.09,
-   "watch": []
-  },
-  {
    "title": "DR Congo: République Démocratique du Congo - Épidémie de maladie à virus Ebola - Aperçu de la situation, semaine 51 - à la date du 20 décembre 2026",
    "summary": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file.",
    "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-epidemie-de-maladie-virus-ebola-apercu-de-la-situation-semaine-51-la-date-du-20-decembre-2026",
@@ -9517,62 +9820,6 @@
    "flag": "🇺🇸",
    "region": "North America",
    "baseline": 1.97,
-   "watch": []
-  },
-  {
-   "title": "M5.0 earthquake, Southwest Indian Ridge",
-   "summary": "Depth 10 km. Alert: none.",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u837",
-   "time": "2026-12-23T14:38:22.906000+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "India",
-   "city": null,
-   "lat": -31.2604,
-   "lon": 58.4561,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "USGS earthquakes M4.5+",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u837",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-23T15:04:22.925206+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "7a82af148aa5",
-   "flag": "🇮🇳",
-   "region": "South Asia",
-   "baseline": 2.54,
-   "watch": []
-  },
-  {
-   "title": "Drought is on going in Algeria",
-   "summary": "The Drought notification level is Green.",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1028333",
-   "time": "2026-12-23T14:18:29+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Algeria",
-   "city": null,
-   "lat": 36.416,
-   "lon": 4.478,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "GDACS disaster alerts",
-     "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1028333",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-23T15:04:22.925206+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "d40d1056b5e4",
-   "flag": "🇩🇿",
-   "region": "Middle East & N. Africa",
-   "baseline": 2.67,
    "watch": []
   },
   {
