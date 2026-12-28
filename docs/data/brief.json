@@ -1,26 +1,31 @@
 {
- "generated": "2026-12-28T05:03:17.958499+00:00",
+ "generated": "2026-12-28T14:17:44.673836+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 38,
-  "3": 28,
-  "4": 4,
+  "2": 43,
+  "3": 34,
+  "4": 3,
   "5": 0
  },
  "watch_hits": [
   "974e8fa15488",
-  "c5d7b35c50e8",
   "681492aa9113",
-  "479192528f7a",
-  "4ce906dd306b",
-  "d4e56ed269a9",
-  "5c663ff977df",
-  "a2927e7a4f33"
+  "479192528f7a"
  ],
  "regions": {
   "Middle East & N. Africa": [
+   {
+    "id": "1a102e54b98e",
+    "title": "Israeli court upholds detention of Palestinian peace activist without trial",
+    "country": "Israel",
+    "city": null,
+    "category": "terrorism",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-28T13:02:52+00:00"
+   },
    {
     "id": "974e8fa15488",
     "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
@@ -32,44 +37,54 @@
     "time": "2026-12-27T18:18:58+00:00"
    },
    {
-    "id": "c5d7b35c50e8",
-    "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
-    "country": "Lebanon",
-    "city": "Beirut",
-    "category": "conflict",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-27T10:53:00+00:00"
-   },
-   {
-    "id": "7e90b2d49b5f",
-    "title": "Israel: Gadi Eisenkot holds emergency meeting",
-    "country": "Israel",
-    "city": "Tel Aviv",
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-27T09:52:58+00:00"
-   },
-   {
-    "id": "897ecfb95733",
-    "title": "Pro-Netanyahu supporters clash with police, set fires",
-    "country": "Israel",
-    "city": "Tel Aviv",
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-27T09:51:51+00:00"
-   },
-   {
-    "id": "d4e56ed269a9",
-    "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
-    "country": "Lebanon",
-    "city": "Beirut",
+    "id": "06eca2fcbc85",
+    "title": "South Sudan: MSF halts all activities in Pieri, Jonglei state, due to insecurity and threat of clashes",
+    "country": "Sudan",
+    "city": null,
     "category": "conflict",
     "severity": 3,
-    "confidence": "B2",
-    "time": "2026-12-27T05:40:00+00:00"
+    "confidence": "A1",
+    "time": "2026-12-28T14:07:26+00:00"
+   },
+   {
+    "id": "dbbaac056718",
+    "title": "First Thing: Trump says US has attacked Cuba",
+    "country": "Turkey",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-28T14:01:21+00:00"
+   },
+   {
+    "id": "c043cf2252a0",
+    "title": "Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond",
+    "country": "Iran",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-28T11:09:04+00:00"
+   },
+   {
+    "id": "c6016e85055c",
+    "title": "Sudan declares Ethiopia an aggressor state as thousands flee border clashes",
+    "country": "Sudan",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-28T07:32:35+00:00"
+   },
+   {
+    "id": "458ccc4f24e6",
+    "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
+    "country": "Palestine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-28T06:40:12+00:00"
    },
    {
     "id": "681492aa9113",
@@ -80,29 +95,121 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-28T03:33:01+00:00"
+   }
+  ],
+  "Sub-Saharan Africa": [
+   {
+    "id": "b0139958b9bd",
+    "title": "Ebola resurfaces on DR Congo island as 30 deaths reported in a month",
+    "country": "DRC",
+    "city": null,
+    "category": "health",
+    "severity": 4,
+    "confidence": "C4",
+    "time": "2026-12-28T12:02:20+00:00"
    },
    {
-    "id": "cc94b03b384f",
-    "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
-    "country": "Israel",
-    "city": "Tel Aviv",
+    "id": "cb50f540ad0c",
+    "title": "EU and WFP Pre-Position Boats in Somalia to Strengthen Flood Preparedness and Humanitarian Access | World Food Programme",
+    "country": "Somalia",
+    "city": "Mogadishu",
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-28T12:33:06+00:00"
+   },
+   {
+    "id": "71159c57045a",
+    "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
+    "country": "CAR",
+    "city": null,
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-28T05:00:10+00:00"
+   },
+   {
+    "id": "24e0f8d1aac4",
+    "title": "Green forest fire notification in Côte d'Ivoire, Burkina Faso",
+    "country": "Cote d'Ivoire",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-27T20:01:28+00:00"
+   },
+   {
+    "id": "4f99b9b48b65",
+    "title": "Ebola cases soar to 14,000 in DR Congo",
+    "country": "DRC",
+    "city": null,
+    "category": "health",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-27T18:01:45+00:00"
+   }
+  ],
+  "Latin America & Caribbean": [
+   {
+    "id": "5d144812f05e",
+    "title": "Trump says U.S. launched 'precision strike' against Cuba, Cuba calls the attack 'unjustified'",
+    "country": "Cuba",
+    "city": "Havana",
     "category": "conflict",
     "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-27T21:47:29+00:00"
+    "confidence": "B2",
+    "time": "2026-12-28T08:20:42+00:00"
    },
    {
-    "id": "ca3fda6fb55e",
-    "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
-    "country": "Yemen",
+    "id": "1eccd91722a1",
+    "title": "Trump threatens further strikes if Cuba responds to US attacks as Havana asserts 'right to defend itself'",
+    "country": "Cuba",
+    "city": "Havana",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B2",
+    "time": "2026-12-28T07:34:52+00:00"
+   },
+   {
+    "id": "e52079bfc2fd",
+    "title": "Democratic and Republican lawmakers condemn ‘unprovoked’ US airstrikes on Cuba",
+    "country": "Cuba",
     "city": null,
     "category": "conflict",
     "severity": 3,
     "confidence": "B3",
-    "time": "2026-12-27T20:37:26+00:00"
-   }
-  ],
-  "Latin America & Caribbean": [
+    "time": "2026-12-28T14:04:17+00:00"
+   },
+   {
+    "id": "821f88a139fa",
+    "title": "Cuba’s president accuses US of ‘unjustified’ attack as world leaders condemn strike",
+    "country": "Cuba",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-28T13:51:09+00:00"
+   },
+   {
+    "id": "0cfd42f0ac40",
+    "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+    "country": "Cuba",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-28T12:24:34+00:00"
+   },
+   {
+    "id": "a9549c7135fc",
+    "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+    "country": "Cuba",
+    "city": "Havana",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-28T12:18:18+00:00"
+   },
    {
     "id": "300b4f41d9e9",
     "title": "US lawmakers warn against military action in Cuba as fears of attack grow",
@@ -122,59 +229,101 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-28T00:17:14+00:00"
+   }
+  ],
+  "East & SE Asia": [
+   {
+    "id": "bab704a84878",
+    "title": "Indonesia: ASEAN Weekly Disaster Update Week 52 | 21 – 27 Dec 2026",
+    "country": "Vietnam",
+    "city": "Ho Chi Minh City",
+    "category": "hazard",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-28T13:18:43+00:00"
    },
    {
-    "id": "318003c7c643",
-    "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-    "country": "Cuba",
+    "id": "9146094f5509",
+    "title": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack",
+    "country": "Taiwan",
     "city": null,
-    "category": "political",
+    "category": "conflict",
     "severity": 3,
     "confidence": "B3",
-    "time": "2026-12-27T21:12:10+00:00"
+    "time": "2026-12-28T09:49:18+00:00"
    },
    {
-    "id": "2b135c2c7fcc",
-    "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
-    "country": "Paraguay",
+    "id": "dc5595eaed3b",
+    "title": "M5.8 earthquake, 211 km SE of Lorengau, Papua New Guinea",
+    "country": "Papua New Guinea",
     "city": null,
     "category": "hazard",
     "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-27T15:23:21+00:00"
+    "confidence": "A1",
+    "time": "2026-12-27T21:29:19.544000+00:00"
    },
    {
-    "id": "b61cec12ad16",
-    "title": "El Nino to persist well into 2027",
-    "country": "Bolivia",
+    "id": "fc227ea57cb9",
+    "title": "Why South Korea's students have lost faith in another leader",
+    "country": "South Korea",
     "city": null,
-    "category": "hazard",
-    "severity": 3,
+    "category": "unrest",
+    "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-27T11:17:39+00:00"
+    "time": "2026-12-28T13:34:00+00:00"
    },
    {
-    "id": "58a4bd7bdf50",
-    "title": "M4.6 earthquake, 24 km WSW of Apongo, Peru",
-    "country": "Peru",
+    "id": "ac4c34c5e7b1",
+    "title": "Green flood alert in Malaysia",
+    "country": "Malaysia",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-28T02:10:39.402000+00:00"
+    "time": "2026-12-28T12:38:00+00:00"
    },
    {
-    "id": "ff9431de861d",
-    "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-    "country": "Bolivia",
+    "id": "6a382177ab3e",
+    "title": "Afghanistan: MMC 4Mi Snapshot – Afghans in Malaysia and Thailand: Migration drivers, protection risks and assistance needs (December 2026)",
+    "country": "Malaysia",
+    "city": null,
+    "category": "crime",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-28T12:16:57+00:00"
+   },
+   {
+    "id": "f830f4009fea",
+    "title": "Green earthquake (Magnitude 5.8M, Depth:10km) in Papua New Guinea 27/12/2026 21:43 UTC, Few people affected in MMI>=III.",
+    "country": "Papua New Guinea",
     "city": null,
     "category": "hazard",
     "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-27T13:34:38+00:00"
+    "confidence": "A1",
+    "time": "2026-12-27T22:04:19+00:00"
    }
   ],
   "Eastern Europe": [
+   {
+    "id": "5031790843ad",
+    "title": "Moscow rules out permanent ceasefire 'regardless of the talks,' Lavrov says",
+    "country": "Russia",
+    "city": "Moscow",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-28T10:02:46+00:00"
+   },
+   {
+    "id": "472248b91be3",
+    "title": "General Staff: Russia has lost 1,709,386 troops in Ukraine since Feb. 24, 2022",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-28T07:17:16+00:00"
+   },
    {
     "id": "747f9cff4fef",
     "title": "Ukrainian missiles reportedly strike Russian aerospace plant in Smolensk",
@@ -234,48 +383,38 @@
     "severity": 3,
     "confidence": "C4",
     "time": "2026-12-27T16:34:37+00:00"
-   },
-   {
-    "id": "fe4a08c6786e",
-    "title": "Russian attacks kill at least 13 across Ukraine",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-27T16:30:35+00:00"
-   },
-   {
-    "id": "ab1c1c60eca4",
-    "title": "Russian drone attacks on residential buildings in Kremenchuk kill 1, injure 26",
-    "country": "Russia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-27T15:04:34+00:00"
    }
   ],
-  "East & SE Asia": [
+  "Oceania": [
    {
-    "id": "dc5595eaed3b",
-    "title": "M5.8 earthquake, 211 km SE of Lorengau, Papua New Guinea",
-    "country": "Papua New Guinea",
+    "id": "489581d7320a",
+    "title": "M5.6 earthquake, 295 km E of Levuka, Fiji",
+    "country": "Fiji",
     "city": null,
     "category": "hazard",
     "severity": 3,
     "confidence": "A1",
-    "time": "2026-12-27T21:29:19.544000+00:00"
+    "time": "2026-12-28T07:08:44.591000+00:00"
    },
    {
-    "id": "f830f4009fea",
-    "title": "Green earthquake (Magnitude 5.8M, Depth:10km) in Papua New Guinea 27/12/2026 21:43 UTC, Few people affected in MMI>=III.",
-    "country": "Papua New Guinea",
+    "id": "d66a885e602e",
+    "title": "Green earthquake (Magnitude 5.6M, Depth:618.708km) in Fiji 28/12/2026 07:08 UTC, 2 thousand in 100km.",
+    "country": "Fiji",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-27T22:04:19+00:00"
+    "time": "2026-12-28T07:25:32+00:00"
+   },
+   {
+    "id": "cf1a48980e9d",
+    "title": "Queensland tropical low downgraded and now ‘unlikely’ to form first cyclone of season",
+    "country": "Australia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-27T23:39:54+00:00"
    }
   ],
   "Western Europe": [
@@ -290,14 +429,24 @@
     "time": "2026-12-27T21:22:06+00:00"
    },
    {
-    "id": "ad489fe67ff5",
-    "title": "UK air traffic control boss: ‘99.9% of the time it doesn’t go wrong’",
-    "country": "United Kingdom",
+    "id": "4311670984ca",
+    "title": "M5.0 earthquake, 37 km WNW of Fry, Greece",
+    "country": "Greece",
     "city": null,
-    "category": "political",
-    "severity": 3,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-28T10:27:14.919000+00:00"
+   },
+   {
+    "id": "870eb7103901",
+    "title": "Sikh temple shooting in northern California injures at least six",
+    "country": "France",
+    "city": null,
+    "category": "crime",
+    "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-27T07:00:44+00:00"
+    "time": "2026-12-28T08:24:49+00:00"
    },
    {
     "id": "52eac2c55397",
@@ -340,26 +489,16 @@
     "time": "2026-12-27T16:20:26+00:00"
    }
   ],
-  "Oceania": [
+  "North America": [
    {
-    "id": "cf1a48980e9d",
-    "title": "Queensland tropical low downgraded and now ‘unlikely’ to form first cyclone of season",
-    "country": "Australia",
+    "id": "acdb40377336",
+    "title": "Green flood alert in Canada",
+    "country": "Canada",
     "city": null,
     "category": "hazard",
     "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-27T23:39:54+00:00"
-   },
-   {
-    "id": "a6ef2c0d5c7e",
-    "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
-    "country": "Australia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-27T06:21:25+00:00"
+    "confidence": "A1",
+    "time": "2026-12-28T13:37:06+00:00"
    }
   ],
   "South Asia": [
@@ -402,90 +541,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-27T14:46:18+00:00"
-   },
-   {
-    "id": "cadc110a0bdf",
-    "title": "Ex PM Hasina to return to Bangladesh",
-    "country": "India",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-27T13:17:31+00:00"
-   },
-   {
-    "id": "19655ca481d0",
-    "title": "M4.9 earthquake, 47 km NNE of Chamba, India",
-    "country": "India",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-27T12:29:03.508000+00:00"
-   },
-   {
-    "id": "8a51ae6c3891",
-    "title": "Ousted PM Hasina faces arrest if she returns, Bangladesh prosecutor says",
-    "country": "India",
-    "city": null,
-    "category": "transport",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-27T06:49:40+00:00"
-   }
-  ],
-  "Sub-Saharan Africa": [
-   {
-    "id": "24e0f8d1aac4",
-    "title": "Green forest fire notification in Côte d'Ivoire, Burkina Faso",
-    "country": "Cote d'Ivoire",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-27T20:01:28+00:00"
-   },
-   {
-    "id": "4f99b9b48b65",
-    "title": "Ebola cases soar to 14,000 in DR Congo",
-    "country": "DRC",
-    "city": null,
-    "category": "health",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-27T18:01:45+00:00"
-   },
-   {
-    "id": "a35d5dc641fa",
-    "title": "Nurse survives DR Congo clinic attack as Ebola cases soar",
-    "country": "DRC",
-    "city": null,
-    "category": "health",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-27T11:34:26+00:00"
-   },
-   {
-    "id": "8b617fca4577",
-    "title": "Beni clinic faces attempted arson amid DR Congo Ebola outbreak",
-    "country": "DRC",
-    "city": null,
-    "category": "health",
-    "severity": 2,
-    "confidence": "C4",
-    "time": "2026-12-27T10:41:57+00:00"
-   }
-  ],
-  "Central Asia": [
-   {
-    "id": "d73610c180e0",
-    "title": "M4.5 earthquake, 68 km ESE of Maleyevsk, Kazakhstan",
-    "country": "Kazakhstan",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-27T13:59:07.547000+00:00"
    }
   ]
  }
