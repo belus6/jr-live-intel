@@ -1,17 +1,15 @@
 {
- "generated": "2026-12-28T23:54:35.489886+00:00",
+ "generated": "2026-12-29T06:11:17.494726+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 46,
-  "3": 47,
+  "2": 50,
+  "3": 49,
   "4": 5,
   "5": 0
  },
- "watch_hits": [
-  "681492aa9113"
- ],
+ "watch_hits": [],
  "regions": {
   "Sub-Saharan Africa": [
    {
@@ -33,6 +31,26 @@
     "severity": 4,
     "confidence": "C4",
     "time": "2026-12-28T12:02:20+00:00"
+   },
+   {
+    "id": "1086bd479878",
+    "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+    "country": "Ethiopia",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-29T05:11:42+00:00"
+   },
+   {
+    "id": "b31d39b0b2f6",
+    "title": "Sudan clashes with Ethiopia over RSF cross border attacks",
+    "country": "DRC",
+    "city": "Kinshasa",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-29T00:38:49+00:00"
    },
    {
     "id": "39e44a5af0ae",
@@ -73,16 +91,6 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-28T12:33:06+00:00"
-   },
-   {
-    "id": "71159c57045a",
-    "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
-    "country": "CAR",
-    "city": null,
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-28T05:00:10+00:00"
    }
   ],
   "Eastern Europe": [
@@ -95,6 +103,36 @@
     "severity": 4,
     "confidence": "C4",
     "time": "2026-12-28T20:12:58+00:00"
+   },
+   {
+    "id": "2a9d4d1e1416",
+    "title": "Putin tells Finnish president Russian missile entered its airspace by mistake",
+    "country": "Russia",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C2",
+    "time": "2026-12-28T16:45:20+00:00"
+   },
+   {
+    "id": "6ed7c032e636",
+    "title": "Ukraine on track to connect most renewable energy in almost five years",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-29T06:00:42+00:00"
+   },
+   {
+    "id": "36e71950ef5d",
+    "title": "Russian drone attack kills 4 civilians in Kharkiv Oblast",
+    "country": "Russia",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-29T02:52:42+00:00"
    },
    {
     "id": "f08dc82480c7",
@@ -127,16 +165,6 @@
     "time": "2026-12-28T17:07:01+00:00"
    },
    {
-    "id": "2a9d4d1e1416",
-    "title": "Putin tells Finnish president Russian missile entered its airspace by mistake",
-    "country": "Russia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-28T16:45:20+00:00"
-   },
-   {
     "id": "a7a1c1df8e20",
     "title": "Russia preparing 'another massive strike,' Ukraine's military intelligence warns as New Year ceasefire approaches",
     "country": "Russia",
@@ -145,26 +173,6 @@
     "severity": 3,
     "confidence": "C4",
     "time": "2026-12-28T14:17:15+00:00"
-   },
-   {
-    "id": "5031790843ad",
-    "title": "Moscow rules out permanent ceasefire 'regardless of the talks,' Lavrov says",
-    "country": "Russia",
-    "city": "Moscow",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-28T10:02:46+00:00"
-   },
-   {
-    "id": "472248b91be3",
-    "title": "General Staff: Russia has lost 1,709,386 troops in Ukraine since Feb. 24, 2022",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-28T07:17:16+00:00"
    }
   ],
   "Middle East & N. Africa": [
@@ -177,6 +185,26 @@
     "severity": 4,
     "confidence": "B3",
     "time": "2026-12-28T13:02:52+00:00"
+   },
+   {
+    "id": "800711721559",
+    "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+    "country": "Sudan",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-29T02:11:39+00:00"
+   },
+   {
+    "id": "710f9a06f5aa",
+    "title": "Death toll in Gaza Strip reaches 75,000, health ministry says",
+    "country": "Palestine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-29T00:47:40+00:00"
    },
    {
     "id": "932e99250c40",
@@ -227,26 +255,6 @@
     "severity": 3,
     "confidence": "C4",
     "time": "2026-12-28T07:32:35+00:00"
-   },
-   {
-    "id": "458ccc4f24e6",
-    "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
-    "country": "Palestine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-28T06:40:12+00:00"
-   },
-   {
-    "id": "681492aa9113",
-    "title": "Live: Explosions in south Beirut caused by factory chemical reaction, Hezbollah says",
-    "country": "Lebanon",
-    "city": "Beirut",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-28T03:33:01+00:00"
    }
   ],
   "Latin America & Caribbean": [
@@ -271,6 +279,16 @@
     "time": "2026-12-28T08:20:42+00:00"
    },
    {
+    "id": "aebfc465dbf7",
+    "title": "US strikes Cuba: Military response would be 'suicide' for regime",
+    "country": "Cuba",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B2",
+    "time": "2026-12-28T15:22:10+00:00"
+   },
+   {
     "id": "5d144812f05e",
     "title": "Trump says U.S. launched 'precision strike' against Cuba, Cuba calls the attack 'unjustified'",
     "country": "Cuba",
@@ -291,6 +309,16 @@
     "time": "2026-12-28T07:34:52+00:00"
    },
    {
+    "id": "b3a0d6931d10",
+    "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
+    "country": "Cuba",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-29T00:42:34+00:00"
+   },
+   {
     "id": "f32107743def",
     "title": "Bombardeo de Estados Unidos en Cuba deja instalaciones militares destruidas en La Habana",
     "country": "Cuba",
@@ -309,26 +337,6 @@
     "severity": 3,
     "confidence": "C4",
     "time": "2026-12-28T22:45:00+00:00"
-   },
-   {
-    "id": "314668bc6e0e",
-    "title": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
-    "country": "Cuba",
-    "city": "Havana",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-28T22:24:45+00:00"
-   },
-   {
-    "id": "466400b0e0a0",
-    "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
-    "country": "Cuba",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-28T21:19:24+00:00"
    }
   ],
   "Oceania": [
@@ -395,6 +403,16 @@
     "time": "2026-12-28T20:28:00+00:00"
    },
    {
+    "id": "3876d76d3f03",
+    "title": "Steven Rogers-Irvine, 52, charged with murder after 92-year-old’s body found in freezer in NSW Snowy Mountains",
+    "country": "United Kingdom",
+    "city": null,
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-29T02:40:24+00:00"
+   },
+   {
     "id": "9ae909d62b61",
     "title": "Man charged with murder after body found in freezer in NSW Snowy Mountains",
     "country": "United Kingdom",
@@ -433,16 +451,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-28T08:24:49+00:00"
-   },
-   {
-    "id": "52eac2c55397",
-    "title": "Tony Blair believed Sinn Féin knew about 2004 Northern Bank robbery, Irish archives reveal",
-    "country": "United Kingdom",
-    "city": null,
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-28T00:01:04+00:00"
    }
   ],
   "East & SE Asia": [
@@ -509,6 +517,16 @@
   ],
   "North America": [
    {
+    "id": "d6e91e68a223",
+    "title": "Protestas en Canadá contra ataque de EEUU a Cuba – Telemundo Miami ( 51 )",
+    "country": "United States",
+    "city": "Miami",
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "C4",
+    "time": "2026-12-29T04:00:00+00:00"
+   },
+   {
     "id": "ab00ea08b161",
     "title": "Protesta contra Anglo American y ataque de EE . UU . a Cuba deriva en incidentes en Plaza Baquedano",
     "country": "United States",
@@ -527,6 +545,18 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-28T13:37:06+00:00"
+   }
+  ],
+  "South Asia": [
+   {
+    "id": "b916a7dd4ea2",
+    "title": "M4.7 earthquake, Southwest Indian Ridge",
+    "country": "India",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-29T01:08:14.392000+00:00"
    }
   ]
  }
