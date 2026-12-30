@@ -1,15 +1,16 @@
 {
- "generated": "2026-12-30T02:28:27.008718+00:00",
+ "generated": "2026-12-30T09:46:46.598942+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 41,
-  "3": 34,
-  "4": 3,
+  "2": 46,
+  "3": 40,
+  "4": 4,
   "5": 2
  },
  "watch_hits": [
+  "820a95ef45d7",
   "a2d2c3637934"
  ],
  "regions": {
@@ -23,6 +24,46 @@
     "severity": 5,
     "confidence": "B3",
     "time": "2026-12-29T21:16:47+00:00"
+   },
+   {
+    "id": "2636d1dd7c7e",
+    "title": "Turkiye says Russian-made S-400 missile systems have left the country",
+    "country": "Turkey",
+    "city": "Ankara",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-30T08:06:36+00:00"
+   },
+   {
+    "id": "756d895cf51b",
+    "title": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
+    "country": "Palestine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-30T07:24:08+00:00"
+   },
+   {
+    "id": "6b1e7b410f54",
+    "title": "Sudan: Statement: INGOs Alarmed by Regional Escalation & Displacement in Gedaref State",
+    "country": "Sudan",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-30T01:41:29+00:00"
+   },
+   {
+    "id": "3aac5ef6f50f",
+    "title": "South Sudan - Key Message Update: Famine projected in three areas of Jonglei; risk of Famine persists in neighboring areas, November 2026 - May 2027",
+    "country": "Sudan",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-30T00:32:59+00:00"
    },
    {
     "id": "89ff1c690890",
@@ -53,46 +94,6 @@
     "severity": 3,
     "confidence": "C4",
     "time": "2026-12-29T15:45:25+00:00"
-   },
-   {
-    "id": "5cfd0c2f9b1e",
-    "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
-    "country": "Palestine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-29T06:57:28+00:00"
-   },
-   {
-    "id": "a2d2c3637934",
-    "title": "Hezbollah supporters block Beirut roads over push to disarm group",
-    "country": "Lebanon",
-    "city": "Beirut",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-29T21:39:58+00:00"
-   },
-   {
-    "id": "61e0f246a6aa",
-    "title": "World: Acute Food Insecurity in 2026: Global trends, shifts, and key drivers",
-    "country": "Sudan",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-29T13:47:05+00:00"
-   },
-   {
-    "id": "f3cc95d17465",
-    "title": "WFP Sudan Market Monitor - December 2026",
-    "country": "Sudan",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-29T12:55:28+00:00"
    }
   ],
   "Latin America & Caribbean": [
@@ -137,6 +138,16 @@
     "time": "2026-12-29T11:37:49+00:00"
    },
    {
+    "id": "7a7be25989d1",
+    "title": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
+    "country": "Cuba",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-30T05:30:00+00:00"
+   },
+   {
     "id": "0f44b77da6de",
     "title": "‘Hands off Cuba’: Protests continue over US air strikes",
     "country": "Cuba",
@@ -165,16 +176,6 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-29T17:04:09+00:00"
-   },
-   {
-    "id": "02328cc09ae3",
-    "title": "Remarks by Assistant Secretary-General at the Security Council on Threats to international peace and security (Cuba) [as delivered] (29 December 2026)",
-    "country": "Cuba",
-    "city": "Havana",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "A1",
-    "time": "2026-12-29T16:33:14+00:00"
    }
   ],
   "Eastern Europe": [
@@ -189,6 +190,26 @@
     "time": "2026-12-29T23:18:46+00:00"
    },
    {
+    "id": "b5d918562b28",
+    "title": "Court sentences man to 15 years in prison for attempting to coordinate Russian strikes on military targets in Rivne",
+    "country": "Russia",
+    "city": null,
+    "category": "conflict",
+    "severity": 4,
+    "confidence": "C4",
+    "time": "2026-12-30T04:53:48+00:00"
+   },
+   {
+    "id": "dbac009e15af",
+    "title": "Casualties, blackouts reported as Russia targets Kyiv with missiles, drones hours before New Year's ceasefire begins",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B2",
+    "time": "2026-12-29T23:18:46+00:00"
+   },
+   {
     "id": "f65c89ce382e",
     "title": "Russian strikes kill three in battered southern Ukrainian city",
     "country": "Russia",
@@ -199,6 +220,36 @@
     "time": "2026-12-29T14:47:37+00:00"
    },
    {
+    "id": "d735b3dcfaf4",
+    "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-30T09:10:03+00:00"
+   },
+   {
+    "id": "128327f9fab0",
+    "title": "General Staff: Russia has lost 1,713,144 troops in Ukraine since Feb. 24, 2022",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-30T07:23:12+00:00"
+   },
+   {
+    "id": "10a8c60a3143",
+    "title": "Russia's Arctic LNG fleet is empty with nowhere to go days before EU ban",
+    "country": "Russia",
+    "city": null,
+    "category": "political",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-30T05:00:47+00:00"
+   },
+   {
     "id": "1e3a1cb41830",
     "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
     "country": "Russia",
@@ -207,56 +258,88 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-29T23:24:49+00:00"
-   },
+   }
+  ],
+  "Sub-Saharan Africa": [
    {
-    "id": "79a2f8f01914",
-    "title": "10 Ukrainian defense tech companies to watch in 2027",
-    "country": "Russia",
+    "id": "49658ac66d1a",
+    "title": "Cameroon: 12 soldiers killed in jihadist attack in Lake Chad region, ministry says",
+    "country": "Cameroon",
     "city": null,
-    "category": "conflict",
-    "severity": 3,
+    "category": "terrorism",
+    "severity": 4,
     "confidence": "C4",
-    "time": "2026-12-29T14:52:56+00:00"
+    "time": "2026-12-30T08:54:39+00:00"
    },
    {
-    "id": "1367e78fef23",
-    "title": "Russian strikes on Ukraine's Zaporizhzhia kill at least 3 ahead of second holiday ceasefire",
-    "country": "Ukraine",
+    "id": "361624a17231",
+    "title": "DR Congo: Ebola Outbreak, DRC and Region, Situation Report #16 (December 29, 2026)",
+    "country": "Uganda",
     "city": null,
-    "category": "conflict",
+    "category": "health",
     "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-29T14:43:12+00:00"
+    "confidence": "A1",
+    "time": "2026-12-29T18:36:25+00:00"
    },
    {
-    "id": "46c816b3625c",
-    "title": "Russian strikes on Ukraine's Zaporizhzhia kill several ahead of second holiday ceasefire",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-29T14:43:12+00:00"
-   },
-   {
-    "id": "9ab022b6844c",
-    "title": "Household Winter Preparedness in Khersonska Oblast | Ukraine",
-    "country": "Ukraine",
-    "city": null,
+    "id": "b9d176eb8bf5",
+    "title": "Somalia | Baidoa and Southwest Market and Supply Chain Flash Update No.1 (14 December 2026)",
+    "country": "Somalia",
+    "city": "Mogadishu",
     "category": "conflict",
     "severity": 3,
     "confidence": "A1",
-    "time": "2026-12-29T13:33:05+00:00"
+    "time": "2026-12-29T12:27:08+00:00"
    },
    {
-    "id": "46653de63d06",
-    "title": "General Staff: Russia has lost 1,711,000 troops in Ukraine since Feb. 24, 2022",
-    "country": "Ukraine",
+    "id": "afa78cd73b1d",
+    "title": "Green flood alert in Seychelles",
+    "country": "Seychelles",
     "city": null,
-    "category": "conflict",
-    "severity": 3,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-30T07:39:56+00:00"
+   },
+   {
+    "id": "cc830ab53642",
+    "title": "Ivory Coast sending hundreds of troops to join Haiti anti-gang force",
+    "country": "Cote d'Ivoire",
+    "city": null,
+    "category": "crime",
+    "severity": 2,
     "confidence": "C4",
-    "time": "2026-12-29T07:22:56+00:00"
+    "time": "2026-12-30T07:23:37+00:00"
+   },
+   {
+    "id": "1f709e5451bc",
+    "title": "DR Congo: République Démocratique du Congo - Épidémie de maladie à virus Ebola - Aperçu de la situation, semaine 52 - à la date du 27 décembre 2026",
+    "country": "DRC",
+    "city": null,
+    "category": "health",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-30T07:10:27+00:00"
+   },
+   {
+    "id": "cda48b650dd9",
+    "title": "DR Congo: MONUSCO provides the Nyiragongo territory with a community dialogue space",
+    "country": "DRC",
+    "city": null,
+    "category": "crime",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-30T03:10:27+00:00"
+   },
+   {
+    "id": "6fdc1691dc51",
+    "title": "Green forest fire notification in Ethiopia",
+    "country": "Ethiopia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-29T20:04:59+00:00"
    }
   ],
   "North America": [
@@ -269,6 +352,26 @@
     "severity": 4,
     "confidence": "C4",
     "time": "2026-12-29T15:46:52+00:00"
+   },
+   {
+    "id": "d42cade36365",
+    "title": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
+    "country": "United States",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-30T08:00:13+00:00"
+   },
+   {
+    "id": "4ef507b30f43",
+    "title": "Live: Trump says Washington is having 'extremely good talks' with Cuba",
+    "country": "United States",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-30T03:20:20+00:00"
    },
    {
     "id": "716da56351de",
@@ -319,110 +422,18 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-29T10:00:00+00:00"
-   },
-   {
-    "id": "d6e91e68a223",
-    "title": "Protestas en Canadá contra ataque de EEUU a Cuba – Telemundo Miami ( 51 )",
-    "country": "United States",
-    "city": "Miami",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "C4",
-    "time": "2026-12-29T04:00:00+00:00"
-   }
-  ],
-  "Sub-Saharan Africa": [
-   {
-    "id": "520653393dbe",
-    "title": "Ebola detected on DR Congo island after 30 deaths reported",
-    "country": "DRC",
-    "city": null,
-    "category": "health",
-    "severity": 4,
-    "confidence": "C4",
-    "time": "2026-12-29T09:37:51+00:00"
-   },
-   {
-    "id": "361624a17231",
-    "title": "DR Congo: Ebola Outbreak, DRC and Region, Situation Report #16 (December 29, 2026)",
-    "country": "Uganda",
-    "city": null,
-    "category": "health",
-    "severity": 3,
-    "confidence": "A1",
-    "time": "2026-12-29T18:36:25+00:00"
-   },
-   {
-    "id": "b9d176eb8bf5",
-    "title": "Somalia | Baidoa and Southwest Market and Supply Chain Flash Update No.1 (14 December 2026)",
-    "country": "Somalia",
-    "city": "Mogadishu",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "A1",
-    "time": "2026-12-29T12:27:08+00:00"
-   },
-   {
-    "id": "1086bd479878",
-    "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-    "country": "Ethiopia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-29T05:11:42+00:00"
-   },
-   {
-    "id": "6fdc1691dc51",
-    "title": "Green forest fire notification in Ethiopia",
-    "country": "Ethiopia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-29T20:04:59+00:00"
-   },
-   {
-    "id": "88f8ffde594d",
-    "title": "Saltwater intrusion destroying crops in The Gambia",
-    "country": "Gambia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "C4",
-    "time": "2026-12-29T16:47:03+00:00"
-   },
-   {
-    "id": "d39b1758fe8e",
-    "title": "DR Congo: Les porteurs de messages au cœur de la riposte à Ebola",
-    "country": "DRC",
-    "city": null,
-    "category": "health",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-29T14:15:26+00:00"
-   },
-   {
-    "id": "96c1f6239752",
-    "title": "DR Congo: Trusted messengers at the heart of the Ebola response",
-    "country": "DRC",
-    "city": null,
-    "category": "health",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-29T14:11:09+00:00"
    }
   ],
   "Western Europe": [
    {
-    "id": "023ea70bc94c",
-    "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
-    "country": "Finland",
-    "city": "Helsinki",
+    "id": "7559a4743f3f",
+    "title": "Yemen: ICRC delivers urgent medical supplies to Taiz, calls for sustained humanitarian access [EN/AR/DE/RU/ZH]",
+    "country": "Switzerland",
+    "city": "Geneva",
     "category": "conflict",
     "severity": 3,
-    "confidence": "B2",
-    "time": "2026-12-29T06:29:50+00:00"
+    "confidence": "A1",
+    "time": "2026-12-30T02:43:45+00:00"
    },
    {
     "id": "377be2eb2216",
@@ -455,6 +466,26 @@
     "time": "2026-12-29T12:08:45+00:00"
    },
    {
+    "id": "8607d2dcac42",
+    "title": "Japan and South Korea’s stock markets surged in 2026 thanks to AI boom – business live",
+    "country": "United Kingdom",
+    "city": "London",
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-30T09:19:03+00:00"
+   },
+   {
+    "id": "e0e8c345a21d",
+    "title": "France's National Assembly website down after cyberattack",
+    "country": "France",
+    "city": null,
+    "category": "cyber",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-30T09:08:05+00:00"
+   },
+   {
     "id": "3e936c9ff076",
     "title": "Man arrested on suspicion of murder of London tennis club chair",
     "country": "United Kingdom",
@@ -473,26 +504,80 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-29T18:00:02+00:00"
-   },
+   }
+  ],
+  "Oceania": [
    {
-    "id": "7944036e4609",
-    "title": "Poland's Tusk warns of Russian attempts to divide NATO with airspace violations",
-    "country": "Finland",
-    "city": null,
-    "category": "transport",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-29T15:54:55+00:00"
-   },
-   {
-    "id": "70531935cc2f",
-    "title": "From wildfires to floods: The growing cost of the climate crisis",
-    "country": "United Kingdom",
+    "id": "9dd203b89022",
+    "title": "Green flood alert in Australia",
+    "country": "Australia",
     "city": null,
     "category": "hazard",
     "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-30T08:28:38+00:00"
+   },
+   {
+    "id": "4a5d2cb4063e",
+    "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
+    "country": "Australia",
+    "city": "Sydney",
+    "category": "hazard",
+    "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-29T14:49:26+00:00"
+    "time": "2026-12-30T07:41:27+00:00"
+   },
+   {
+    "id": "95b83aff9ad5",
+    "title": "M5.0 earthquake, 103 km W of Lata, Solomon Islands",
+    "country": "Solomon Islands",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-29T17:01:53.715000+00:00"
+   },
+   {
+    "id": "ee98b6eeda2a",
+    "title": "M5.3 earthquake, 48 km E of ‘Ohonua, Tonga",
+    "country": "Tonga",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-29T13:17:41.976000+00:00"
+   }
+  ],
+  "South Asia": [
+   {
+    "id": "f020646c3f65",
+    "title": "Residents in India’s Lakshadweep protest as cargo curbs empty shop shelves",
+    "country": "India",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-30T06:05:55+00:00"
+   },
+   {
+    "id": "98839ab92582",
+    "title": "Sri Lanka National Dengue Control Unit: Current Status of Dengue in Sri Lanka (As of 29.12.2026 midnight)",
+    "country": "Sri Lanka",
+    "city": null,
+    "category": "health",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-30T04:20:55+00:00"
+   },
+   {
+    "id": "b9d352adfe49",
+    "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
+    "country": "India",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-29T18:51:11+00:00"
    }
   ],
   "East & SE Asia": [
@@ -515,50 +600,6 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-29T16:03:36.896000+00:00"
-   }
-  ],
-  "South Asia": [
-   {
-    "id": "b9d352adfe49",
-    "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
-    "country": "India",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-29T18:51:11+00:00"
-   }
-  ],
-  "Oceania": [
-   {
-    "id": "95b83aff9ad5",
-    "title": "M5.0 earthquake, 103 km W of Lata, Solomon Islands",
-    "country": "Solomon Islands",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-29T17:01:53.715000+00:00"
-   },
-   {
-    "id": "ee98b6eeda2a",
-    "title": "M5.3 earthquake, 48 km E of ‘Ohonua, Tonga",
-    "country": "Tonga",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-29T13:17:41.976000+00:00"
-   },
-   {
-    "id": "591ee66f6822",
-    "title": "Pro-Cuba rallies held across Australia to denounce US military strikes",
-    "country": "Australia",
-    "city": "Sydney",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-29T08:19:45+00:00"
    }
   ]
  }
