@@ -1,15 +1,17 @@
 {
- "generated": "2026-12-29T21:50:00.900927+00:00",
+ "generated": "2026-12-30T02:28:27.008718+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 48,
-  "3": 37,
+  "2": 41,
+  "3": 34,
   "4": 3,
   "5": 2
  },
- "watch_hits": [],
+ "watch_hits": [
+  "a2d2c3637934"
+ ],
  "regions": {
   "Middle East & N. Africa": [
    {
@@ -21,6 +23,26 @@
     "severity": 5,
     "confidence": "B3",
     "time": "2026-12-29T21:16:47+00:00"
+   },
+   {
+    "id": "89ff1c690890",
+    "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+    "country": "Iran",
+    "city": "Tehran",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-30T00:00:00+00:00"
+   },
+   {
+    "id": "3698415b1747",
+    "title": "DR Congo: Multi-country Bundibugyo Ebola Virus Disease Outbreak Situation Report No. 32 (14 - 20 December 2026)",
+    "country": "Sudan",
+    "city": null,
+    "category": "health",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-29T16:33:05+00:00"
    },
    {
     "id": "7926c6b15f59",
@@ -43,24 +65,14 @@
     "time": "2026-12-29T06:57:28+00:00"
    },
    {
-    "id": "800711721559",
-    "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
-    "country": "Sudan",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
+    "id": "a2d2c3637934",
+    "title": "Hezbollah supporters block Beirut roads over push to disarm group",
+    "country": "Lebanon",
+    "city": "Beirut",
+    "category": "unrest",
+    "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-29T02:11:39+00:00"
-   },
-   {
-    "id": "710f9a06f5aa",
-    "title": "Death toll in Gaza Strip reaches 75,000, health ministry says",
-    "country": "Palestine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-29T00:47:40+00:00"
+    "time": "2026-12-29T21:39:58+00:00"
    },
    {
     "id": "61e0f246a6aa",
@@ -81,16 +93,6 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-29T12:55:28+00:00"
-   },
-   {
-    "id": "e35ca40eff22",
-    "title": "oPt: Palestine Flood 2026: DREF Operation - Appeal MDRPS016",
-    "country": "Palestine",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-29T12:51:05+00:00"
    }
   ],
   "Latin America & Caribbean": [
@@ -113,6 +115,16 @@
     "severity": 3,
     "confidence": "B1",
     "time": "2026-12-29T11:52:48+00:00"
+   },
+   {
+    "id": "6bd6b5eaa16c",
+    "title": "Security Council LIVE: US attack on Cuba",
+    "country": "Cuba",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B2",
+    "time": "2026-12-29T12:00:00+00:00"
    },
    {
     "id": "8aa55019494b",
@@ -155,24 +167,96 @@
     "time": "2026-12-29T17:04:09+00:00"
    },
    {
-    "id": "542229314cee",
-    "title": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
+    "id": "02328cc09ae3",
+    "title": "Remarks by Assistant Secretary-General at the Security Council on Threats to international peace and security (Cuba) [as delivered] (29 December 2026)",
     "country": "Cuba",
     "city": "Havana",
     "category": "conflict",
     "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-29T12:08:45+00:00"
+    "confidence": "A1",
+    "time": "2026-12-29T16:33:14+00:00"
+   }
+  ],
+  "Eastern Europe": [
+   {
+    "id": "048a94ac108c",
+    "title": "1 killed, 4 injured as Russia targets Kyiv with missiles, drones hours before New Year's ceasefire begins",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 4,
+    "confidence": "B2",
+    "time": "2026-12-29T23:18:46+00:00"
    },
    {
-    "id": "6bd6b5eaa16c",
-    "title": "Security Council LIVE: US attack on Cuba",
-    "country": "Cuba",
+    "id": "f65c89ce382e",
+    "title": "Russian strikes kill three in battered southern Ukrainian city",
+    "country": "Russia",
+    "city": "Moscow",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B2",
+    "time": "2026-12-29T14:47:37+00:00"
+   },
+   {
+    "id": "1e3a1cb41830",
+    "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+    "country": "Russia",
+    "city": "Moscow",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-29T23:24:49+00:00"
+   },
+   {
+    "id": "79a2f8f01914",
+    "title": "10 Ukrainian defense tech companies to watch in 2027",
+    "country": "Russia",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-29T14:52:56+00:00"
+   },
+   {
+    "id": "1367e78fef23",
+    "title": "Russian strikes on Ukraine's Zaporizhzhia kill at least 3 ahead of second holiday ceasefire",
+    "country": "Ukraine",
     "city": null,
     "category": "conflict",
     "severity": 3,
     "confidence": "B3",
-    "time": "2026-12-29T12:00:00+00:00"
+    "time": "2026-12-29T14:43:12+00:00"
+   },
+   {
+    "id": "46c816b3625c",
+    "title": "Russian strikes on Ukraine's Zaporizhzhia kill several ahead of second holiday ceasefire",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-29T14:43:12+00:00"
+   },
+   {
+    "id": "9ab022b6844c",
+    "title": "Household Winter Preparedness in Khersonska Oblast | Ukraine",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-29T13:33:05+00:00"
+   },
+   {
+    "id": "46653de63d06",
+    "title": "General Staff: Russia has lost 1,711,000 troops in Ukraine since Feb. 24, 2022",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-29T07:22:56+00:00"
    }
   ],
   "North America": [
@@ -185,6 +269,16 @@
     "severity": 4,
     "confidence": "C4",
     "time": "2026-12-29T15:46:52+00:00"
+   },
+   {
+    "id": "716da56351de",
+    "title": "Three killed as nor’easter hits US east coast while powerful storms threaten west",
+    "country": "United States",
+    "city": "New York",
+    "category": "hazard",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-29T23:41:23+00:00"
    },
    {
     "id": "59b44d8611f2",
@@ -235,16 +329,6 @@
     "severity": 2,
     "confidence": "C4",
     "time": "2026-12-29T04:00:00+00:00"
-   },
-   {
-    "id": "ab00ea08b161",
-    "title": "Protesta contra Anglo American y ataque de EE . UU . a Cuba deriva en incidentes en Plaza Baquedano",
-    "country": "United States",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "C4",
-    "time": "2026-12-28T23:00:00+00:00"
    }
   ],
   "Sub-Saharan Africa": [
@@ -257,16 +341,6 @@
     "severity": 4,
     "confidence": "C4",
     "time": "2026-12-29T09:37:51+00:00"
-   },
-   {
-    "id": "97531d159754",
-    "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
-    "country": "Nigeria",
-    "city": null,
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-28T23:01:08+00:00"
    },
    {
     "id": "361624a17231",
@@ -299,16 +373,6 @@
     "time": "2026-12-29T05:11:42+00:00"
    },
    {
-    "id": "b31d39b0b2f6",
-    "title": "Sudan clashes with Ethiopia over RSF cross border attacks",
-    "country": "DRC",
-    "city": "Kinshasa",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-29T00:38:49+00:00"
-   },
-   {
     "id": "6fdc1691dc51",
     "title": "Green forest fire notification in Ethiopia",
     "country": "Ethiopia",
@@ -327,6 +391,26 @@
     "severity": 2,
     "confidence": "C4",
     "time": "2026-12-29T16:47:03+00:00"
+   },
+   {
+    "id": "d39b1758fe8e",
+    "title": "DR Congo: Les porteurs de messages au cœur de la riposte à Ebola",
+    "country": "DRC",
+    "city": null,
+    "category": "health",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-29T14:15:26+00:00"
+   },
+   {
+    "id": "96c1f6239752",
+    "title": "DR Congo: Trusted messengers at the heart of the Ebola response",
+    "country": "DRC",
+    "city": null,
+    "category": "health",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-29T14:11:09+00:00"
    }
   ],
   "Western Europe": [
@@ -411,99 +495,41 @@
     "time": "2026-12-29T14:49:26+00:00"
    }
   ],
-  "Eastern Europe": [
+  "East & SE Asia": [
    {
-    "id": "79a2f8f01914",
-    "title": "10 Ukrainian defense tech companies to watch in 2027",
-    "country": "Russia",
+    "id": "62b516acdd9f",
+    "title": "M5.1 earthquake, 13 km SSE of Aomori, Japan",
+    "country": "Japan",
     "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-29T14:52:56+00:00"
-   },
-   {
-    "id": "f65c89ce382e",
-    "title": "Russian strikes kill three in battered southern Ukrainian city",
-    "country": "Russia",
-    "city": "Moscow",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-29T14:47:37+00:00"
-   },
-   {
-    "id": "1367e78fef23",
-    "title": "Russian strikes on Ukraine's Zaporizhzhia kill at least 3 ahead of second holiday ceasefire",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-29T14:43:12+00:00"
-   },
-   {
-    "id": "46c816b3625c",
-    "title": "Russian strikes on Ukraine's Zaporizhzhia kill several ahead of second holiday ceasefire",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-29T14:43:12+00:00"
-   },
-   {
-    "id": "9ab022b6844c",
-    "title": "Household Winter Preparedness in Khersonska Oblast | Ukraine",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
+    "category": "hazard",
+    "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-29T13:33:05+00:00"
+    "time": "2026-12-30T02:14:09.215000+00:00"
    },
    {
-    "id": "46653de63d06",
-    "title": "General Staff: Russia has lost 1,711,000 troops in Ukraine since Feb. 24, 2022",
-    "country": "Ukraine",
+    "id": "9476fbd9297e",
+    "title": "M4.5 earthquake, Bonin Islands, Japan region",
+    "country": "Japan",
     "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-29T07:22:56+00:00"
-   },
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-29T16:03:36.896000+00:00"
+   }
+  ],
+  "South Asia": [
    {
-    "id": "6ed7c032e636",
-    "title": "Ukraine on track to connect most renewable energy in almost five years",
-    "country": "Ukraine",
+    "id": "b9d352adfe49",
+    "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
+    "country": "India",
     "city": null,
-    "category": "conflict",
-    "severity": 3,
+    "category": "unrest",
+    "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-29T06:00:42+00:00"
-   },
-   {
-    "id": "36e71950ef5d",
-    "title": "Russian drone attack kills 4 civilians in Kharkiv Oblast",
-    "country": "Russia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-29T02:52:42+00:00"
+    "time": "2026-12-29T18:51:11+00:00"
    }
   ],
   "Oceania": [
-   {
-    "id": "ae3e4610f097",
-    "title": "Catastrophic fire danger in Victoria and South Australia as Melbourne forecast to hit 41C",
-    "country": "Australia",
-    "city": "Melbourne",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-28T22:54:30+00:00"
-   },
    {
     "id": "95b83aff9ad5",
     "title": "M5.0 earthquake, 103 km W of Lata, Solomon Islands",
@@ -533,40 +559,6 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-29T08:19:45+00:00"
-   }
-  ],
-  "South Asia": [
-   {
-    "id": "b9d352adfe49",
-    "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
-    "country": "India",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-29T18:51:11+00:00"
-   },
-   {
-    "id": "b916a7dd4ea2",
-    "title": "M4.7 earthquake, Southwest Indian Ridge",
-    "country": "India",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-29T01:08:14.392000+00:00"
-   }
-  ],
-  "East & SE Asia": [
-   {
-    "id": "9476fbd9297e",
-    "title": "M4.5 earthquake, Bonin Islands, Japan region",
-    "country": "Japan",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-29T16:03:36.896000+00:00"
    }
   ]
  }

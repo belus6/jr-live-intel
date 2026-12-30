@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-29T21:50:00.900927+00:00",
+ "generated": "2026-12-30T02:28:27.008718+00:00",
  "sample": false,
- "count": 478,
+ "count": 469,
  "events": [
   {
    "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
@@ -82,39 +82,6 @@
    "confidence": "C4",
    "corroboration": 1,
    "id": "530c825adb75",
-   "flag": "🇨🇩",
-   "region": "Sub-Saharan Africa",
-   "baseline": 4.69,
-   "watch": []
-  },
-  {
-   "title": "DR Congo floods kill at least 115 in Kinshasa",
-   "summary": "",
-   "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-   "time": "2026-12-24T23:14:26+00:00",
-   "tier": "B",
-   "category": "hazard",
-   "country": "DRC",
-   "city": "Kinshasa",
-   "lat": null,
-   "lon": null,
-   "severity": 5,
-   "sources": [
-    {
-     "name": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-     "tier": "B"
-    },
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-25T14:46:52.572942+00:00",
-   "confidence": "B2",
-   "corroboration": 2,
-   "id": "dfd1aa77b715",
    "flag": "🇨🇩",
    "region": "Sub-Saharan Africa",
    "baseline": 4.69,
@@ -370,6 +337,39 @@
    "flag": "🇭🇹",
    "region": "Latin America & Caribbean",
    "baseline": 4.53,
+   "watch": []
+  },
+  {
+   "title": "1 killed, 4 injured as Russia targets Kyiv with missiles, drones hours before New Year's ceasefire begins",
+   "summary": "",
+   "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/",
+   "time": "2026-12-29T23:18:46+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Ukraine",
+   "city": "Kyiv",
+   "lat": null,
+   "lon": null,
+   "severity": 4,
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/",
+     "tier": "C"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-30T02:28:27.008718+00:00",
+   "confidence": "B2",
+   "corroboration": 2,
+   "id": "048a94ac108c",
+   "flag": "🇺🇦",
+   "region": "Eastern Europe",
+   "baseline": 3.63,
    "watch": []
   },
   {
@@ -1013,90 +1013,6 @@
    "watch": []
   },
   {
-   "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
-   "summary": "",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
-   "time": "2026-12-26T02:14:08+00:00",
-   "tier": "B",
-   "category": "terrorism",
-   "country": "Iran",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 4,
-   "sources": [
-    {
-     "name": "The Guardian World",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-26T06:27:48.653814+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "9d3b06746cc6",
-   "flag": "🇮🇷",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.58,
-   "watch": []
-  },
-  {
-   "title": "Iran designates Australian navy as terrorist organisation in political retaliation",
-   "summary": "",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
-   "time": "2026-12-26T02:14:08+00:00",
-   "tier": "B",
-   "category": "terrorism",
-   "country": "Iran",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 4,
-   "sources": [
-    {
-     "name": "The Guardian World",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-26T13:37:47.002932+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "0a9b95bbe29b",
-   "flag": "🇮🇷",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.58,
-   "watch": []
-  },
-  {
-   "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
-   "summary": "",
-   "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
-   "time": "2026-12-25T22:07:57+00:00",
-   "tier": "B",
-   "category": "terrorism",
-   "country": "Pakistan",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 4,
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-26T13:37:47.002932+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "67024acc27d2",
-   "flag": "🇵🇰",
-   "region": "South Asia",
-   "baseline": 4.31,
-   "watch": []
-  },
-  {
    "title": "Myanmar: Tense Christmas in Karen region",
    "summary": "",
    "url": "https://www.france24.com/en/myanmar-tense-christmas-in-karen-region",
@@ -1178,34 +1094,6 @@
    "flag": "🇪🇹",
    "region": "Sub-Saharan Africa",
    "baseline": 4.2,
-   "watch": []
-  },
-  {
-   "title": "Tonga | NEOC Situation Report 13: National Drought Response 2026",
-   "summary": "Country: Tonga Source: Government of Tonga Please refer to the attached file. Response Highlights Tongatapu Water Distribution NDRMO continues to facilitate free water trucking services to communities and households, with recipients bearing only the cost of the water supplied. Through ongoing coordination with District and Town Officers, a total of 28 communities have reported the status of their ",
-   "url": "https://reliefweb.int/report/tonga/tonga-neoc-situation-report-13-national-drought-response-2026",
-   "time": "2026-12-23T00:23:17+00:00",
-   "tier": "A",
-   "category": "political",
-   "country": "Tonga",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 4,
-   "sources": [
-    {
-     "name": "ReliefWeb updates",
-     "url": "https://reliefweb.int/report/tonga/tonga-neoc-situation-report-13-national-drought-response-2026",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-23T01:13:16.535194+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "9d6a709eac0a",
-   "flag": "🇹🇴",
-   "region": "Oceania",
-   "baseline": 1.93,
    "watch": []
   },
   {
@@ -1379,6 +1267,90 @@
    "watch": []
   },
   {
+   "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+   "summary": "",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+   "time": "2026-12-30T00:00:00+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Iran",
+   "city": "Tehran",
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-30T02:28:27.008718+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "89ff1c690890",
+   "flag": "🇮🇷",
+   "region": "Middle East & N. Africa",
+   "baseline": 4.58,
+   "watch": []
+  },
+  {
+   "title": "Three killed as nor’easter hits US east coast while powerful storms threaten west",
+   "summary": "",
+   "url": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
+   "time": "2026-12-29T23:41:23+00:00",
+   "tier": "B",
+   "category": "hazard",
+   "country": "United States",
+   "city": "New York",
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-30T02:28:27.008718+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "716da56351de",
+   "flag": "🇺🇸",
+   "region": "North America",
+   "baseline": 1.97,
+   "watch": []
+  },
+  {
+   "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+   "summary": "",
+   "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+   "time": "2026-12-29T23:24:49+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Russia",
+   "city": "Moscow",
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-30T02:28:27.008718+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "1e3a1cb41830",
+   "flag": "🇷🇺",
+   "region": "Eastern Europe",
+   "baseline": 4.39,
+   "watch": []
+  },
+  {
    "title": "‘Hands off Cuba’: Protests continue over US air strikes",
    "summary": "",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss",
@@ -1547,6 +1519,62 @@
    "watch": []
   },
   {
+   "title": "Remarks by Assistant Secretary-General at the Security Council on Threats to international peace and security (Cuba) [as delivered] (29 December 2026)",
+   "summary": "Country: Cuba Source: UN Department of Political and Peacebuilding Affairs Khaled Khiari, Assistant Secretary-General for the Middle East, Europe, the Americas, Asia and the Pacific Mr. President, Excellencies, As the Secretary-General has just emphasized, these developments represent a dangerous escalation at a time of already heightened tensions between Washington and Havana. In the early hours ",
+   "url": "https://reliefweb.int/report/cuba/remarks-assistant-secretary-general-security-council-threats-international-peace-and-security-cuba-delivered-29-december-2026",
+   "time": "2026-12-29T16:33:14+00:00",
+   "tier": "A",
+   "category": "conflict",
+   "country": "Cuba",
+   "city": "Havana",
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "ReliefWeb updates",
+     "url": "https://reliefweb.int/report/cuba/remarks-assistant-secretary-general-security-council-threats-international-peace-and-security-cuba-delivered-29-december-2026",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-30T02:28:27.008718+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "02328cc09ae3",
+   "flag": "🇨🇺",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.14,
+   "watch": []
+  },
+  {
+   "title": "DR Congo: Multi-country Bundibugyo Ebola Virus Disease Outbreak Situation Report No. 32 (14 - 20 December 2026)",
+   "summary": "Countries: Democratic Republic of the Congo, Burundi, Ethiopia, Kenya, Rwanda, South Sudan Source: International Organization for Migration Please refer to the attached file. IOM REGIONAL RESPONSE AT A GLANCE Across affected and priority preparedness countries, IOM has supported 294 points of entry (PoEs) and points of control (PoCs) as part of its regional border health and mobility response. Thi",
+   "url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-32-14-20-december-2026",
+   "time": "2026-12-29T16:33:05+00:00",
+   "tier": "A",
+   "category": "health",
+   "country": "Sudan",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "ReliefWeb updates",
+     "url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-32-14-20-december-2026",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-30T02:28:27.008718+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "3698415b1747",
+   "flag": "🇸🇩",
+   "region": "Middle East & N. Africa",
+   "baseline": 4.76,
+   "watch": []
+  },
+  {
    "title": "Finland boosts air defences after shooting down Russian missile",
    "summary": "",
    "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
@@ -1647,11 +1675,16 @@
      "name": "France 24",
      "url": "https://www.france24.com/en/video/20261229-russian-strikes-kill-three-in-battered-southern-ukrainian-city",
      "tier": "B"
+    },
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/ukrainian-missiles-reportedly-strike-southern-russian-air-base/",
+     "tier": "C"
     }
    ],
    "first_seen": "2026-12-29T15:02:41.012953+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
+   "confidence": "B2",
+   "corroboration": 2,
    "id": "f65c89ce382e",
    "flag": "🇷🇺",
    "region": "Eastern Europe",
@@ -1843,11 +1876,16 @@
      "name": "UN News",
      "url": "https://news.un.org/feed/view/en/story/2026/12/1169085",
      "tier": "B"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-security",
+     "tier": "B"
     }
    ],
    "first_seen": "2026-12-29T21:50:00.900927+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
+   "confidence": "B2",
+   "corroboration": 2,
    "id": "6bd6b5eaa16c",
    "flag": "🇨🇺",
    "region": "Latin America & Caribbean",
@@ -4410,148 +4448,6 @@
    "watch": []
   },
   {
-   "title": "Ukrainian FP-7 missile reportedly strikes Russian electronics manufacturing plant in Bryansk Oblast",
-   "summary": "",
-   "url": "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/",
-   "time": "2026-12-27T00:47:08+00:00",
-   "tier": "C",
-   "category": "conflict",
-   "country": "Russia",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/",
-     "tier": "C"
-    }
-   ],
-   "first_seen": "2026-12-27T01:46:43.585799+00:00",
-   "confidence": "C4",
-   "corroboration": 1,
-   "id": "dfce4c0e3414",
-   "flag": "🇷🇺",
-   "region": "Eastern Europe",
-   "baseline": 4.39,
-   "watch": []
-  },
-  {
-   "title": "Ukrainian FP-7 missile reportedly used in strike on Russian electronics manufacturing plant in Bryansk Oblast",
-   "summary": "",
-   "url": "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/",
-   "time": "2026-12-27T00:47:08+00:00",
-   "tier": "C",
-   "category": "conflict",
-   "country": "Russia",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/",
-     "tier": "C"
-    }
-   ],
-   "first_seen": "2026-12-27T08:19:10.318279+00:00",
-   "confidence": "C4",
-   "corroboration": 1,
-   "id": "f44b5a2a71dc",
-   "flag": "🇷🇺",
-   "region": "Eastern Europe",
-   "baseline": 4.39,
-   "watch": []
-  },
-  {
-   "title": "Ukraine strikes Russian plant with exclusively domestically produced missiles for first time, Zelensky says",
-   "summary": "",
-   "url": "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/",
-   "time": "2026-12-27T00:47:08+00:00",
-   "tier": "C",
-   "category": "conflict",
-   "country": "Ukraine",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/",
-     "tier": "C"
-    }
-   ],
-   "first_seen": "2026-12-27T15:32:02.033971+00:00",
-   "confidence": "C4",
-   "corroboration": 1,
-   "id": "0879ff78a11a",
-   "flag": "🇺🇦",
-   "region": "Eastern Europe",
-   "baseline": 3.63,
-   "watch": []
-  },
-  {
-   "title": "Russia preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, Zelensky says",
-   "summary": "",
-   "url": "https://kyivindependent.com/russia-preparing-massive-strikes-on-ukraine-ahead-of-new-years-ceasefire-zelensky-says/",
-   "time": "2026-12-26T23:28:25+00:00",
-   "tier": "C",
-   "category": "conflict",
-   "country": "Ukraine",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russia-preparing-massive-strikes-on-ukraine-ahead-of-new-years-ceasefire-zelensky-says/",
-     "tier": "C"
-    }
-   ],
-   "first_seen": "2026-12-27T23:54:36.566498+00:00",
-   "confidence": "C4",
-   "corroboration": 1,
-   "id": "37bd595e5702",
-   "flag": "🇺🇦",
-   "region": "Eastern Europe",
-   "baseline": 3.63,
-   "watch": []
-  },
-  {
-   "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
-   "summary": "",
-   "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
-   "time": "2026-12-26T21:51:28+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "Lebanon",
-   "city": "Beirut",
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "The Guardian World",
-     "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-26T22:16:40.133811+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "95ccf2d9c9bf",
-   "flag": "🇱🇧",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.29,
-   "watch": [
-    "Field staff, Lebanon"
-   ]
-  },
-  {
    "title": "M5.5 earthquake, 190 km SSE of Baubau, Indonesia",
    "summary": "Depth 639 km. Alert: green.",
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8pf",
@@ -4916,34 +4812,6 @@
    "watch": []
   },
   {
-   "title": "International Fencing Federation moves tournaments out of EU over Russia sanctions",
-   "summary": "",
-   "url": "https://kyivindependent.com/international-fencing-federation-moves-tournaments-out-of-eu-over-russia-sanctions/",
-   "time": "2026-12-23T00:11:00+00:00",
-   "tier": "C",
-   "category": "political",
-   "country": "Russia",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/international-fencing-federation-moves-tournaments-out-of-eu-over-russia-sanctions/",
-     "tier": "C"
-    }
-   ],
-   "first_seen": "2026-12-23T01:13:16.535194+00:00",
-   "confidence": "C4",
-   "corroboration": 1,
-   "id": "b5969c24450c",
-   "flag": "🇷🇺",
-   "region": "Eastern Europe",
-   "baseline": 4.39,
-   "watch": []
-  },
-  {
    "title": "World: Attacks on Health Care Bi-Monthly News Brief, 16 - 30 November 2026",
    "summary": "Countries: World, Democratic Republic of the Congo, Mali, Mexico, South Sudan, Ukraine, Yemen Source: Insecurity Insight Please refer to the attached file. New UNSC Resolution Renews Focus On Protecting Health Care in Conflict As Incidents Surpass 20,000 In a Security Council first, Resolution 2840 - adopted on 7 December 2026 - addresses the use of AI and autonomous systems in protecting medical ",
    "url": "https://reliefweb.int/report/world/attacks-health-care-bi-monthly-news-brief-16-30-november-2026",
@@ -4970,6 +4838,92 @@
    "region": "Middle East & N. Africa",
    "baseline": 4.76,
    "watch": []
+  },
+  {
+   "title": "M5.1 earthquake, 13 km SSE of Aomori, Japan",
+   "summary": "Depth 10 km. Alert: none.",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ah",
+   "time": "2026-12-30T02:14:09.215000+00:00",
+   "tier": "A",
+   "category": "hazard",
+   "country": "Japan",
+   "city": null,
+   "lat": 40.7188,
+   "lon": 140.8193,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "USGS earthquakes M4.5+",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ah",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-30T02:28:27.008718+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "62b516acdd9f",
+   "flag": "🇯🇵",
+   "region": "East & SE Asia",
+   "baseline": 1.07,
+   "watch": []
+  },
+  {
+   "title": "Dominican Rep.: DOM: Epidemia - 12-2026 - brote de dengue #3 (2026-12-29)",
+   "summary": "Country: Dominican Republic Sources: Cruz Roja Dominicana, International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Fuentes para datos marcados como Otros Las cifras numéricas corresponden al acumulado nacional de la SE 1 a la SE 49 de 2026 (período al 12 de diciembre; datos preliminares del SINAVE al 17 de diciembre de 2026), incluyendo 30 casos de dengu",
+   "url": "https://reliefweb.int/report/dominican-republic/dom-epidemia-12-2026-brote-de-dengue-3-2026-12-29",
+   "time": "2026-12-30T00:23:36+00:00",
+   "tier": "A",
+   "category": "health",
+   "country": "Dominican Republic",
+   "city": "Santo Domingo",
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "ReliefWeb updates",
+     "url": "https://reliefweb.int/report/dominican-republic/dom-epidemia-12-2026-brote-de-dengue-3-2026-12-29",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2026-12-30T02:28:27.008718+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "a317ab64e84a",
+   "flag": "🇩🇴",
+   "region": "Latin America & Caribbean",
+   "baseline": 2.52,
+   "watch": []
+  },
+  {
+   "title": "Hezbollah supporters block Beirut roads over push to disarm group",
+   "summary": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
+   "time": "2026-12-29T21:39:58+00:00",
+   "tier": "B",
+   "category": "unrest",
+   "country": "Lebanon",
+   "city": "Beirut",
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-30T02:28:27.008718+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "a2d2c3637934",
+   "flag": "🇱🇧",
+   "region": "Middle East & N. Africa",
+   "baseline": 4.29,
+   "watch": [
+    "Field staff, Lebanon"
+   ]
   },
   {
    "title": "US isolated as UN security council members condemn attack on Cuba",
@@ -5249,6 +5203,34 @@
    "flag": "🇫🇮",
    "region": "Western Europe",
    "baseline": 1.0,
+   "watch": []
+  },
+  {
+   "title": "Cuba: Protests against US strikes held around the world",
+   "summary": "",
+   "url": "https://www.france24.com/en/cuba-protests-against-us-strikes-held-around-the-world",
+   "time": "2026-12-29T15:45:19+00:00",
+   "tier": "B",
+   "category": "unrest",
+   "country": "Cuba",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/cuba-protests-against-us-strikes-held-around-the-world",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2026-12-30T02:28:27.008718+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "ffe122e6dfe4",
+   "flag": "🇨🇺",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.14,
    "watch": []
   },
   {
@@ -7298,62 +7280,6 @@
    "watch": []
   },
   {
-   "title": "Serbia’s Saicic set to win presidential vote",
-   "summary": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
-   "time": "2026-12-28T00:37:14+00:00",
-   "tier": "B",
-   "category": "unrest",
-   "country": "Serbia",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-28T05:03:17.958499+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "5384fe1e15e0",
-   "flag": "🇷🇸",
-   "region": "Eastern Europe",
-   "baseline": 2.13,
-   "watch": []
-  },
-  {
-   "title": "Tony Blair believed Sinn Féin knew about 2004 Northern Bank robbery, Irish archives reveal",
-   "summary": "",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/28/tony-blair-sinn-fein-northern-bank-robbery-irish-archives-reveal",
-   "time": "2026-12-28T00:01:04+00:00",
-   "tier": "B",
-   "category": "crime",
-   "country": "United Kingdom",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "The Guardian World",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/28/tony-blair-sinn-fein-northern-bank-robbery-irish-archives-reveal",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-28T05:03:17.958499+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "52eac2c55397",
-   "flag": "🇬🇧",
-   "region": "Western Europe",
-   "baseline": 1.29,
-   "watch": []
-  },
-  {
    "title": "Obesity crisis fuelled by food firms’ ‘addictive’ products, UK’s top children’s doctor says",
    "summary": "",
    "url": "https://www.theguardian.com/society/2026/dec/28/obesity-crisis-fuelled-addictive-products-childrens-doctor",
@@ -7407,34 +7333,6 @@
    "flag": "🇦🇺",
    "region": "Oceania",
    "baseline": 1.05,
-   "watch": []
-  },
-  {
-   "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
-   "summary": "",
-   "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
-   "time": "2026-12-27T23:30:10+00:00",
-   "tier": "B",
-   "category": "unrest",
-   "country": "Bangladesh",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-27T23:54:36.566498+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "65a444298a2b",
-   "flag": "🇧🇩",
-   "region": "South Asia",
-   "baseline": 3.12,
    "watch": []
   },
   {
@@ -9293,118 +9191,6 @@
    "flag": "🇿🇦",
    "region": "Sub-Saharan Africa",
    "baseline": 3.02,
-   "watch": []
-  },
-  {
-   "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-   "summary": "",
-   "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-   "time": "2026-12-25T01:21:15+00:00",
-   "tier": "B",
-   "category": "hazard",
-   "country": "Canada",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-25T07:00:43.313153+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "368425ecabf2",
-   "flag": "🇨🇦",
-   "region": "North America",
-   "baseline": 1.05,
-   "watch": []
-  },
-  {
-   "title": "Green forest fire notification in Chad",
-   "summary": "On 19/12/2026, a forest fire started in Chad, until 25/12/2026.",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034741",
-   "time": "2026-12-25T00:01:44+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Chad",
-   "city": null,
-   "lat": 8.227388885492756,
-   "lon": 17.07119138751026,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "GDACS disaster alerts",
-     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034741",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-26T06:27:48.653814+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "803778de57f0",
-   "flag": "🇹🇩",
-   "region": "Sub-Saharan Africa",
-   "baseline": 4.62,
-   "watch": []
-  },
-  {
-   "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
-   "summary": "",
-   "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-   "time": "2026-12-24T23:14:29+00:00",
-   "tier": "B",
-   "category": "hazard",
-   "country": "Canada",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-25T00:36:55.665111+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "edf3863eb2d7",
-   "flag": "🇨🇦",
-   "region": "North America",
-   "baseline": 1.05,
-   "watch": []
-  },
-  {
-   "title": "M4.8 earthquake, 2 km S of Yamato, Japan",
-   "summary": "Depth 107 km. Alert: none.",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8dl",
-   "time": "2026-12-24T23:00:23.005000+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Japan",
-   "city": null,
-   "lat": 35.4465,
-   "lon": 139.4503,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "USGS earthquakes M4.5+",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8dl",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-25T00:36:55.665111+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "edce85d2e931",
-   "flag": "🇯🇵",
-   "region": "East & SE Asia",
-   "baseline": 1.07,
    "watch": []
   },
   {
@@ -13517,34 +13303,6 @@
    "flag": "🇫🇷",
    "region": "Western Europe",
    "baseline": 1.39,
-   "watch": []
-  },
-  {
-   "title": "Japan - Level 1: Exercise Normal Precautions",
-   "summary": "Exercise normal precaution in Japan. Japan is generally a safe destination for travelers. Japan regularly experiences earthquakes and tsunamis. Review our information on Weather and Natural Disasters in Japan. Review our Travel Guidance for Japan to learn how to prepare for a safe trip.",
-   "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.jpn.html",
-   "time": "2026-11-30T00:00:00+00:00",
-   "tier": "A",
-   "category": "advisory",
-   "country": "Japan",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 1,
-   "sources": [
-    {
-     "name": "U.S. State Department travel advisories",
-     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.jpn.html",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-11-30T22:01:57.898410+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "e5dddb62117a",
-   "flag": "🇯🇵",
-   "region": "East & SE Asia",
-   "baseline": 1.07,
    "watch": []
   }
  ]
