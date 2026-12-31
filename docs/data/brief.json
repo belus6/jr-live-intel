@@ -1,23 +1,31 @@
 {
- "generated": "2026-12-31T11:27:47.466097+00:00",
+ "generated": "2026-12-31T18:57:07.439522+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 47,
-  "3": 45,
-  "4": 9,
-  "5": 5
+  "2": 38,
+  "3": 49,
+  "4": 7,
+  "5": 4
  },
  "watch_hits": [
   "0df2f13e48d4",
   "3f62770bd6a7",
-  "350a2524409c",
-  "7099188be62c",
-  "0980cf198b76"
+  "350a2524409c"
  ],
  "regions": {
   "Sub-Saharan Africa": [
+   {
+    "id": "6ab168064484",
+    "title": "UNICEF Zambia Humanitarian Flash Update No.1 (Cholera Outbreak), 24 December 2026",
+    "country": "Zambia",
+    "city": "Lusaka",
+    "category": "health",
+    "severity": 5,
+    "confidence": "A1",
+    "time": "2026-12-31T13:23:42+00:00"
+   },
    {
     "id": "940d2a66d9ab",
     "title": "Zambia Cholera Readiness and Response 2026: DREF Operational Update 2 (MDRZM027)",
@@ -27,36 +35,6 @@
     "severity": 5,
     "confidence": "A1",
     "time": "2026-12-31T04:16:18+00:00"
-   },
-   {
-    "id": "24276c364a76",
-    "title": "Nigeria: West and Central Africa: Latest Events at a glance (22–28 December 2026)",
-    "country": "Congo Republic",
-    "city": "Brazzaville",
-    "category": "hazard",
-    "severity": 5,
-    "confidence": "A1",
-    "time": "2026-12-30T14:53:33+00:00"
-   },
-   {
-    "id": "84257b355e7e",
-    "title": "WHO Weekly Situation Update on Ongoing Health Emergency Events in South Sudan - Week #52, Date: 21 to 27 Dec 2026",
-    "country": "South Sudan",
-    "city": null,
-    "category": "health",
-    "severity": 5,
-    "confidence": "A1",
-    "time": "2026-12-30T12:20:31+00:00"
-   },
-   {
-    "id": "7e00ab470594",
-    "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
-    "country": "DRC",
-    "city": null,
-    "category": "health",
-    "severity": 5,
-    "confidence": "B3",
-    "time": "2026-12-30T12:00:00+00:00"
    },
    {
     "id": "bb9193a2f55e",
@@ -79,14 +57,14 @@
     "time": "2026-12-31T05:00:42+00:00"
    },
    {
-    "id": "38f97eeaad2d",
-    "title": "Mozambique condemns jihadist attacks following reports of deadly massacre",
-    "country": "Mozambique",
+    "id": "728922f5b68a",
+    "title": "WFP Togo Country Brief December 2026",
+    "country": "Togo",
     "city": null,
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "C4",
-    "time": "2026-12-30T16:44:03+00:00"
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-31T11:14:33+00:00"
    },
    {
     "id": "dccdb7faf0a8",
@@ -97,6 +75,28 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-31T02:41:07+00:00"
+   },
+   {
+    "id": "b16a7017decc",
+    "title": "South Africans rally in solidarity with Cuba, condemn US strikes and demand accountability",
+    "country": "South Africa",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "C4",
+    "time": "2026-12-30T21:01:08+00:00"
+   }
+  ],
+  "Central Asia": [
+   {
+    "id": "f232e6cb577e",
+    "title": "Middle East respiratory syndrome (MERS) - China",
+    "country": "Kazakhstan",
+    "city": null,
+    "category": "health",
+    "severity": 5,
+    "confidence": "A1",
+    "time": "2026-12-31T12:03:06+00:00"
    }
   ],
   "East & SE Asia": [
@@ -119,6 +119,16 @@
     "severity": 4,
     "confidence": "A1",
     "time": "2026-12-31T02:17:00.127000+00:00"
+   },
+   {
+    "id": "ac8a179dfd2e",
+    "title": "M5.1 earthquake, 248 km ESE of Biak, Indonesia",
+    "country": "Indonesia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-31T11:37:04.620000+00:00"
    },
    {
     "id": "d1753fb2ceb6",
@@ -149,26 +159,58 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-31T00:39:41+00:00"
+   }
+  ],
+  "North America": [
+   {
+    "id": "227fbc87fa3f",
+    "title": "Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash",
+    "country": "United States",
+    "city": "New York",
+    "category": "terrorism",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2026-12-31T13:05:51+00:00"
    },
    {
-    "id": "07f80f5a6cf3",
-    "title": "M4.6 earthquake, 11 km N of Cortes, Philippines",
-    "country": "Philippines",
+    "id": "c49d9ad10f52",
+    "title": "Iran 'loaded, locked' as Trump reportedly mulls new strikes",
+    "country": "United States",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-31T14:47:30+00:00"
+   },
+   {
+    "id": "25eddbe7fd7d",
+    "title": "Lebanon: Statement attributable to the Spokesperson for the Secretary-General – on the conclusion of UNIFIL’s mandate",
+    "country": "United States",
+    "city": "New York",
+    "category": "unrest",
+    "severity": 3,
+    "confidence": "A1",
+    "time": "2026-12-31T12:36:22+00:00"
+   },
+   {
+    "id": "d05abbfc4536",
+    "title": "M4.5 earthquake, 5 km N of Ahuehuepan, Mexico",
+    "country": "Mexico",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-30T14:11:07.320000+00:00"
+    "time": "2026-12-30T20:41:46.170000+00:00"
    },
    {
-    "id": "88f625635178",
-    "title": "Mongolia",
-    "country": "Mongolia",
+    "id": "510cc0e42417",
+    "title": "World: Global Weather Hazards Summary, December 31, 2026 - January 06, 2027",
+    "country": "United States",
     "city": null,
-    "category": "advisory",
+    "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-30T14:09:09+00:00"
+    "time": "2026-12-30T19:03:05+00:00"
    }
   ],
   "Middle East & N. Africa": [
@@ -193,24 +235,34 @@
     "time": "2026-12-31T00:40:46+00:00"
    },
    {
-    "id": "7cc82ed8d323",
-    "title": "Egypt targets prominent actors and writer in new terrorism trial amid crackdown on dissent",
-    "country": "Egypt",
-    "city": null,
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "C4",
-    "time": "2026-12-30T13:10:11+00:00"
-   },
-   {
     "id": "754a45435461",
     "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
     "country": "Sudan",
     "city": null,
     "category": "conflict",
     "severity": 3,
-    "confidence": "B3",
+    "confidence": "B2",
     "time": "2026-12-31T10:52:37+00:00"
+   },
+   {
+    "id": "81ca2eaab6df",
+    "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+    "country": "Iran",
+    "city": "Tehran",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-31T11:43:09+00:00"
+   },
+   {
+    "id": "7412733781f4",
+    "title": "Turkiye expects return to F-35 programme after removal of S-400s",
+    "country": "Turkey",
+    "city": "Ankara",
+    "category": "political",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-31T11:29:04+00:00"
    },
    {
     "id": "0df2f13e48d4",
@@ -241,16 +293,6 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-31T00:45:45+00:00"
-   },
-   {
-    "id": "86790bbfbf02",
-    "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
-    "country": "Sudan",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-30T21:48:32+00:00"
    }
   ],
   "Latin America & Caribbean": [
@@ -265,24 +307,34 @@
     "time": "2026-12-30T21:30:00+00:00"
    },
    {
-    "id": "401085bc89a3",
-    "title": "M6.0 earthquake, 50 km WNW of San Antonio de los Cobres, Argentina",
-    "country": "Argentina",
-    "city": null,
-    "category": "hazard",
-    "severity": 4,
-    "confidence": "A1",
-    "time": "2026-12-30T13:08:41.538000+00:00"
-   },
-   {
-    "id": "2eb523a537d5",
-    "title": "Trump hails 'extremely good talks' with Cuba at Mar-a-Lago dinner",
+    "id": "37bb51d8f659",
+    "title": "People in Burkina Faso express solidarity with citizens of Cuba",
     "country": "Cuba",
     "city": "Havana",
     "category": "conflict",
     "severity": 3,
-    "confidence": "B2",
-    "time": "2026-12-30T11:46:40+00:00"
+    "confidence": "C4",
+    "time": "2026-12-31T16:12:46+00:00"
+   },
+   {
+    "id": "5912f04825d7",
+    "title": "After US airstrikes, an uneasy calm in Havana",
+    "country": "Cuba",
+    "city": "Havana",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-31T15:46:00+00:00"
+   },
+   {
+    "id": "d12ddfe92f71",
+    "title": "US intelligence contradicts Trump's justification for Cuba strikes",
+    "country": "Cuba",
+    "city": "Havana",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-31T14:52:45+00:00"
    },
    {
     "id": "646febb9914e",
@@ -323,16 +375,6 @@
     "severity": 3,
     "confidence": "A1",
     "time": "2026-12-31T02:45:48+00:00"
-   },
-   {
-    "id": "995c52980f56",
-    "title": "Paraguay: Heavy Rainfall and Flooding Linked to El Niño in Paraguay - Situation Report No. 5 (December 29th, 2026)",
-    "country": "Paraguay",
-    "city": null,
-    "category": "hazard",
-    "severity": 3,
-    "confidence": "A1",
-    "time": "2026-12-31T02:14:47+00:00"
    }
   ],
   "Eastern Europe": [
@@ -357,6 +399,16 @@
     "time": "2026-12-30T21:15:00+00:00"
    },
    {
+    "id": "615f444ddb3c",
+    "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+    "country": "Russia",
+    "city": "Moscow",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B1",
+    "time": "2026-12-31T09:56:52+00:00"
+   },
+   {
     "id": "c7f457f4cd9a",
     "title": "Russia and Ukraine swap more prisoners despite mutual attacks before ceasefire",
     "country": "Russia",
@@ -367,213 +419,67 @@
     "time": "2026-12-30T22:00:00+00:00"
    },
    {
-    "id": "615f444ddb3c",
-    "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+    "id": "b8aa55994855",
+    "title": "Russian FPV drone kills 33-year-old civic activist fighting on Ukraine's front line",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-31T17:35:51+00:00"
+   },
+   {
+    "id": "8737ecf08b23",
+    "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+    "country": "Russia",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-31T16:05:31+00:00"
+   },
+   {
+    "id": "bad633a76e34",
+    "title": "Russia loses nearly 100,000 more troops in 2026 than in 2025, military says",
+    "country": "Russia",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-31T15:58:45+00:00"
+   },
+   {
+    "id": "99754f8eb51c",
+    "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
     "country": "Russia",
     "city": "Moscow",
     "category": "conflict",
     "severity": 3,
-    "confidence": "B2",
-    "time": "2026-12-31T09:56:52+00:00"
-   },
-   {
-    "id": "404c4d04c0cf",
-    "title": "Ukraine returns 350 POWs from Russian captivity in 2nd stage of New Year's exchange",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-31T10:27:42+00:00"
-   },
-   {
-    "id": "77972203f214",
-    "title": "Ukrainian forces regain more territory in 2026 than in previous 3 years altogether, commander-in-chief says",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-31T10:22:42+00:00"
-   },
-   {
-    "id": "0bc706066186",
-    "title": "UNHCR Ukraine Operational Update - 11 December 2026",
-    "country": "Ukraine",
-    "city": "Kyiv",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "A1",
-    "time": "2026-12-31T10:03:31+00:00"
-   },
-   {
-    "id": "cb25b850ce34",
-    "title": "General Staff: Russia has lost 1,715,077 troops in Ukraine since Feb. 24, 2022",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-31T07:23:41+00:00"
-   }
-  ],
-  "Western Europe": [
-   {
-    "id": "6d88bb08b2ad",
-    "title": "Households warned energy bills will not drop much in April due to cost of grid upgrades",
-    "country": "United Kingdom",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
     "confidence": "B3",
-    "time": "2026-12-31T09:14:13+00:00"
-   },
-   {
-    "id": "cc3dd04321b2",
-    "title": "M4.6 earthquake, 15 km SSW of Methóni, Greece",
-    "country": "Greece",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-31T04:49:38.826000+00:00"
-   },
-   {
-    "id": "0dfb0acde104",
-    "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
-    "country": "United Kingdom",
-    "city": null,
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-31T01:31:06+00:00"
-   },
-   {
-    "id": "8e73db08d947",
-    "title": "Son charged with murder of mother after body found in south London home",
-    "country": "United Kingdom",
-    "city": "London",
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-30T18:01:00+00:00"
-   },
-   {
-    "id": "c2e6831bb081",
-    "title": "German police charge man with murder after fire triggers apartment collapse",
-    "country": "Germany",
-    "city": null,
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-30T17:56:06+00:00"
-   },
-   {
-    "id": "f7f94d4399ee",
-    "title": "Man charged with murder of his mother, whose body was found at her south London home",
-    "country": "United Kingdom",
-    "city": "London",
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-30T17:11:59+00:00"
-   },
-   {
-    "id": "fcdac50d66d1",
-    "title": "Luxury group Kering’s CEO ‘truly sorry’ after saying top Gucci customers are milked like cows – business live",
-    "country": "United Kingdom",
-    "city": "London",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-30T17:00:09+00:00"
-   },
-   {
-    "id": "6160b7355cd4",
-    "title": "French PM Lecornu blames AI for 'wave' of cyberattacks as parliament site goes offline",
-    "country": "France",
-    "city": null,
-    "category": "cyber",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-30T16:12:07+00:00"
-   }
-  ],
-  "North America": [
-   {
-    "id": "c85c93b0737c",
-    "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
-    "country": "United States",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-30T16:57:55+00:00"
-   },
-   {
-    "id": "8e1e7f70f43c",
-    "title": "Nicaragua: Looming hurricane season raises displacement risk",
-    "country": "United States",
-    "city": null,
-    "category": "hazard",
-    "severity": 3,
-    "confidence": "A1",
-    "time": "2026-12-30T12:03:05+00:00"
-   },
-   {
-    "id": "d05abbfc4536",
-    "title": "M4.5 earthquake, 5 km N of Ahuehuepan, Mexico",
-    "country": "Mexico",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-30T20:41:46.170000+00:00"
-   },
-   {
-    "id": "510cc0e42417",
-    "title": "World: Global Weather Hazards Summary, December 31, 2026 - January 06, 2027",
-    "country": "United States",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-30T19:03:05+00:00"
-   },
-   {
-    "id": "be5682ef0a04",
-    "title": "Huge storm slams California, flooding towns and prompting Yosemite to close",
-    "country": "United States",
-    "city": "San Francisco",
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-30T18:51:58+00:00"
-   },
-   {
-    "id": "6555746d13ea",
-    "title": "Massive El Niño-fuelled storm hits California, floods San Francisco airport tarmac",
-    "country": "United States",
-    "city": "San Francisco",
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-30T15:40:00+00:00"
-   }
-  ],
-  "Central Asia": [
-   {
-    "id": "671024e7f64f",
-    "title": "After EU's unprecedented crypto ban, Kyrgyzstan shuts down 96 companies amid Russia sanctions evasion concerns",
-    "country": "Kyrgyzstan",
-    "city": null,
-    "category": "political",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-30T13:07:51+00:00"
+    "time": "2026-12-31T15:55:50+00:00"
    }
   ],
   "South Asia": [
+   {
+    "id": "27b843fa415c",
+    "title": "Indian Kashmir: Protesters demand evacuation after avalanche kills 65",
+    "country": "India",
+    "city": null,
+    "category": "unrest",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-31T16:41:17+00:00"
+   },
+   {
+    "id": "7623e376bd8c",
+    "title": "Protests rock Indian city over ‘AI-generated exam paper’",
+    "country": "India",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-31T13:28:29+00:00"
+   },
    {
     "id": "07f804f7828d",
     "title": "UNHCR-IOM Pakistan Flash update # 126 on Arrest and Detention/Flow Monitoring, (15 September 2023 – 26 December 2026)",
@@ -603,19 +509,81 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-30T19:56:50.098000+00:00"
+   }
+  ],
+  "Western Europe": [
+   {
+    "id": "b85bc64ac3c7",
+    "title": "Why Putin finally admitted that a Russian cruise missile entered NATO territory",
+    "country": "Finland",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-31T16:26:03+00:00"
    },
    {
-    "id": "d9b8ba8432af",
-    "title": "QRCS provides food, better shelter for refugees in Bangladesh [EN/AR]",
-    "country": "Bangladesh",
+    "id": "6d88bb08b2ad",
+    "title": "Households warned energy bills will not drop much in April due to cost of grid upgrades",
+    "country": "United Kingdom",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-31T09:14:13+00:00"
+   },
+   {
+    "id": "a24a6099d392",
+    "title": "France takes down ID and passport website as a precaution after hacks",
+    "country": "France",
+    "city": null,
+    "category": "cyber",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-31T18:12:23+00:00"
+   },
+   {
+    "id": "b6939c14324f",
+    "title": "From the capture of Maduro to French students protests: The events that defined 2026",
+    "country": "France",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-31T16:06:17+00:00"
+   },
+   {
+    "id": "cc3dd04321b2",
+    "title": "M4.6 earthquake, 15 km SSW of Methóni, Greece",
+    "country": "Greece",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-30T11:59:51+00:00"
+    "time": "2026-12-31T04:49:38.826000+00:00"
+   },
+   {
+    "id": "0dfb0acde104",
+    "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
+    "country": "United Kingdom",
+    "city": null,
+    "category": "crime",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-31T01:31:06+00:00"
    }
   ],
   "Oceania": [
+   {
+    "id": "9099d7c6b9d7",
+    "title": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
+    "country": "Australia",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-31T13:05:51+00:00"
+   },
    {
     "id": "8e47178a800a",
     "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
@@ -655,16 +623,6 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-30T20:25:18.091000+00:00"
-   },
-   {
-    "id": "d9b39835afb7",
-    "title": "M4.8 earthquake, 232 km ENE of Neiafu, Tonga",
-    "country": "Tonga",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-30T18:23:02.959000+00:00"
    }
   ]
  }
