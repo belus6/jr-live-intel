@@ -1,62 +1,102 @@
 {
- "generated": "2027-01-01T15:43:08.402174+00:00",
+ "generated": "2027-01-01T21:50:34.035932+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 20,
-  "3": 30,
+  "2": 23,
+  "3": 28,
   "4": 1,
-  "5": 1
+  "5": 0
  },
  "watch_hits": [
   "c8508185cf75",
   "c1a75c1887d6"
  ],
  "regions": {
-  "South Asia": [
+  "Middle East & N. Africa": [
    {
-    "id": "dc4be1ede1bd",
-    "title": "Pakistan: Dozens killed as Baloch rebels target army post",
-    "country": "Pakistan",
+    "id": "2e448dbca904",
+    "title": "Iran",
+    "country": "Iran",
     "city": null,
-    "category": "conflict",
-    "severity": 5,
-    "confidence": "B3",
-    "time": "2026-12-31T21:01:00+00:00"
+    "category": "advisory",
+    "severity": 4,
+    "confidence": "A1",
+    "time": "2027-01-01T17:05:51+00:00"
    },
    {
-    "id": "bc71e2955de6",
-    "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
-    "country": "Pakistan",
+    "id": "ff8d68231d10",
+    "title": "DR Congo and rebel alliance agree to month-long ceasefire",
+    "country": "Mauritania",
     "city": null,
     "category": "conflict",
     "severity": 3,
     "confidence": "B3",
-    "time": "2026-12-31T20:46:16+00:00"
+    "time": "2027-01-01T21:31:53+00:00"
    },
    {
-    "id": "27b843fa415c",
-    "title": "Indian Kashmir: Protesters demand evacuation after avalanche kills 65",
-    "country": "India",
+    "id": "206d990aa601",
+    "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+    "country": "Yemen",
     "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2027-01-01T18:19:04+00:00"
+   },
+   {
+    "id": "688d45f0a901",
+    "title": "Ethiopians flee border town after deadly bombardments amid Sudan conflict",
+    "country": "Sudan",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2027-01-01T17:26:59+00:00"
+   },
+   {
+    "id": "87b598db3b5b",
+    "title": "Sudanese forced to abandon their elderly as they flee fighting in Gedaref",
+    "country": "Sudan",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2027-01-01T16:54:20+00:00"
+   },
+   {
+    "id": "c8508185cf75",
+    "title": "Unifil begins final year in Lebanon",
+    "country": "Lebanon",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2027-01-01T09:28:48+00:00"
+   },
+   {
+    "id": "33e491d1d670",
+    "title": "Saudi - led coalition says Houthi missile , drones intercepted",
+    "country": "Saudi Arabia",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2027-01-01T04:00:00+00:00"
+   },
+   {
+    "id": "ed6f6d31b045",
+    "title": "Tens of thousands rally in Istanbul in support of Palestine",
+    "country": "Turkey",
+    "city": "Istanbul",
     "category": "unrest",
-    "severity": 3,
+    "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-31T16:41:17+00:00"
+    "time": "2027-01-01T15:14:24+00:00"
    }
   ],
   "Eastern Europe": [
-   {
-    "id": "8737ecf08b23",
-    "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
-    "country": "Russia",
-    "city": null,
-    "category": "conflict",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-31T16:05:31+00:00"
-   },
    {
     "id": "80edb3fc9f79",
     "title": "Ukraine reports six civilians killed during new year truce with Russia",
@@ -68,6 +108,16 @@
     "time": "2027-01-01T10:43:59+00:00"
    },
    {
+    "id": "fa28b4789e17",
+    "title": "Live: Missile alerts in Kyiv as New Year ceasefire between Ukraine and Russia ends",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B2",
+    "time": "2027-01-01T06:10:28+00:00"
+   },
+   {
     "id": "8201c6608df8",
     "title": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
     "country": "Russia",
@@ -76,6 +126,16 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2027-01-01T12:52:59+00:00"
+   },
+   {
+    "id": "963f73bd7944",
+    "title": "Six civilians killed in Ukraine truce",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2027-01-01T11:44:04+00:00"
    },
    {
     "id": "b3d63841441c",
@@ -116,19 +176,51 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2027-01-01T05:54:42+00:00"
+   }
+  ],
+  "North America": [
+   {
+    "id": "5eb0f3267622",
+    "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+    "country": "United States",
+    "city": "Los Angeles",
+    "category": "hazard",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2027-01-01T21:48:47+00:00"
    },
    {
-    "id": "38ea873377dc",
-    "title": "Ukraine brought home 3,738 people from Russian captivity in 2026, Zelensky says in New Year's address",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
+    "id": "a65740107dfd",
+    "title": "Potentially catastrophic new year storm bears down on California",
+    "country": "United States",
+    "city": "Los Angeles",
+    "category": "hazard",
     "severity": 3,
-    "confidence": "C4",
-    "time": "2027-01-01T03:09:51+00:00"
+    "confidence": "B3",
+    "time": "2027-01-01T01:10:05+00:00"
+   },
+   {
+    "id": "978fdda5520a",
+    "title": "Powerful storm batters California",
+    "country": "United States",
+    "city": "Los Angeles",
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B2",
+    "time": "2027-01-01T13:06:55+00:00"
    }
   ],
   "Latin America & Caribbean": [
+   {
+    "id": "7314ddc4250a",
+    "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+    "country": "Cuba",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2027-01-01T18:18:02+00:00"
+   },
    {
     "id": "d1d4dd015a9a",
     "title": "Trump raises Castro family on Cuba",
@@ -160,57 +252,57 @@
     "time": "2027-01-01T05:00:00+00:00"
    },
    {
-    "id": "5292c8741b1c",
-    "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
-    "country": "Colombia",
+    "id": "658127d17b11",
+    "title": "M4.5 earthquake, 9 km N of Coihueco, Chile",
+    "country": "Chile",
     "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-31T20:34:16+00:00"
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2027-01-01T19:55:14.614000+00:00"
    },
    {
-    "id": "be04bc5440b0",
-    "title": "Trump says US working to get stranded Americans out of Cuba",
+    "id": "03896de40a30",
+    "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
+    "country": "Venezuela",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2027-01-01T19:15:02+00:00"
+   },
+   {
+    "id": "59cf3d238382",
+    "title": "Family rush to rescue coffin as floods sweep away funeral vehicle in Peru",
+    "country": "Peru",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2027-01-01T14:35:31+00:00"
+   },
+   {
+    "id": "63f70ffab208",
+    "title": "Dozens gather at Kansas State Capitol to protest US attacks on Cuba",
     "country": "Cuba",
     "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-31T20:27:00+00:00"
-   },
-   {
-    "id": "c49f1fbcd9a9",
-    "title": "Cuba calls for 'respectful' dialogue with US, deploys anti-aircraft guns in Havana",
-    "country": "Cuba",
-    "city": "Havana",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-31T19:54:04+00:00"
-   },
-   {
-    "id": "37bb51d8f659",
-    "title": "People in Burkina Faso express solidarity with citizens of Cuba",
-    "country": "Cuba",
-    "city": "Havana",
-    "category": "conflict",
-    "severity": 3,
+    "category": "unrest",
+    "severity": 2,
     "confidence": "C4",
-    "time": "2026-12-31T16:12:46+00:00"
-   },
-   {
-    "id": "5912f04825d7",
-    "title": "After US airstrikes, an uneasy calm in Havana",
-    "country": "Cuba",
-    "city": "Havana",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-31T15:46:00+00:00"
+    "time": "2027-01-01T04:00:00+00:00"
    }
   ],
   "East & SE Asia": [
+   {
+    "id": "e14a17d694b3",
+    "title": "New Year floods and landslides hit Indonesia",
+    "country": "Indonesia",
+    "city": null,
+    "category": "hazard",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2027-01-01T17:11:11+00:00"
+   },
    {
     "id": "d725a32bd56e",
     "title": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
@@ -242,58 +334,6 @@
     "time": "2027-01-01T07:57:01.222000+00:00"
    }
   ],
-  "Middle East & N. Africa": [
-   {
-    "id": "c8508185cf75",
-    "title": "Unifil begins final year in Lebanon",
-    "country": "Lebanon",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2027-01-01T09:28:48+00:00"
-   },
-   {
-    "id": "33e491d1d670",
-    "title": "Saudi - led coalition says Houthi missile , drones intercepted",
-    "country": "Saudi Arabia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2027-01-01T04:00:00+00:00"
-   },
-   {
-    "id": "c1a75c1887d6",
-    "title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
-    "country": "Lebanon",
-    "city": "Beirut",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2027-01-01T14:47:35+00:00"
-   },
-   {
-    "id": "26795eac985c",
-    "title": "Palestine",
-    "country": "Palestine",
-    "city": null,
-    "category": "advisory",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-31T16:28:53+00:00"
-   },
-   {
-    "id": "4628c052b82d",
-    "title": "Israel",
-    "country": "Israel",
-    "city": null,
-    "category": "advisory",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-31T16:27:46+00:00"
-   }
-  ],
   "Sub-Saharan Africa": [
    {
     "id": "0a2bfdba21af",
@@ -314,6 +354,16 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-31T23:45:46+00:00"
+   },
+   {
+    "id": "da244568e396",
+    "title": "Green forest fire notification in Burkina Faso, Côte d'Ivoire",
+    "country": "Burkina Faso",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2027-01-01T20:05:48+00:00"
    },
    {
     "id": "47f6c23aad4a",
@@ -344,38 +394,6 @@
     "severity": 2,
     "confidence": "C4",
     "time": "2027-01-01T10:42:49+00:00"
-   },
-   {
-    "id": "e9d6d604e289",
-    "title": "Green forest fire notification in Ghana, Burkina Faso",
-    "country": "Ghana",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-31T20:07:29+00:00"
-   }
-  ],
-  "North America": [
-   {
-    "id": "a65740107dfd",
-    "title": "Potentially catastrophic new year storm bears down on California",
-    "country": "United States",
-    "city": "Los Angeles",
-    "category": "hazard",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2027-01-01T01:10:05+00:00"
-   },
-   {
-    "id": "978fdda5520a",
-    "title": "Powerful storm batters California",
-    "country": "United States",
-    "city": "Los Angeles",
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2027-01-01T13:06:55+00:00"
    }
   ],
   "Western Europe": [
@@ -390,16 +408,6 @@
     "time": "2026-12-31T22:09:09+00:00"
    },
    {
-    "id": "b85bc64ac3c7",
-    "title": "Why Putin finally admitted that a Russian cruise missile entered NATO territory",
-    "country": "Finland",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-31T16:26:03+00:00"
-   },
-   {
     "id": "fe83a955961c",
     "title": "New Year protests erupt in Berlin over house evictions",
     "country": "Germany",
@@ -408,29 +416,29 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2027-01-01T09:57:56+00:00"
-   },
-   {
-    "id": "a24a6099d392",
-    "title": "France takes down ID and passport website as a precaution after hacks",
-    "country": "France",
-    "city": null,
-    "category": "cyber",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-31T18:12:23+00:00"
-   },
-   {
-    "id": "b6939c14324f",
-    "title": "From the capture of Maduro to French students protests: The events that defined 2026",
-    "country": "France",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-31T16:06:17+00:00"
    }
   ],
   "Oceania": [
+   {
+    "id": "03eff5d6fd19",
+    "title": "M5.2 earthquake, 117 km SSE of Pangai, Tonga",
+    "country": "Tonga",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2027-01-01T20:35:32.406000+00:00"
+   },
+   {
+    "id": "e6c3eaa43393",
+    "title": "M4.5 earthquake, south of the Fiji Islands",
+    "country": "Fiji",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2027-01-01T17:39:09.120000+00:00"
+   },
    {
     "id": "0a8cc0f824f8",
     "title": "M4.6 earthquake, 257 km WNW of Houma, Tonga",
