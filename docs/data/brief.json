@@ -1,17 +1,16 @@
 {
- "generated": "2027-01-01T00:11:15.819589+00:00",
+ "generated": "2027-01-01T06:58:05.726658+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 33,
+  "2": 23,
   "3": 43,
-  "4": 8,
-  "5": 5
+  "4": 3,
+  "5": 3
  },
  "watch_hits": [
   "0df2f13e48d4",
-  "3f62770bd6a7",
   "350a2524409c"
  ],
  "regions": {
@@ -65,26 +64,6 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-31T10:03:22+00:00"
-   },
-   {
-    "id": "7c1911a2c245",
-    "title": "Sri Lanka National Dengue Control Unit: Current Status of Dengue in Sri Lanka (As of 30.12.2026 midnight)",
-    "country": "Sri Lanka",
-    "city": null,
-    "category": "health",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-31T04:09:03+00:00"
-   },
-   {
-    "id": "402ca17374ed",
-    "title": "M4.5 earthquake, Southwest Indian Ridge",
-    "country": "India",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-31T02:06:04.773000+00:00"
    }
   ],
   "Sub-Saharan Africa": [
@@ -99,34 +78,14 @@
     "time": "2026-12-31T13:23:42+00:00"
    },
    {
-    "id": "940d2a66d9ab",
-    "title": "Zambia Cholera Readiness and Response 2026: DREF Operational Update 2 (MDRZM027)",
-    "country": "Zambia",
-    "city": "Lusaka",
-    "category": "health",
-    "severity": 5,
-    "confidence": "A1",
-    "time": "2026-12-31T04:16:18+00:00"
-   },
-   {
-    "id": "bb9193a2f55e",
-    "title": "Benin prosecutor announces 16 new arrests over 2025 failed coup",
-    "country": "Benin",
+    "id": "0a2bfdba21af",
+    "title": "Aid agencies in Burundi struggle to provide for new wave of refugees from South Kivu",
+    "country": "Burundi",
     "city": null,
-    "category": "political",
-    "severity": 4,
+    "category": "conflict",
+    "severity": 3,
     "confidence": "C4",
-    "time": "2026-12-31T06:38:03+00:00"
-   },
-   {
-    "id": "c0dfe0ec7263",
-    "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
-    "country": "Niger",
-    "city": null,
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-31T05:00:42+00:00"
+    "time": "2027-01-01T06:08:41+00:00"
    },
    {
     "id": "6c7c81d2f69d",
@@ -157,16 +116,6 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-31T11:14:33+00:00"
-   },
-   {
-    "id": "dccdb7faf0a8",
-    "title": "Somalia Weekly Weather Forecast - Valid From 30 Dec 2026 - 05 Jan 2027",
-    "country": "Somalia",
-    "city": "Mogadishu",
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-31T02:41:07+00:00"
    }
   ],
   "Central Asia": [
@@ -179,68 +128,6 @@
     "severity": 5,
     "confidence": "A1",
     "time": "2026-12-31T12:03:06+00:00"
-   }
-  ],
-  "East & SE Asia": [
-   {
-    "id": "3ffdbcc98bba",
-    "title": "Myanmar Health Cluster Bulletin November-December 2026",
-    "country": "Myanmar",
-    "city": null,
-    "category": "health",
-    "severity": 5,
-    "confidence": "A1",
-    "time": "2026-12-31T03:48:47+00:00"
-   },
-   {
-    "id": "b7730fedf8ea",
-    "title": "M6.0 earthquake, 144 km S of Boyolangu, Indonesia",
-    "country": "Indonesia",
-    "city": null,
-    "category": "hazard",
-    "severity": 4,
-    "confidence": "A1",
-    "time": "2026-12-31T02:17:00.127000+00:00"
-   },
-   {
-    "id": "ac8a179dfd2e",
-    "title": "M5.1 earthquake, 248 km ESE of Biak, Indonesia",
-    "country": "Indonesia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-31T11:37:04.620000+00:00"
-   },
-   {
-    "id": "d1753fb2ceb6",
-    "title": "Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule",
-    "country": "Indonesia",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-31T02:33:12+00:00"
-   },
-   {
-    "id": "b3d61d4965e9",
-    "title": "Green earthquake (Magnitude 6M, Depth:67km) in South Of Java, Indonesia 31/12/2026 02:17 UTC, [unknown].",
-    "country": "Indonesia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-31T02:32:30+00:00"
-   },
-   {
-    "id": "fa0f5e736269",
-    "title": "Philippines: Kanlaon Volcano Summary of 24Hr Observation 31 December 2026 12:00 AM [EN/TL]",
-    "country": "Philippines",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-31T00:39:41+00:00"
    }
   ],
   "Eastern Europe": [
@@ -263,6 +150,26 @@
     "severity": 3,
     "confidence": "B1",
     "time": "2026-12-31T09:56:52+00:00"
+   },
+   {
+    "id": "ab20ab578816",
+    "title": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2027-01-01T05:54:42+00:00"
+   },
+   {
+    "id": "38ea873377dc",
+    "title": "Ukraine brought home 3,738 people from Russian captivity in 2026, Zelensky says in New Year's address",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2027-01-01T03:09:51+00:00"
    },
    {
     "id": "cb364635dc10",
@@ -303,26 +210,6 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-31T15:55:50+00:00"
-   },
-   {
-    "id": "7b30500cdeee",
-    "title": "If the Red Cross can't say who hit its office, who will speak for Ukraine's prisoners",
-    "country": "Ukraine",
-    "city": "Kyiv",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-31T15:40:45+00:00"
-   },
-   {
-    "id": "a2be3370eb5e",
-    "title": "Ukrainians endure mass power outages on New Year's Eve after Russia pounds energy infrastructure ahead of ceasefire",
-    "country": "Russia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-31T14:46:52+00:00"
    }
   ],
   "Oceania": [
@@ -357,6 +244,16 @@
     "time": "2026-12-31T13:05:50+00:00"
    },
    {
+    "id": "bbbfabcf52d3",
+    "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
+    "country": "Australia",
+    "city": null,
+    "category": "cyber",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2027-01-01T04:54:27+00:00"
+   },
+   {
     "id": "2192d320e66e",
     "title": "M4.8 earthquake, 92 km SSE of Lakatoro, Vanuatu",
     "country": "Vanuatu",
@@ -365,36 +262,6 @@
     "severity": 2,
     "confidence": "A1",
     "time": "2026-12-31T22:47:42.370000+00:00"
-   },
-   {
-    "id": "8e47178a800a",
-    "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-    "country": "Australia",
-    "city": null,
-    "category": "cyber",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-31T01:52:39+00:00"
-   },
-   {
-    "id": "f6d8833f6bf4",
-    "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-    "country": "Australia",
-    "city": null,
-    "category": "cyber",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-31T01:52:39+00:00"
-   },
-   {
-    "id": "8a6f8697e22b",
-    "title": "M4.6 earthquake, 273 km E of Levuka, Fiji",
-    "country": "Fiji",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-31T00:36:12.002000+00:00"
    }
   ],
   "North America": [
@@ -407,6 +274,16 @@
     "severity": 4,
     "confidence": "B3",
     "time": "2026-12-31T13:05:51+00:00"
+   },
+   {
+    "id": "a65740107dfd",
+    "title": "Potentially catastrophic new year storm bears down on California",
+    "country": "United States",
+    "city": "Los Angeles",
+    "category": "hazard",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2027-01-01T01:10:05+00:00"
    },
    {
     "id": "c49d9ad10f52",
@@ -427,39 +304,9 @@
     "severity": 3,
     "confidence": "A1",
     "time": "2026-12-31T12:36:22+00:00"
-   },
-   {
-    "id": "a0b4aefc4968",
-    "title": "M4.7 earthquake, 23 km ESE of Flor de Cacao, Mexico",
-    "country": "Mexico",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-31T06:44:19.787000+00:00"
    }
   ],
   "Middle East & N. Africa": [
-   {
-    "id": "a51cf969ec1d",
-    "title": "Urgent evacuation of patients as airstrikes damage Mokha General Hospital in Yemen",
-    "country": "Yemen",
-    "city": null,
-    "category": "conflict",
-    "severity": 4,
-    "confidence": "A1",
-    "time": "2026-12-31T01:58:01+00:00"
-   },
-   {
-    "id": "adbdbb6a0769",
-    "title": "Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan",
-    "country": "Sudan",
-    "city": null,
-    "category": "conflict",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-31T00:40:46+00:00"
-   },
    {
     "id": "754a45435461",
     "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
@@ -469,6 +316,16 @@
     "severity": 3,
     "confidence": "B2",
     "time": "2026-12-31T10:52:37+00:00"
+   },
+   {
+    "id": "33e491d1d670",
+    "title": "Saudi - led coalition says Houthi missile , drones intercepted",
+    "country": "Saudi Arabia",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2027-01-01T04:00:00+00:00"
    },
    {
     "id": "81ca2eaab6df",
@@ -501,99 +358,47 @@
     "time": "2026-12-31T08:55:37+00:00"
    },
    {
-    "id": "3894a521123f",
-    "title": "Trump reportedly mulling new attacks on Iran",
-    "country": "Iran",
+    "id": "26795eac985c",
+    "title": "Palestine",
+    "country": "Palestine",
     "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-31T02:29:02+00:00"
-   },
-   {
-    "id": "3f62770bd6a7",
-    "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
-    "country": "Lebanon",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-31T00:45:45+00:00"
-   }
-  ],
-  "Western Europe": [
-   {
-    "id": "0dbdb47e91cf",
-    "title": "Zelensky formally dismisses Zaluzhnyi from UK ambassador post",
-    "country": "United Kingdom",
-    "city": null,
-    "category": "political",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-31T22:09:09+00:00"
-   },
-   {
-    "id": "b85bc64ac3c7",
-    "title": "Why Putin finally admitted that a Russian cruise missile entered NATO territory",
-    "country": "Finland",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-31T16:26:03+00:00"
-   },
-   {
-    "id": "6d88bb08b2ad",
-    "title": "Households warned energy bills will not drop much in April due to cost of grid upgrades",
-    "country": "United Kingdom",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-31T09:14:13+00:00"
-   },
-   {
-    "id": "a24a6099d392",
-    "title": "France takes down ID and passport website as a precaution after hacks",
-    "country": "France",
-    "city": null,
-    "category": "cyber",
+    "category": "advisory",
     "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-31T18:12:23+00:00"
+    "confidence": "A1",
+    "time": "2026-12-31T16:28:53+00:00"
    },
    {
-    "id": "b6939c14324f",
-    "title": "From the capture of Maduro to French students protests: The events that defined 2026",
-    "country": "France",
+    "id": "4628c052b82d",
+    "title": "Israel",
+    "country": "Israel",
     "city": null,
+    "category": "advisory",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-31T16:27:46+00:00"
+   },
+   {
+    "id": "e6fdb57d753b",
+    "title": "Palestinian-American goes on hunger strike in Israeli detention",
+    "country": "Israel",
+    "city": "Jerusalem",
     "category": "unrest",
     "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-31T16:06:17+00:00"
-   },
-   {
-    "id": "cc3dd04321b2",
-    "title": "M4.6 earthquake, 15 km SSW of Methóni, Greece",
-    "country": "Greece",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-31T04:49:38.826000+00:00"
-   },
-   {
-    "id": "0dfb0acde104",
-    "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
-    "country": "United Kingdom",
-    "city": null,
-    "category": "crime",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-31T01:31:06+00:00"
+    "time": "2026-12-31T13:24:24+00:00"
    }
   ],
   "Latin America & Caribbean": [
+   {
+    "id": "8b916f552040",
+    "title": "The year ahead: What the world can expect in 2027",
+    "country": "Venezuela",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2027-01-01T05:00:00+00:00"
+   },
    {
     "id": "5292c8741b1c",
     "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
@@ -655,24 +460,98 @@
     "time": "2026-12-31T14:52:45+00:00"
    },
    {
-    "id": "646febb9914e",
-    "title": "Cuba vows never to 'kneel' before US in wake of airstrike",
+    "id": "380b58185bc7",
+    "title": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
     "country": "Cuba",
     "city": "Havana",
     "category": "conflict",
     "severity": 3,
     "confidence": "B3",
-    "time": "2026-12-31T10:25:17+00:00"
+    "time": "2026-12-31T11:56:18+00:00"
+   }
+  ],
+  "East & SE Asia": [
+   {
+    "id": "d7c8f8a5cde0",
+    "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+    "country": "North Korea",
+    "city": "Pyongyang",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2027-01-01T02:47:11+00:00"
    },
    {
-    "id": "64ce58a43c0d",
-    "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-    "country": "Cuba",
-    "city": "Havana",
+    "id": "ac8a179dfd2e",
+    "title": "M5.1 earthquake, 248 km ESE of Biak, Indonesia",
+    "country": "Indonesia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-31T11:37:04.620000+00:00"
+   }
+  ],
+  "Western Europe": [
+   {
+    "id": "0dbdb47e91cf",
+    "title": "Zelensky formally dismisses Zaluzhnyi from UK ambassador post",
+    "country": "United Kingdom",
+    "city": null,
+    "category": "political",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2026-12-31T22:09:09+00:00"
+   },
+   {
+    "id": "b85bc64ac3c7",
+    "title": "Why Putin finally admitted that a Russian cruise missile entered NATO territory",
+    "country": "Finland",
+    "city": null,
     "category": "conflict",
     "severity": 3,
     "confidence": "B3",
-    "time": "2026-12-31T08:35:33+00:00"
+    "time": "2026-12-31T16:26:03+00:00"
+   },
+   {
+    "id": "6d88bb08b2ad",
+    "title": "Households warned energy bills will not drop much in April due to cost of grid upgrades",
+    "country": "United Kingdom",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-31T09:14:13+00:00"
+   },
+   {
+    "id": "a24a6099d392",
+    "title": "France takes down ID and passport website as a precaution after hacks",
+    "country": "France",
+    "city": null,
+    "category": "cyber",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-31T18:12:23+00:00"
+   },
+   {
+    "id": "b6939c14324f",
+    "title": "From the capture of Maduro to French students protests: The events that defined 2026",
+    "country": "France",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2026-12-31T16:06:17+00:00"
+   },
+   {
+    "id": "20cea63cd0a6",
+    "title": "M4.7 earthquake, 73 km SW of Lixoúri, Greece",
+    "country": "Greece",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-31T13:02:45.928000+00:00"
    }
   ]
  }
