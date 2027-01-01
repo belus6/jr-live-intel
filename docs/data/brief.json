@@ -1,17 +1,17 @@
 {
- "generated": "2027-01-01T06:58:05.726658+00:00",
+ "generated": "2027-01-01T15:43:08.402174+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 23,
-  "3": 43,
-  "4": 3,
-  "5": 3
+  "2": 20,
+  "3": 30,
+  "4": 1,
+  "5": 1
  },
  "watch_hits": [
-  "0df2f13e48d4",
-  "350a2524409c"
+  "c8508185cf75",
+  "c1a75c1887d6"
  ],
  "regions": {
   "South Asia": [
@@ -44,90 +44,6 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-31T16:41:17+00:00"
-   },
-   {
-    "id": "7623e376bd8c",
-    "title": "Protests rock Indian city over ‘AI-generated exam paper’",
-    "country": "India",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-31T13:28:29+00:00"
-   },
-   {
-    "id": "07f804f7828d",
-    "title": "UNHCR-IOM Pakistan Flash update # 126 on Arrest and Detention/Flow Monitoring, (15 September 2023 – 26 December 2026)",
-    "country": "Pakistan",
-    "city": "Islamabad",
-    "category": "transport",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-31T10:03:22+00:00"
-   }
-  ],
-  "Sub-Saharan Africa": [
-   {
-    "id": "6ab168064484",
-    "title": "UNICEF Zambia Humanitarian Flash Update No.1 (Cholera Outbreak), 24 December 2026",
-    "country": "Zambia",
-    "city": "Lusaka",
-    "category": "health",
-    "severity": 5,
-    "confidence": "A1",
-    "time": "2026-12-31T13:23:42+00:00"
-   },
-   {
-    "id": "0a2bfdba21af",
-    "title": "Aid agencies in Burundi struggle to provide for new wave of refugees from South Kivu",
-    "country": "Burundi",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2027-01-01T06:08:41+00:00"
-   },
-   {
-    "id": "6c7c81d2f69d",
-    "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
-    "country": "DRC",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-31T23:45:46+00:00"
-   },
-   {
-    "id": "e9d6d604e289",
-    "title": "Green forest fire notification in Ghana, Burkina Faso",
-    "country": "Ghana",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-31T20:07:29+00:00"
-   },
-   {
-    "id": "728922f5b68a",
-    "title": "WFP Togo Country Brief December 2026",
-    "country": "Togo",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-31T11:14:33+00:00"
-   }
-  ],
-  "Central Asia": [
-   {
-    "id": "f232e6cb577e",
-    "title": "Middle East respiratory syndrome (MERS) - China",
-    "country": "Kazakhstan",
-    "city": null,
-    "category": "health",
-    "severity": 5,
-    "confidence": "A1",
-    "time": "2026-12-31T12:03:06+00:00"
    }
   ],
   "Eastern Europe": [
@@ -142,14 +58,54 @@
     "time": "2026-12-31T16:05:31+00:00"
    },
    {
-    "id": "615f444ddb3c",
-    "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-    "country": "Russia",
-    "city": "Moscow",
+    "id": "80edb3fc9f79",
+    "title": "Ukraine reports six civilians killed during new year truce with Russia",
+    "country": "Ukraine",
+    "city": "Kyiv",
     "category": "conflict",
     "severity": 3,
     "confidence": "B1",
-    "time": "2026-12-31T09:56:52+00:00"
+    "time": "2027-01-01T10:43:59+00:00"
+   },
+   {
+    "id": "8201c6608df8",
+    "title": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
+    "country": "Russia",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2027-01-01T12:52:59+00:00"
+   },
+   {
+    "id": "b3d63841441c",
+    "title": "General Staff: Russia has lost 1,715,836 troops in Ukraine since Feb. 24, 2022",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2027-01-01T11:29:26+00:00"
+   },
+   {
+    "id": "9441e78fe1fd",
+    "title": "Moscow violates New Year ceasefire over 5,000 times as Russian attacks kill at least 6, injure 15 across Ukraine over past day",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2027-01-01T09:48:54+00:00"
+   },
+   {
+    "id": "67abbc7794e4",
+    "title": "15 injured since ceasefire began on December 30, Kyiv says",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2027-01-01T09:26:15+00:00"
    },
    {
     "id": "ab20ab578816",
@@ -170,225 +126,29 @@
     "severity": 3,
     "confidence": "C4",
     "time": "2027-01-01T03:09:51+00:00"
-   },
-   {
-    "id": "cb364635dc10",
-    "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-31T22:45:18+00:00"
-   },
-   {
-    "id": "b8aa55994855",
-    "title": "Russian FPV drone kills 33-year-old civic activist fighting on Ukraine's front line",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-31T17:35:51+00:00"
-   },
-   {
-    "id": "bad633a76e34",
-    "title": "Russia loses nearly 100,000 more troops in 2026 than in 2025, military says",
-    "country": "Russia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-31T15:58:45+00:00"
-   },
-   {
-    "id": "99754f8eb51c",
-    "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-    "country": "Russia",
-    "city": "Moscow",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-31T15:55:50+00:00"
-   }
-  ],
-  "Oceania": [
-   {
-    "id": "966855ada380",
-    "title": "Australian military was authorised to shoot down hijacked planes at 2006 Commonwealth Games, cabinet papers reveal",
-    "country": "Australia",
-    "city": "Melbourne",
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-31T13:05:52+00:00"
-   },
-   {
-    "id": "9099d7c6b9d7",
-    "title": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
-    "country": "Australia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-31T13:05:51+00:00"
-   },
-   {
-    "id": "4cbf1a883f13",
-    "title": "Howard government considered forcing Queensland to introduce daylight saving, cabinet papers show",
-    "country": "Australia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-31T13:05:50+00:00"
-   },
-   {
-    "id": "bbbfabcf52d3",
-    "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
-    "country": "Australia",
-    "city": null,
-    "category": "cyber",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2027-01-01T04:54:27+00:00"
-   },
-   {
-    "id": "2192d320e66e",
-    "title": "M4.8 earthquake, 92 km SSE of Lakatoro, Vanuatu",
-    "country": "Vanuatu",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-31T22:47:42.370000+00:00"
-   }
-  ],
-  "North America": [
-   {
-    "id": "227fbc87fa3f",
-    "title": "Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash",
-    "country": "United States",
-    "city": "New York",
-    "category": "terrorism",
-    "severity": 4,
-    "confidence": "B3",
-    "time": "2026-12-31T13:05:51+00:00"
-   },
-   {
-    "id": "a65740107dfd",
-    "title": "Potentially catastrophic new year storm bears down on California",
-    "country": "United States",
-    "city": "Los Angeles",
-    "category": "hazard",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2027-01-01T01:10:05+00:00"
-   },
-   {
-    "id": "c49d9ad10f52",
-    "title": "Iran 'loaded, locked' as Trump reportedly mulls new strikes",
-    "country": "United States",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-31T14:47:30+00:00"
-   },
-   {
-    "id": "25eddbe7fd7d",
-    "title": "Lebanon: Statement attributable to the Spokesperson for the Secretary-General – on the conclusion of UNIFIL’s mandate",
-    "country": "United States",
-    "city": "New York",
-    "category": "unrest",
-    "severity": 3,
-    "confidence": "A1",
-    "time": "2026-12-31T12:36:22+00:00"
-   }
-  ],
-  "Middle East & N. Africa": [
-   {
-    "id": "754a45435461",
-    "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-    "country": "Sudan",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B2",
-    "time": "2026-12-31T10:52:37+00:00"
-   },
-   {
-    "id": "33e491d1d670",
-    "title": "Saudi - led coalition says Houthi missile , drones intercepted",
-    "country": "Saudi Arabia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2027-01-01T04:00:00+00:00"
-   },
-   {
-    "id": "81ca2eaab6df",
-    "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
-    "country": "Iran",
-    "city": "Tehran",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-31T11:43:09+00:00"
-   },
-   {
-    "id": "7412733781f4",
-    "title": "Turkiye expects return to F-35 programme after removal of S-400s",
-    "country": "Turkey",
-    "city": "Ankara",
-    "category": "political",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-31T11:29:04+00:00"
-   },
-   {
-    "id": "0df2f13e48d4",
-    "title": "What next after UNIFIL? UN peacekeepers begin withdrawing from southern Lebanon",
-    "country": "Lebanon",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-31T08:55:37+00:00"
-   },
-   {
-    "id": "26795eac985c",
-    "title": "Palestine",
-    "country": "Palestine",
-    "city": null,
-    "category": "advisory",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-31T16:28:53+00:00"
-   },
-   {
-    "id": "4628c052b82d",
-    "title": "Israel",
-    "country": "Israel",
-    "city": null,
-    "category": "advisory",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2026-12-31T16:27:46+00:00"
-   },
-   {
-    "id": "e6fdb57d753b",
-    "title": "Palestinian-American goes on hunger strike in Israeli detention",
-    "country": "Israel",
-    "city": "Jerusalem",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2026-12-31T13:24:24+00:00"
    }
   ],
   "Latin America & Caribbean": [
+   {
+    "id": "d1d4dd015a9a",
+    "title": "Trump raises Castro family on Cuba",
+    "country": "Cuba",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2027-01-01T13:03:19+00:00"
+   },
+   {
+    "id": "5e4ef46b65c7",
+    "title": "Burkina Faso activists express solidarity with Cuba following US military strikes",
+    "country": "Cuba",
+    "city": "Havana",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2027-01-01T09:53:27+00:00"
+   },
    {
     "id": "8b916f552040",
     "title": "The year ahead: What the world can expect in 2027",
@@ -448,29 +208,19 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2026-12-31T15:46:00+00:00"
-   },
-   {
-    "id": "d12ddfe92f71",
-    "title": "US intelligence contradicts Trump's justification for Cuba strikes",
-    "country": "Cuba",
-    "city": "Havana",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-31T14:52:45+00:00"
-   },
-   {
-    "id": "380b58185bc7",
-    "title": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
-    "country": "Cuba",
-    "city": "Havana",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2026-12-31T11:56:18+00:00"
    }
   ],
   "East & SE Asia": [
+   {
+    "id": "d725a32bd56e",
+    "title": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
+    "country": "Indonesia",
+    "city": null,
+    "category": "hazard",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2027-01-01T11:50:58+00:00"
+   },
    {
     "id": "d7c8f8a5cde0",
     "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
@@ -482,14 +232,150 @@
     "time": "2027-01-01T02:47:11+00:00"
    },
    {
-    "id": "ac8a179dfd2e",
-    "title": "M5.1 earthquake, 248 km ESE of Biak, Indonesia",
+    "id": "498eb0cdecaf",
+    "title": "M4.5 earthquake, 297 km ESE of Katobu, Indonesia",
     "country": "Indonesia",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-31T11:37:04.620000+00:00"
+    "time": "2027-01-01T07:57:01.222000+00:00"
+   }
+  ],
+  "Middle East & N. Africa": [
+   {
+    "id": "c8508185cf75",
+    "title": "Unifil begins final year in Lebanon",
+    "country": "Lebanon",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2027-01-01T09:28:48+00:00"
+   },
+   {
+    "id": "33e491d1d670",
+    "title": "Saudi - led coalition says Houthi missile , drones intercepted",
+    "country": "Saudi Arabia",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2027-01-01T04:00:00+00:00"
+   },
+   {
+    "id": "c1a75c1887d6",
+    "title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
+    "country": "Lebanon",
+    "city": "Beirut",
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2027-01-01T14:47:35+00:00"
+   },
+   {
+    "id": "26795eac985c",
+    "title": "Palestine",
+    "country": "Palestine",
+    "city": null,
+    "category": "advisory",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-31T16:28:53+00:00"
+   },
+   {
+    "id": "4628c052b82d",
+    "title": "Israel",
+    "country": "Israel",
+    "city": null,
+    "category": "advisory",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-31T16:27:46+00:00"
+   }
+  ],
+  "Sub-Saharan Africa": [
+   {
+    "id": "0a2bfdba21af",
+    "title": "Aid agencies in Burundi struggle to provide for new wave of refugees from South Kivu",
+    "country": "Burundi",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2027-01-01T06:08:41+00:00"
+   },
+   {
+    "id": "6c7c81d2f69d",
+    "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+    "country": "DRC",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2026-12-31T23:45:46+00:00"
+   },
+   {
+    "id": "47f6c23aad4a",
+    "title": "Green forest fire notification in Central African Republic, Democratic Republic of the Congo",
+    "country": "CAR",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2027-01-01T12:11:47+00:00"
+   },
+   {
+    "id": "32b9fe284f3d",
+    "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+    "country": "DRC",
+    "city": null,
+    "category": "health",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2027-01-01T10:45:20+00:00"
+   },
+   {
+    "id": "00bbfe436665",
+    "title": "Somalia holds football final under tight security after death of player",
+    "country": "Somalia",
+    "city": null,
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "C4",
+    "time": "2027-01-01T10:42:49+00:00"
+   },
+   {
+    "id": "e9d6d604e289",
+    "title": "Green forest fire notification in Ghana, Burkina Faso",
+    "country": "Ghana",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-31T20:07:29+00:00"
+   }
+  ],
+  "North America": [
+   {
+    "id": "a65740107dfd",
+    "title": "Potentially catastrophic new year storm bears down on California",
+    "country": "United States",
+    "city": "Los Angeles",
+    "category": "hazard",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2027-01-01T01:10:05+00:00"
+   },
+   {
+    "id": "978fdda5520a",
+    "title": "Powerful storm batters California",
+    "country": "United States",
+    "city": "Los Angeles",
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2027-01-01T13:06:55+00:00"
    }
   ],
   "Western Europe": [
@@ -514,14 +400,14 @@
     "time": "2026-12-31T16:26:03+00:00"
    },
    {
-    "id": "6d88bb08b2ad",
-    "title": "Households warned energy bills will not drop much in April due to cost of grid upgrades",
-    "country": "United Kingdom",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
+    "id": "fe83a955961c",
+    "title": "New Year protests erupt in Berlin over house evictions",
+    "country": "Germany",
+    "city": "Berlin",
+    "category": "unrest",
+    "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-31T09:14:13+00:00"
+    "time": "2027-01-01T09:57:56+00:00"
    },
    {
     "id": "a24a6099d392",
@@ -542,16 +428,38 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2026-12-31T16:06:17+00:00"
-   },
+   }
+  ],
+  "Oceania": [
    {
-    "id": "20cea63cd0a6",
-    "title": "M4.7 earthquake, 73 km SW of Lixoúri, Greece",
-    "country": "Greece",
+    "id": "0a8cc0f824f8",
+    "title": "M4.6 earthquake, 257 km WNW of Houma, Tonga",
+    "country": "Tonga",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-31T13:02:45.928000+00:00"
+    "time": "2027-01-01T08:21:52.777000+00:00"
+   },
+   {
+    "id": "bbbfabcf52d3",
+    "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
+    "country": "Australia",
+    "city": null,
+    "category": "cyber",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2027-01-01T04:54:27+00:00"
+   },
+   {
+    "id": "2192d320e66e",
+    "title": "M4.8 earthquake, 92 km SSE of Lakatoro, Vanuatu",
+    "country": "Vanuatu",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2026-12-31T22:47:42.370000+00:00"
    }
   ]
  }
