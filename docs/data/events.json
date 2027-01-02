@@ -1,7 +1,7 @@
 {
- "generated": "2027-01-02T02:27:11.633479+00:00",
+ "generated": "2027-01-02T09:30:07.267810+00:00",
  "sample": false,
- "count": 430,
+ "count": 433,
  "events": [
   {
    "title": "Bahrain - Level 4: Do Not Travel",
@@ -648,6 +648,34 @@
    "watch": []
   },
   {
+   "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+   "summary": "",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+   "time": "2027-01-02T02:33:52+00:00",
+   "tier": "B",
+   "category": "political",
+   "country": "Myanmar",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 4,
+   "sources": [
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2027-01-02T09:30:07.267810+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "8bf3716d3763",
+   "flag": "🇲🇲",
+   "region": "East & SE Asia",
+   "baseline": 4.79,
+   "watch": []
+  },
+  {
    "title": "Iran",
    "summary": "Updated information that UK staff have been temporarily withdrawn from Iran due to the security situation. Our embassy continues to operate remotely. We continue to advise against all travel to Iran. ('Warnings and insurance' page)",
    "url": "https://www.gov.uk/foreign-travel-advice/iran",
@@ -1068,34 +1096,6 @@
    "watch": []
   },
   {
-   "title": "Court sentences man to 15 years in prison for attempting to coordinate Russian strikes on military targets in Rivne",
-   "summary": "",
-   "url": "https://kyivindependent.com/court-sentences-man-to-15-years-in-prison-for-attempting-to-coordinate-russian-strikes-on-military-targets-in-rivne/",
-   "time": "2026-12-30T04:53:48+00:00",
-   "tier": "C",
-   "category": "conflict",
-   "country": "Russia",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 4,
-   "sources": [
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/court-sentences-man-to-15-years-in-prison-for-attempting-to-coordinate-russian-strikes-on-military-targets-in-rivne/",
-     "tier": "C"
-    }
-   ],
-   "first_seen": "2026-12-30T09:46:46.598942+00:00",
-   "confidence": "C4",
-   "corroboration": 1,
-   "id": "b5d918562b28",
-   "flag": "🇷🇺",
-   "region": "Eastern Europe",
-   "baseline": 4.39,
-   "watch": []
-  },
-  {
    "title": "Terror in Zaporizhzhia: As battlefield gains stall, Russia turns to destroying a city the size of Detroit",
    "summary": "",
    "url": "https://kyivindependent.com/why-russia-is-set-on-destroying-zaporizhzhia-a-ukrainian-city-the-size-of-detroit/",
@@ -1406,6 +1406,286 @@
    ]
   },
   {
+   "title": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of attacks – live",
+   "summary": "",
+   "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+   "time": "2027-01-02T09:14:06+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Iran",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2027-01-02T09:30:07.267810+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "627e64af7f2e",
+   "flag": "🇮🇷",
+   "region": "Middle East & N. Africa",
+   "baseline": 4.58,
+   "watch": []
+  },
+  {
+   "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+   "summary": "",
+   "url": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+   "time": "2027-01-02T09:01:35+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Cuba",
+   "city": "Havana",
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2027-01-02T09:30:07.267810+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "80c5518fd7f1",
+   "flag": "🇨🇺",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.14,
+   "watch": []
+  },
+  {
+   "title": "Russia kills 3, injures over 20 in Ukraine over past day despite New Year's ceasefire",
+   "summary": "",
+   "url": "https://kyivindependent.com/russia-kills-3-injures-over-20-in-ukraine-over-past-day-despite-new-years-ceasefire/",
+   "time": "2027-01-02T08:38:34+00:00",
+   "tier": "C",
+   "category": "conflict",
+   "country": "Ukraine",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-kills-3-injures-over-20-in-ukraine-over-past-day-despite-new-years-ceasefire/",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2027-01-02T09:30:07.267810+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "c59aff1065c9",
+   "flag": "🇺🇦",
+   "region": "Eastern Europe",
+   "baseline": 3.63,
+   "watch": []
+  },
+  {
+   "title": "General Staff: Russia has lost 1,716,529 troops in Ukraine since Feb. 24, 2022",
+   "summary": "",
+   "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-716-529-troops-in-ukraine-since-feb-24-2022/",
+   "time": "2027-01-02T07:10:47+00:00",
+   "tier": "C",
+   "category": "conflict",
+   "country": "Ukraine",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-716-529-troops-in-ukraine-since-feb-24-2022/",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2027-01-02T09:30:07.267810+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "e48ceb1398d5",
+   "flag": "🇺🇦",
+   "region": "Eastern Europe",
+   "baseline": 3.63,
+   "watch": []
+  },
+  {
+   "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+   "summary": "",
+   "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+   "time": "2027-01-02T06:53:12+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Iran",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2027-01-02T09:30:07.267810+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "48fc2093195d",
+   "flag": "🇮🇷",
+   "region": "Middle East & N. Africa",
+   "baseline": 4.58,
+   "watch": []
+  },
+  {
+   "title": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
+   "summary": "",
+   "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+   "time": "2027-01-02T06:48:47+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Iran",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2027-01-02T09:30:07.267810+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "dbc2d653acd5",
+   "flag": "🇮🇷",
+   "region": "Middle East & N. Africa",
+   "baseline": 4.58,
+   "watch": []
+  },
+  {
+   "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+   "summary": "",
+   "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+   "time": "2027-01-02T06:01:22+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Cuba",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2027-01-02T09:30:07.267810+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "7bd5c89ab645",
+   "flag": "🇨🇺",
+   "region": "Latin America & Caribbean",
+   "baseline": 3.14,
+   "watch": []
+  },
+  {
+   "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+   "summary": "",
+   "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+   "time": "2027-01-02T06:01:19+00:00",
+   "tier": "B",
+   "category": "political",
+   "country": "Iran",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2027-01-02T09:30:07.267810+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "00aeb7f21056",
+   "flag": "🇮🇷",
+   "region": "Middle East & N. Africa",
+   "baseline": 4.58,
+   "watch": []
+  },
+  {
+   "title": "New Year passes without mass Russian attack, despite Moscow's 9,775 ceasefire violations, military says",
+   "summary": "",
+   "url": "https://kyivindependent.com/new-year-passes-without-mass-russian-attack-despite-moscows-9-775-ceasefire-violations-military-says/",
+   "time": "2027-01-02T05:08:41+00:00",
+   "tier": "C",
+   "category": "conflict",
+   "country": "Russia",
+   "city": "Moscow",
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/new-year-passes-without-mass-russian-attack-despite-moscows-9-775-ceasefire-violations-military-says/",
+     "tier": "C"
+    }
+   ],
+   "first_seen": "2027-01-02T09:30:07.267810+00:00",
+   "confidence": "C4",
+   "corroboration": 1,
+   "id": "1168ca4b7f4e",
+   "flag": "🇷🇺",
+   "region": "Eastern Europe",
+   "baseline": 4.39,
+   "watch": []
+  },
+  {
+   "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+   "summary": "",
+   "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+   "time": "2027-01-02T02:24:40+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Iran",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2027-01-02T09:30:07.267810+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "913d3ed66daa",
+   "flag": "🇮🇷",
+   "region": "Middle East & N. Africa",
+   "baseline": 4.58,
+   "watch": []
+  },
+  {
    "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
    "summary": "",
    "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
@@ -1428,6 +1708,39 @@
    "confidence": "B3",
    "corroboration": 1,
    "id": "2702cf013b63",
+   "flag": "🇮🇷",
+   "region": "Middle East & N. Africa",
+   "baseline": 4.58,
+   "watch": []
+  },
+  {
+   "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+   "summary": "",
+   "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+   "time": "2027-01-02T02:14:50+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Iran",
+   "city": "Tehran",
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+     "tier": "B"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2027-01-02T09:30:07.267810+00:00",
+   "confidence": "B2",
+   "corroboration": 2,
+   "id": "ea3a480f4c19",
    "flag": "🇮🇷",
    "region": "Middle East & N. Africa",
    "baseline": 4.58,
@@ -2499,6 +2812,34 @@
    "flag": "🇨🇺",
    "region": "Latin America & Caribbean",
    "baseline": 3.14,
+   "watch": []
+  },
+  {
+   "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+   "summary": "",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "time": "2026-12-31T20:15:31+00:00",
+   "tier": "B",
+   "category": "conflict",
+   "country": "Russia",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 3,
+   "sources": [
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2027-01-02T09:30:07.267810+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "a508dc5a9f4c",
+   "flag": "🇷🇺",
+   "region": "Eastern Europe",
+   "baseline": 4.39,
    "watch": []
   },
   {
@@ -4668,174 +5009,6 @@
    "watch": []
   },
   {
-   "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
-   "summary": "",
-   "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
-   "time": "2026-12-30T09:10:03+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "Ukraine",
-   "city": "Kyiv",
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-30T09:46:46.598942+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "d735b3dcfaf4",
-   "flag": "🇺🇦",
-   "region": "Eastern Europe",
-   "baseline": 3.63,
-   "watch": []
-  },
-  {
-   "title": "Turkiye says Russian-made S-400 missile systems have left the country",
-   "summary": "",
-   "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
-   "time": "2026-12-30T08:06:36+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "Turkey",
-   "city": "Ankara",
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-30T09:46:46.598942+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "2636d1dd7c7e",
-   "flag": "🇹🇷",
-   "region": "Middle East & N. Africa",
-   "baseline": 2.78,
-   "watch": []
-  },
-  {
-   "title": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
-   "summary": "",
-   "url": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert",
-   "time": "2026-12-30T08:00:13+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "United States",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "The Guardian World",
-     "url": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-30T09:46:46.598942+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "d42cade36365",
-   "flag": "🇺🇸",
-   "region": "North America",
-   "baseline": 1.97,
-   "watch": []
-  },
-  {
-   "title": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
-   "summary": "",
-   "url": "https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss",
-   "time": "2026-12-30T07:24:08+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "Palestine",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-30T09:46:46.598942+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "756d895cf51b",
-   "flag": "🇵🇸",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.42,
-   "watch": []
-  },
-  {
-   "title": "General Staff: Russia has lost 1,713,144 troops in Ukraine since Feb. 24, 2022",
-   "summary": "",
-   "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-713-144-troops-in-ukraine-since-feb-24-2022/",
-   "time": "2026-12-30T07:23:12+00:00",
-   "tier": "C",
-   "category": "conflict",
-   "country": "Ukraine",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-713-144-troops-in-ukraine-since-feb-24-2022/",
-     "tier": "C"
-    }
-   ],
-   "first_seen": "2026-12-30T09:46:46.598942+00:00",
-   "confidence": "C4",
-   "corroboration": 1,
-   "id": "128327f9fab0",
-   "flag": "🇺🇦",
-   "region": "Eastern Europe",
-   "baseline": 3.63,
-   "watch": []
-  },
-  {
-   "title": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
-   "summary": "",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
-   "time": "2026-12-30T05:30:00+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "Cuba",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-30T09:46:46.598942+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "7a7be25989d1",
-   "flag": "🇨🇺",
-   "region": "Latin America & Caribbean",
-   "baseline": 3.14,
-   "watch": []
-  },
-  {
    "title": "Russia's Arctic LNG fleet is empty with nowhere to go days before EU ban",
    "summary": "",
    "url": "https://kyivindependent.com/russias-arctic-lng-fleet-is-empty-with-nowhere-to-go-days-before-eu-ban/",
@@ -4861,62 +5034,6 @@
    "flag": "🇷🇺",
    "region": "Eastern Europe",
    "baseline": 4.39,
-   "watch": []
-  },
-  {
-   "title": "Live: Trump says Washington is having 'extremely good talks' with Cuba",
-   "summary": "",
-   "url": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba",
-   "time": "2026-12-30T03:20:20+00:00",
-   "tier": "B",
-   "category": "conflict",
-   "country": "United States",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-30T09:46:46.598942+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "4ef507b30f43",
-   "flag": "🇺🇸",
-   "region": "North America",
-   "baseline": 1.97,
-   "watch": []
-  },
-  {
-   "title": "Yemen: ICRC delivers urgent medical supplies to Taiz, calls for sustained humanitarian access [EN/AR/DE/RU/ZH]",
-   "summary": "Country: Yemen Source: International Committee of the Red Cross Please refer to the attached files. Taiz, Yemen (ICRC) – The International Committee of the Red Cross (ICRC) today delivered essential medical supplies, including surgical materials, to Taiz city to help three hospitals and nine other health-care facilities address acute shortages. This is the second ICRC medical shipment to reach Tai",
-   "url": "https://reliefweb.int/report/yemen/yemen-icrc-delivers-urgent-medical-supplies-taiz-calls-sustained-humanitarian-access-enarderuzh",
-   "time": "2026-12-30T02:43:45+00:00",
-   "tier": "A",
-   "category": "conflict",
-   "country": "Switzerland",
-   "city": "Geneva",
-   "lat": null,
-   "lon": null,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "ReliefWeb updates",
-     "url": "https://reliefweb.int/report/yemen/yemen-icrc-delivers-urgent-medical-supplies-taiz-calls-sustained-humanitarian-access-enarderuzh",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-30T09:46:46.598942+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "7559a4743f3f",
-   "flag": "🇨🇭",
-   "region": "Western Europe",
-   "baseline": 1.0,
    "watch": []
   },
   {
@@ -5060,34 +5177,6 @@
    "watch": []
   },
   {
-   "title": "M5.6 earthquake, 295 km E of Levuka, Fiji",
-   "summary": "Depth 619 km. Alert: green.",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8z1",
-   "time": "2026-12-28T07:08:44.591000+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Fiji",
-   "city": null,
-   "lat": -17.9939,
-   "lon": -177.8961,
-   "severity": 3,
-   "sources": [
-    {
-     "name": "USGS earthquakes M4.5+",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8z1",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-28T14:17:44.673836+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "489581d7320a",
-   "flag": "🇫🇯",
-   "region": "Oceania",
-   "baseline": 2.12,
-   "watch": []
-  },
-  {
    "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
    "summary": "",
    "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
@@ -5225,6 +5314,146 @@
    "flag": "🇲🇿",
    "region": "Sub-Saharan Africa",
    "baseline": 3.83,
+   "watch": []
+  },
+  {
+   "title": "M4.9 earthquake, 13 km W of Pataypampa, Peru",
+   "summary": "Depth 94 km. Alert: none.",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9v6",
+   "time": "2027-01-02T08:59:41.927000+00:00",
+   "tier": "A",
+   "category": "hazard",
+   "country": "Peru",
+   "city": null,
+   "lat": -14.1954,
+   "lon": -72.7933,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "USGS earthquakes M4.5+",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9v6",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2027-01-02T09:30:07.267810+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "48e6e6605933",
+   "flag": "🇵🇪",
+   "region": "Latin America & Caribbean",
+   "baseline": 2.89,
+   "watch": []
+  },
+  {
+   "title": "Photos: Iranians rally against new wave of US and Israeli strikes",
+   "summary": "",
+   "url": "https://www.aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran?traffic_source=rss",
+   "time": "2027-01-02T08:57:50+00:00",
+   "tier": "B",
+   "category": "unrest",
+   "country": "Iran",
+   "city": "Tehran",
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran?traffic_source=rss",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2027-01-02T09:30:07.267810+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "e1f414dbdda3",
+   "flag": "🇮🇷",
+   "region": "Middle East & N. Africa",
+   "baseline": 4.58,
+   "watch": []
+  },
+  {
+   "title": "M4.6 earthquake, 203 km S of Burica, Panama",
+   "summary": "Depth 10 km. Alert: none.",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ue",
+   "time": "2027-01-02T05:03:53.849000+00:00",
+   "tier": "A",
+   "category": "hazard",
+   "country": "Panama",
+   "city": null,
+   "lat": 6.1973,
+   "lon": -82.7056,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "USGS earthquakes M4.5+",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ue",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2027-01-02T09:30:07.267810+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "d9a104c401e3",
+   "flag": "🇵🇦",
+   "region": "Latin America & Caribbean",
+   "baseline": 2.22,
+   "watch": []
+  },
+  {
+   "title": "Perth temperature exceeds 44C as extreme heatwave grips WA and northern Australia",
+   "summary": "",
+   "url": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
+   "time": "2027-01-02T04:42:53+00:00",
+   "tier": "B",
+   "category": "hazard",
+   "country": "Australia",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2027-01-02T09:30:07.267810+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "a1317a593328",
+   "flag": "🇦🇺",
+   "region": "Oceania",
+   "baseline": 1.05,
+   "watch": []
+  },
+  {
+   "title": "M5.1 earthquake, Southwest Indian Ridge",
+   "summary": "Depth 10 km. Alert: none.",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9uc",
+   "time": "2027-01-02T04:35:58.015000+00:00",
+   "tier": "A",
+   "category": "hazard",
+   "country": "India",
+   "city": null,
+   "lat": -31.2736,
+   "lon": 58.4697,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "USGS earthquakes M4.5+",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9uc",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2027-01-02T09:30:07.267810+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "96622ea898d2",
+   "flag": "🇮🇳",
+   "region": "South Asia",
+   "baseline": 2.54,
    "watch": []
   },
   {
@@ -5505,6 +5734,34 @@
    "flag": "🇺🇬",
    "region": "Sub-Saharan Africa",
    "baseline": 3.45,
+   "watch": []
+  },
+  {
+   "title": "Green forest fire notification in Ghana",
+   "summary": "On 24/12/2026, a forest fire started in Ghana, until 02/01/2027.",
+   "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034842",
+   "time": "2027-01-02T00:03:22+00:00",
+   "tier": "A",
+   "category": "hazard",
+   "country": "Ghana",
+   "city": null,
+   "lat": -18.042045134783105,
+   "lon": 125.47340216415472,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "GDACS disaster alerts",
+     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034842",
+     "tier": "A"
+    }
+   ],
+   "first_seen": "2027-01-02T09:30:07.267810+00:00",
+   "confidence": "A1",
+   "corroboration": 1,
+   "id": "11be3998a59d",
+   "flag": "🇬🇭",
+   "region": "Sub-Saharan Africa",
+   "baseline": 2.36,
    "watch": []
   },
   {
@@ -5869,6 +6126,34 @@
    "flag": "🇷🇺",
    "region": "Eastern Europe",
    "baseline": 4.39,
+   "watch": []
+  },
+  {
+   "title": "California starts new year drenched by powerful winter storm",
+   "summary": "",
+   "url": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
+   "time": "2027-01-01T19:29:08+00:00",
+   "tier": "B",
+   "category": "hazard",
+   "country": "United States",
+   "city": "Los Angeles",
+   "lat": null,
+   "lon": null,
+   "severity": 2,
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
+     "tier": "B"
+    }
+   ],
+   "first_seen": "2027-01-02T09:30:07.267810+00:00",
+   "confidence": "B3",
+   "corroboration": 1,
+   "id": "ee749017ee42",
+   "flag": "🇺🇸",
+   "region": "North America",
+   "baseline": 1.97,
    "watch": []
   },
   {
@@ -6915,36 +7200,6 @@
    "watch": []
   },
   {
-   "title": "Hezbollah protesters block roads near Lebanon’s central bank",
-   "summary": "",
-   "url": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
-   "time": "2026-12-31T08:36:54+00:00",
-   "tier": "B",
-   "category": "unrest",
-   "country": "Lebanon",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-31T11:27:47.466097+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "350a2524409c",
-   "flag": "🇱🇧",
-   "region": "Middle East & N. Africa",
-   "baseline": 4.29,
-   "watch": [
-    "Field staff, Lebanon"
-   ]
-  },
-  {
    "title": "M4.7 earthquake, 23 km ESE of Flor de Cacao, Mexico",
    "summary": "Depth 10 km. Alert: none.",
    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9k0",
@@ -7138,34 +7393,6 @@
    "flag": "🇸🇴",
    "region": "Sub-Saharan Africa",
    "baseline": 4.77,
-   "watch": []
-  },
-  {
-   "title": "Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule",
-   "summary": "",
-   "url": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
-   "time": "2026-12-31T02:33:12+00:00",
-   "tier": "B",
-   "category": "unrest",
-   "country": "Indonesia",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-31T03:27:12.050339+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "d1753fb2ceb6",
-   "flag": "🇮🇩",
-   "region": "East & SE Asia",
-   "baseline": 2.51,
    "watch": []
   },
   {
@@ -8034,34 +8261,6 @@
    "flag": "🇵🇸",
    "region": "Middle East & N. Africa",
    "baseline": 4.42,
-   "watch": []
-  },
-  {
-   "title": "France's National Assembly website down after cyberattack",
-   "summary": "",
-   "url": "https://www.france24.com/en/france/20261230-france-s-national-assembly-website-down-after-cyberattack",
-   "time": "2026-12-30T09:08:05+00:00",
-   "tier": "B",
-   "category": "cyber",
-   "country": "France",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/france/20261230-france-s-national-assembly-website-down-after-cyberattack",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-30T09:46:46.598942+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "e0e8c345a21d",
-   "flag": "🇫🇷",
-   "region": "Western Europe",
-   "baseline": 1.39,
    "watch": []
   },
   {
@@ -9490,90 +9689,6 @@
    "flag": "🇬🇷",
    "region": "Western Europe",
    "baseline": 1.65,
-   "watch": []
-  },
-  {
-   "title": "Political earthquake: Serbia elects student-backed professor as president",
-   "summary": "",
-   "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
-   "time": "2026-12-28T07:51:47+00:00",
-   "tier": "B",
-   "category": "hazard",
-   "country": "Serbia",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
-     "tier": "B"
-    }
-   ],
-   "first_seen": "2026-12-28T14:17:44.673836+00:00",
-   "confidence": "B3",
-   "corroboration": 1,
-   "id": "e0a08b7be4ba",
-   "flag": "🇷🇸",
-   "region": "Eastern Europe",
-   "baseline": 2.13,
-   "watch": []
-  },
-  {
-   "title": "Green earthquake (Magnitude 5.6M, Depth:618.708km) in Fiji 28/12/2026 07:08 UTC, 2 thousand in 100km.",
-   "summary": "On 12/28/2026 7:08:44 AM, an earthquake occurred in Fiji potentially affecting 2 thousand in 100km. The earthquake had Magnitude 5.6M, Depth:618.708km.",
-   "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584752",
-   "time": "2026-12-28T07:25:32+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Fiji",
-   "city": null,
-   "lat": -17.9939,
-   "lon": -177.8961,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "GDACS disaster alerts",
-     "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584752",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-28T14:17:44.673836+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "d66a885e602e",
-   "flag": "🇫🇯",
-   "region": "Oceania",
-   "baseline": 2.12,
-   "watch": []
-  },
-  {
-   "title": "M4.5 earthquake, 27 km NNW of Coquimbo, Chile",
-   "summary": "Depth 50 km. Alert: none.",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8z2",
-   "time": "2026-12-28T07:21:05.135000+00:00",
-   "tier": "A",
-   "category": "hazard",
-   "country": "Chile",
-   "city": null,
-   "lat": -29.7404,
-   "lon": -71.4942,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "USGS earthquakes M4.5+",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8z2",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-28T14:17:44.673836+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "7de9cf559660",
-   "flag": "🇨🇱",
-   "region": "Latin America & Caribbean",
-   "baseline": 1.62,
    "watch": []
   },
   {
@@ -12322,34 +12437,6 @@
    "flag": "🇨🇫",
    "region": "Sub-Saharan Africa",
    "baseline": 4.61,
-   "watch": []
-  },
-  {
-   "title": "Indonesia",
-   "summary": "Reports of protests and travel disruption in the Papua region (Warnings and insurance)",
-   "url": "https://www.gov.uk/foreign-travel-advice/indonesia",
-   "time": "2026-12-03T05:55:56+00:00",
-   "tier": "A",
-   "category": "advisory",
-   "country": "Indonesia",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "severity": 2,
-   "sources": [
-    {
-     "name": "UK FCDO travel advice updates",
-     "url": "https://www.gov.uk/foreign-travel-advice/indonesia",
-     "tier": "A"
-    }
-   ],
-   "first_seen": "2026-12-03T10:41:17.206857+00:00",
-   "confidence": "A1",
-   "corroboration": 1,
-   "id": "d1d39cff0926",
-   "flag": "🇮🇩",
-   "region": "East & SE Asia",
-   "baseline": 2.51,
    "watch": []
   }
  ]

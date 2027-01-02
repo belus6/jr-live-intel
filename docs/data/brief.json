@@ -1,19 +1,70 @@
 {
- "generated": "2027-01-02T02:27:11.633479+00:00",
+ "generated": "2027-01-02T09:30:07.267810+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 40,
-  "3": 31,
-  "4": 1,
+  "2": 41,
+  "3": 33,
+  "4": 2,
   "5": 0
  },
  "watch_hits": [
-  "c8508185cf75",
   "c1a75c1887d6"
  ],
  "regions": {
+  "East & SE Asia": [
+   {
+    "id": "8bf3716d3763",
+    "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+    "country": "Myanmar",
+    "city": null,
+    "category": "political",
+    "severity": 4,
+    "confidence": "B3",
+    "time": "2027-01-02T02:33:52+00:00"
+   },
+   {
+    "id": "e14a17d694b3",
+    "title": "New Year floods and landslides hit Indonesia",
+    "country": "Indonesia",
+    "city": null,
+    "category": "hazard",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2027-01-01T17:11:11+00:00"
+   },
+   {
+    "id": "d725a32bd56e",
+    "title": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
+    "country": "Indonesia",
+    "city": null,
+    "category": "hazard",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2027-01-01T11:50:58+00:00"
+   },
+   {
+    "id": "5615daac4d5e",
+    "title": "M4.9 earthquake, 19 km NNE of Nanxi, China",
+    "country": "China",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2027-01-01T23:45:11.201000+00:00"
+   },
+   {
+    "id": "7acf0f0cb7a3",
+    "title": "M4.9 earthquake, 202 km NW of Oula Xiuma, China",
+    "country": "China",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2027-01-01T21:47:52.440000+00:00"
+   }
+  ],
   "Middle East & N. Africa": [
    {
     "id": "2e448dbca904",
@@ -36,64 +87,64 @@
     "time": "2027-01-02T00:00:00+00:00"
    },
    {
-    "id": "2702cf013b63",
-    "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
+    "id": "ea3a480f4c19",
+    "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+    "country": "Iran",
+    "city": "Tehran",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B2",
+    "time": "2027-01-02T02:14:50+00:00"
+   },
+   {
+    "id": "627e64af7f2e",
+    "title": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of attacks – live",
     "country": "Iran",
     "city": null,
     "category": "conflict",
     "severity": 3,
     "confidence": "B3",
-    "time": "2027-01-02T02:19:19+00:00"
+    "time": "2027-01-02T09:14:06+00:00"
    },
    {
-    "id": "50dd821f8717",
-    "title": "Iran fires missiles after new joint US-Israeli attack",
-    "country": "Israel",
-    "city": "Jerusalem",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2027-01-01T23:14:56+00:00"
-   },
-   {
-    "id": "ff8d68231d10",
-    "title": "DR Congo and rebel alliance agree to month-long ceasefire",
-    "country": "Mauritania",
+    "id": "48fc2093195d",
+    "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+    "country": "Iran",
     "city": null,
     "category": "conflict",
     "severity": 3,
     "confidence": "B3",
-    "time": "2027-01-01T21:31:53+00:00"
+    "time": "2027-01-02T06:53:12+00:00"
    },
    {
-    "id": "206d990aa601",
-    "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
-    "country": "Yemen",
+    "id": "dbc2d653acd5",
+    "title": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
+    "country": "Iran",
     "city": null,
     "category": "conflict",
     "severity": 3,
     "confidence": "B3",
-    "time": "2027-01-01T18:19:04+00:00"
+    "time": "2027-01-02T06:48:47+00:00"
    },
    {
-    "id": "688d45f0a901",
-    "title": "Ethiopians flee border town after deadly bombardments amid Sudan conflict",
-    "country": "Sudan",
+    "id": "00aeb7f21056",
+    "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+    "country": "Iran",
+    "city": null,
+    "category": "political",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2027-01-02T06:01:19+00:00"
+   },
+   {
+    "id": "913d3ed66daa",
+    "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+    "country": "Iran",
     "city": null,
     "category": "conflict",
     "severity": 3,
-    "confidence": "C4",
-    "time": "2027-01-01T17:26:59+00:00"
-   },
-   {
-    "id": "87b598db3b5b",
-    "title": "Sudanese forced to abandon their elderly as they flee fighting in Gedaref",
-    "country": "Sudan",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2027-01-01T16:54:20+00:00"
+    "confidence": "B3",
+    "time": "2027-01-02T02:24:40+00:00"
    }
   ],
   "Eastern Europe": [
@@ -118,14 +169,34 @@
     "time": "2027-01-01T13:26:36+00:00"
    },
    {
-    "id": "fa28b4789e17",
-    "title": "Live: Missile alerts in Kyiv as New Year ceasefire between Ukraine and Russia ends",
+    "id": "c59aff1065c9",
+    "title": "Russia kills 3, injures over 20 in Ukraine over past day despite New Year's ceasefire",
     "country": "Ukraine",
-    "city": "Kyiv",
+    "city": null,
     "category": "conflict",
     "severity": 3,
-    "confidence": "B2",
-    "time": "2027-01-01T06:10:28+00:00"
+    "confidence": "C4",
+    "time": "2027-01-02T08:38:34+00:00"
+   },
+   {
+    "id": "e48ceb1398d5",
+    "title": "General Staff: Russia has lost 1,716,529 troops in Ukraine since Feb. 24, 2022",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2027-01-02T07:10:47+00:00"
+   },
+   {
+    "id": "1168ca4b7f4e",
+    "title": "New Year passes without mass Russian attack, despite Moscow's 9,775 ceasefire violations, military says",
+    "country": "Russia",
+    "city": "Moscow",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "C4",
+    "time": "2027-01-02T05:08:41+00:00"
    },
    {
     "id": "3b3889f091cd",
@@ -156,29 +227,29 @@
     "severity": 3,
     "confidence": "B3",
     "time": "2027-01-01T12:52:59+00:00"
+   }
+  ],
+  "Latin America & Caribbean": [
+   {
+    "id": "80c5518fd7f1",
+    "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+    "country": "Cuba",
+    "city": "Havana",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2027-01-02T09:01:35+00:00"
    },
    {
-    "id": "963f73bd7944",
-    "title": "Six civilians killed in Ukraine truce",
-    "country": "Ukraine",
+    "id": "7bd5c89ab645",
+    "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+    "country": "Cuba",
     "city": null,
     "category": "conflict",
     "severity": 3,
     "confidence": "B3",
-    "time": "2027-01-01T11:44:04+00:00"
+    "time": "2027-01-02T06:01:22+00:00"
    },
-   {
-    "id": "b3d63841441c",
-    "title": "General Staff: Russia has lost 1,715,836 troops in Ukraine since Feb. 24, 2022",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2027-01-01T11:29:26+00:00"
-   }
-  ],
-  "Latin America & Caribbean": [
    {
     "id": "605ad25295d7",
     "title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
@@ -220,44 +291,24 @@
     "time": "2027-01-01T09:53:27+00:00"
    },
    {
-    "id": "8b916f552040",
-    "title": "The year ahead: What the world can expect in 2027",
-    "country": "Venezuela",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2027-01-01T05:00:00+00:00"
-   },
-   {
-    "id": "839a5863d3f7",
-    "title": "M4.5 earthquake, 8 km SSE of Piedecuesta, Colombia",
-    "country": "Colombia",
+    "id": "48e6e6605933",
+    "title": "M4.9 earthquake, 13 km W of Pataypampa, Peru",
+    "country": "Peru",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2027-01-01T21:16:51.422000+00:00"
+    "time": "2027-01-02T08:59:41.927000+00:00"
    },
    {
-    "id": "658127d17b11",
-    "title": "M4.5 earthquake, 9 km N of Coihueco, Chile",
-    "country": "Chile",
+    "id": "d9a104c401e3",
+    "title": "M4.6 earthquake, 203 km S of Burica, Panama",
+    "country": "Panama",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2027-01-01T19:55:14.614000+00:00"
-   },
-   {
-    "id": "03896de40a30",
-    "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
-    "country": "Venezuela",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2027-01-01T19:15:02+00:00"
+    "time": "2027-01-02T05:03:53.849000+00:00"
    }
   ],
   "North America": [
@@ -290,81 +341,83 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2027-01-02T01:07:09+00:00"
+   },
+   {
+    "id": "ee749017ee42",
+    "title": "California starts new year drenched by powerful winter storm",
+    "country": "United States",
+    "city": "Los Angeles",
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2027-01-01T19:29:08+00:00"
    }
   ],
-  "East & SE Asia": [
+  "Oceania": [
    {
-    "id": "e14a17d694b3",
-    "title": "New Year floods and landslides hit Indonesia",
-    "country": "Indonesia",
+    "id": "a1317a593328",
+    "title": "Perth temperature exceeds 44C as extreme heatwave grips WA and northern Australia",
+    "country": "Australia",
     "city": null,
     "category": "hazard",
-    "severity": 3,
+    "severity": 2,
     "confidence": "B3",
-    "time": "2027-01-01T17:11:11+00:00"
+    "time": "2027-01-02T04:42:53+00:00"
    },
    {
-    "id": "d725a32bd56e",
-    "title": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
-    "country": "Indonesia",
+    "id": "242a0597073e",
+    "title": "Perth in line for hottest day of summer as extreme heatwave grips WA and northern Australia",
+    "country": "Australia",
     "city": null,
     "category": "hazard",
-    "severity": 3,
+    "severity": 2,
     "confidence": "B3",
-    "time": "2027-01-01T11:50:58+00:00"
+    "time": "2027-01-02T01:52:09+00:00"
    },
    {
-    "id": "d7c8f8a5cde0",
-    "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
-    "country": "North Korea",
-    "city": "Pyongyang",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2027-01-01T02:47:11+00:00"
-   },
-   {
-    "id": "5615daac4d5e",
-    "title": "M4.9 earthquake, 19 km NNE of Nanxi, China",
-    "country": "China",
+    "id": "c83eab346540",
+    "title": "M5.4 earthquake, 80 km WNW of Kirakira, Solomon Islands",
+    "country": "Solomon Islands",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2027-01-01T23:45:11.201000+00:00"
+    "time": "2027-01-01T22:43:33.385000+00:00"
    },
    {
-    "id": "7acf0f0cb7a3",
-    "title": "M4.9 earthquake, 202 km NW of Oula Xiuma, China",
-    "country": "China",
+    "id": "03eff5d6fd19",
+    "title": "M5.2 earthquake, 117 km SSE of Pangai, Tonga",
+    "country": "Tonga",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2027-01-01T21:47:52.440000+00:00"
+    "time": "2027-01-01T20:35:32.406000+00:00"
    },
    {
-    "id": "498eb0cdecaf",
-    "title": "M4.5 earthquake, 297 km ESE of Katobu, Indonesia",
-    "country": "Indonesia",
+    "id": "e6c3eaa43393",
+    "title": "M4.5 earthquake, south of the Fiji Islands",
+    "country": "Fiji",
     "city": null,
     "category": "hazard",
     "severity": 2,
     "confidence": "A1",
-    "time": "2027-01-01T07:57:01.222000+00:00"
+    "time": "2027-01-01T17:39:09.120000+00:00"
+   }
+  ],
+  "South Asia": [
+   {
+    "id": "96622ea898d2",
+    "title": "M5.1 earthquake, Southwest Indian Ridge",
+    "country": "India",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2027-01-02T04:35:58.015000+00:00"
    }
   ],
   "Sub-Saharan Africa": [
-   {
-    "id": "0a2bfdba21af",
-    "title": "Aid agencies in Burundi struggle to provide for new wave of refugees from South Kivu",
-    "country": "Burundi",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2027-01-01T06:08:41+00:00"
-   },
    {
     "id": "879e2ee27da7",
     "title": "Uganda’s Mount Elgon families fight to keep their land",
@@ -374,6 +427,16 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2027-01-02T00:55:24+00:00"
+   },
+   {
+    "id": "11be3998a59d",
+    "title": "Green forest fire notification in Ghana",
+    "country": "Ghana",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2027-01-02T00:03:22+00:00"
    },
    {
     "id": "da244568e396",
@@ -414,68 +477,6 @@
     "severity": 2,
     "confidence": "C4",
     "time": "2027-01-01T10:42:49+00:00"
-   }
-  ],
-  "Oceania": [
-   {
-    "id": "242a0597073e",
-    "title": "Perth in line for hottest day of summer as extreme heatwave grips WA and northern Australia",
-    "country": "Australia",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2027-01-02T01:52:09+00:00"
-   },
-   {
-    "id": "c83eab346540",
-    "title": "M5.4 earthquake, 80 km WNW of Kirakira, Solomon Islands",
-    "country": "Solomon Islands",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2027-01-01T22:43:33.385000+00:00"
-   },
-   {
-    "id": "03eff5d6fd19",
-    "title": "M5.2 earthquake, 117 km SSE of Pangai, Tonga",
-    "country": "Tonga",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2027-01-01T20:35:32.406000+00:00"
-   },
-   {
-    "id": "e6c3eaa43393",
-    "title": "M4.5 earthquake, south of the Fiji Islands",
-    "country": "Fiji",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2027-01-01T17:39:09.120000+00:00"
-   },
-   {
-    "id": "0a8cc0f824f8",
-    "title": "M4.6 earthquake, 257 km WNW of Houma, Tonga",
-    "country": "Tonga",
-    "city": null,
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "A1",
-    "time": "2027-01-01T08:21:52.777000+00:00"
-   },
-   {
-    "id": "bbbfabcf52d3",
-    "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
-    "country": "Australia",
-    "city": null,
-    "category": "cyber",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2027-01-01T04:54:27+00:00"
    }
   ],
   "Western Europe": [
