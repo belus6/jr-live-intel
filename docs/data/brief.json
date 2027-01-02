@@ -1,11 +1,11 @@
 {
- "generated": "2027-01-01T21:50:34.035932+00:00",
+ "generated": "2027-01-02T02:27:11.633479+00:00",
  "sample": false,
  "window_hours": 24,
  "counts": {
   "1": 0,
-  "2": 23,
-  "3": 28,
+  "2": 40,
+  "3": 31,
   "4": 1,
   "5": 0
  },
@@ -24,6 +24,36 @@
     "severity": 4,
     "confidence": "A1",
     "time": "2027-01-01T17:05:51+00:00"
+   },
+   {
+    "id": "00cb695e9c0b",
+    "title": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
+    "country": "Iran",
+    "city": "Tehran",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B1",
+    "time": "2027-01-02T00:00:00+00:00"
+   },
+   {
+    "id": "2702cf013b63",
+    "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
+    "country": "Iran",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2027-01-02T02:19:19+00:00"
+   },
+   {
+    "id": "50dd821f8717",
+    "title": "Iran fires missiles after new joint US-Israeli attack",
+    "country": "Israel",
+    "city": "Jerusalem",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2027-01-01T23:14:56+00:00"
    },
    {
     "id": "ff8d68231d10",
@@ -64,36 +94,6 @@
     "severity": 3,
     "confidence": "C4",
     "time": "2027-01-01T16:54:20+00:00"
-   },
-   {
-    "id": "c8508185cf75",
-    "title": "Unifil begins final year in Lebanon",
-    "country": "Lebanon",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2027-01-01T09:28:48+00:00"
-   },
-   {
-    "id": "33e491d1d670",
-    "title": "Saudi - led coalition says Houthi missile , drones intercepted",
-    "country": "Saudi Arabia",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2027-01-01T04:00:00+00:00"
-   },
-   {
-    "id": "ed6f6d31b045",
-    "title": "Tens of thousands rally in Istanbul in support of Palestine",
-    "country": "Turkey",
-    "city": "Istanbul",
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "B3",
-    "time": "2027-01-01T15:14:24+00:00"
    }
   ],
   "Eastern Europe": [
@@ -108,6 +108,16 @@
     "time": "2027-01-01T10:43:59+00:00"
    },
    {
+    "id": "2883d1155a04",
+    "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B2",
+    "time": "2027-01-01T13:26:36+00:00"
+   },
+   {
     "id": "fa28b4789e17",
     "title": "Live: Missile alerts in Kyiv as New Year ceasefire between Ukraine and Russia ends",
     "country": "Ukraine",
@@ -116,6 +126,26 @@
     "severity": 3,
     "confidence": "B2",
     "time": "2027-01-01T06:10:28+00:00"
+   },
+   {
+    "id": "3b3889f091cd",
+    "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+    "country": "Ukraine",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2027-01-01T23:37:25+00:00"
+   },
+   {
+    "id": "9ef48823c652",
+    "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+    "country": "Russia",
+    "city": null,
+    "category": "conflict",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2027-01-01T21:59:01+00:00"
    },
    {
     "id": "8201c6608df8",
@@ -146,71 +176,19 @@
     "severity": 3,
     "confidence": "C4",
     "time": "2027-01-01T11:29:26+00:00"
-   },
-   {
-    "id": "9441e78fe1fd",
-    "title": "Moscow violates New Year ceasefire over 5,000 times as Russian attacks kill at least 6, injure 15 across Ukraine over past day",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2027-01-01T09:48:54+00:00"
-   },
-   {
-    "id": "67abbc7794e4",
-    "title": "15 injured since ceasefire began on December 30, Kyiv says",
-    "country": "Ukraine",
-    "city": "Kyiv",
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2027-01-01T09:26:15+00:00"
-   },
-   {
-    "id": "ab20ab578816",
-    "title": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
-    "country": "Ukraine",
-    "city": null,
-    "category": "conflict",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2027-01-01T05:54:42+00:00"
-   }
-  ],
-  "North America": [
-   {
-    "id": "5eb0f3267622",
-    "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
-    "country": "United States",
-    "city": "Los Angeles",
-    "category": "hazard",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2027-01-01T21:48:47+00:00"
-   },
-   {
-    "id": "a65740107dfd",
-    "title": "Potentially catastrophic new year storm bears down on California",
-    "country": "United States",
-    "city": "Los Angeles",
-    "category": "hazard",
-    "severity": 3,
-    "confidence": "B3",
-    "time": "2027-01-01T01:10:05+00:00"
-   },
-   {
-    "id": "978fdda5520a",
-    "title": "Powerful storm batters California",
-    "country": "United States",
-    "city": "Los Angeles",
-    "category": "hazard",
-    "severity": 2,
-    "confidence": "B2",
-    "time": "2027-01-01T13:06:55+00:00"
    }
   ],
   "Latin America & Caribbean": [
+   {
+    "id": "605ad25295d7",
+    "title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
+    "country": "Cuba",
+    "city": null,
+    "category": "political",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2027-01-01T23:32:57+00:00"
+   },
    {
     "id": "7314ddc4250a",
     "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
@@ -252,6 +230,16 @@
     "time": "2027-01-01T05:00:00+00:00"
    },
    {
+    "id": "839a5863d3f7",
+    "title": "M4.5 earthquake, 8 km SSE of Piedecuesta, Colombia",
+    "country": "Colombia",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2027-01-01T21:16:51.422000+00:00"
+   },
+   {
     "id": "658127d17b11",
     "title": "M4.5 earthquake, 9 km N of Coihueco, Chile",
     "country": "Chile",
@@ -270,26 +258,38 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2027-01-01T19:15:02+00:00"
+   }
+  ],
+  "North America": [
+   {
+    "id": "5eb0f3267622",
+    "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+    "country": "United States",
+    "city": "Los Angeles",
+    "category": "hazard",
+    "severity": 3,
+    "confidence": "B3",
+    "time": "2027-01-01T21:48:47+00:00"
    },
    {
-    "id": "59cf3d238382",
-    "title": "Family rush to rescue coffin as floods sweep away funeral vehicle in Peru",
-    "country": "Peru",
-    "city": null,
+    "id": "978fdda5520a",
+    "title": "Powerful storm batters California",
+    "country": "United States",
+    "city": "Los Angeles",
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "B2",
+    "time": "2027-01-01T13:06:55+00:00"
+   },
+   {
+    "id": "6bf280140818",
+    "title": "California hit by flash floods on New Year’s Day",
+    "country": "United States",
+    "city": "Los Angeles",
     "category": "hazard",
     "severity": 2,
     "confidence": "B3",
-    "time": "2027-01-01T14:35:31+00:00"
-   },
-   {
-    "id": "63f70ffab208",
-    "title": "Dozens gather at Kansas State Capitol to protest US attacks on Cuba",
-    "country": "Cuba",
-    "city": null,
-    "category": "unrest",
-    "severity": 2,
-    "confidence": "C4",
-    "time": "2027-01-01T04:00:00+00:00"
+    "time": "2027-01-02T01:07:09+00:00"
    }
   ],
   "East & SE Asia": [
@@ -324,6 +324,26 @@
     "time": "2027-01-01T02:47:11+00:00"
    },
    {
+    "id": "5615daac4d5e",
+    "title": "M4.9 earthquake, 19 km NNE of Nanxi, China",
+    "country": "China",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2027-01-01T23:45:11.201000+00:00"
+   },
+   {
+    "id": "7acf0f0cb7a3",
+    "title": "M4.9 earthquake, 202 km NW of Oula Xiuma, China",
+    "country": "China",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2027-01-01T21:47:52.440000+00:00"
+   },
+   {
     "id": "498eb0cdecaf",
     "title": "M4.5 earthquake, 297 km ESE of Katobu, Indonesia",
     "country": "Indonesia",
@@ -346,14 +366,14 @@
     "time": "2027-01-01T06:08:41+00:00"
    },
    {
-    "id": "6c7c81d2f69d",
-    "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
-    "country": "DRC",
+    "id": "879e2ee27da7",
+    "title": "Uganda’s Mount Elgon families fight to keep their land",
+    "country": "Uganda",
     "city": null,
-    "category": "conflict",
-    "severity": 3,
+    "category": "hazard",
+    "severity": 2,
     "confidence": "B3",
-    "time": "2026-12-31T23:45:46+00:00"
+    "time": "2027-01-02T00:55:24+00:00"
    },
    {
     "id": "da244568e396",
@@ -396,29 +416,27 @@
     "time": "2027-01-01T10:42:49+00:00"
    }
   ],
-  "Western Europe": [
+  "Oceania": [
    {
-    "id": "0dbdb47e91cf",
-    "title": "Zelensky formally dismisses Zaluzhnyi from UK ambassador post",
-    "country": "United Kingdom",
+    "id": "242a0597073e",
+    "title": "Perth in line for hottest day of summer as extreme heatwave grips WA and northern Australia",
+    "country": "Australia",
     "city": null,
-    "category": "political",
-    "severity": 3,
-    "confidence": "C4",
-    "time": "2026-12-31T22:09:09+00:00"
-   },
-   {
-    "id": "fe83a955961c",
-    "title": "New Year protests erupt in Berlin over house evictions",
-    "country": "Germany",
-    "city": "Berlin",
-    "category": "unrest",
+    "category": "hazard",
     "severity": 2,
     "confidence": "B3",
-    "time": "2027-01-01T09:57:56+00:00"
-   }
-  ],
-  "Oceania": [
+    "time": "2027-01-02T01:52:09+00:00"
+   },
+   {
+    "id": "c83eab346540",
+    "title": "M5.4 earthquake, 80 km WNW of Kirakira, Solomon Islands",
+    "country": "Solomon Islands",
+    "city": null,
+    "category": "hazard",
+    "severity": 2,
+    "confidence": "A1",
+    "time": "2027-01-01T22:43:33.385000+00:00"
+   },
    {
     "id": "03eff5d6fd19",
     "title": "M5.2 earthquake, 117 km SSE of Pangai, Tonga",
@@ -458,16 +476,28 @@
     "severity": 2,
     "confidence": "B3",
     "time": "2027-01-01T04:54:27+00:00"
-   },
+   }
+  ],
+  "Western Europe": [
    {
-    "id": "2192d320e66e",
-    "title": "M4.8 earthquake, 92 km SSE of Lakatoro, Vanuatu",
-    "country": "Vanuatu",
+    "id": "9c7028463216",
+    "title": "Cyprus",
+    "country": "Cyprus",
     "city": null,
-    "category": "hazard",
+    "category": "advisory",
     "severity": 2,
     "confidence": "A1",
-    "time": "2026-12-31T22:47:42.370000+00:00"
+    "time": "2027-01-01T23:12:01+00:00"
+   },
+   {
+    "id": "fe83a955961c",
+    "title": "New Year protests erupt in Berlin over house evictions",
+    "country": "Germany",
+    "city": "Berlin",
+    "category": "unrest",
+    "severity": 2,
+    "confidence": "B3",
+    "time": "2027-01-01T09:57:56+00:00"
    }
   ]
  }
